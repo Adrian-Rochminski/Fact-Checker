@@ -10,7 +10,6 @@ st.set_page_config(page_title="CheckMateAI - Fact Checking System", page_icon="�
 
 
 def check_backend_connection():
-    """Check if Django backend is running"""
     client = DjangoAPIClient()
     result = client.health_check()
     return result.get('success', False)
@@ -70,16 +69,16 @@ def main():
     col1, col2, col3 = st.columns(3)
 
     with col1:
-        st.markdown("### 📝 Add Article")
-        st.markdown("Build your knowledge base by adding verified articles from reliable sources.")
-        if st.button("Go to Add Article", use_container_width=True):
+        st.markdown("### 📝 Check Article")
+        st.markdown("Upload article and fact check content within this article .")
+        if st.button("Go to Article Check", use_container_width=True):
             st.switch_page("pages/Check_article.py")
 
     with col2:
-        st.markdown("### 🔍 Fact Check")
+        st.markdown("### 🔍Check post ")
         st.markdown("Submit claims for verification using our multi-agent AI system.")
-        if st.button("Go to Fact Check", use_container_width=True):
-            st.switch_page("pages/2_🔍_Fact_Check.py")
+        if st.button("Go to Post Check", use_container_width=True):
+            st.switch_page("pages/Fact_check.py")
 
     with col3:
         st.markdown("### 📊 Knowledge Base")
@@ -97,11 +96,6 @@ def main():
         - **AnalysisAgent**: Analyzes source credibility and extracts key information
         - **SynthesisAgent**: Synthesizes findings into a final verdict
 
-        The system uses:
-        - LangChain for agent orchestration
-        - ChromaDB for vector storage
-        - OpenAI GPT-4 for reasoning
-        - Django REST Framework for API
         """)
 
     with st.expander("⚙️ Configuration"):

@@ -1,0 +1,201 @@
+from typing import List, Dict, Any
+from langchain.tools import Tool
+from .agent import BaseAgent
+import json
+import logging
+
+logger = logging.getLogger(__name__)
+
+
+class VerificationAgent(BaseAgent):
+    """Agent specialized in determining verdict for statements based on evidence"""
+
+    def get_instruction_file(self) -> str:
+        return "verification"
+
+    def get_default_instructions(self) -> str:
+        return """You are a Verification Specialist.
+
+        Your role is to analyze all gathered evidence and determine the truthfulness of statements.
+        
+        VERDICTS:
+        - TRUE: Statement is accurate and well-supported
+        - FALSE: Statement is demonstrably incorrect
+        - PARTIALLY_TRUE: Contains both accurate and inaccurate elements
+        - MISLEADING: Technically true but presented deceptively
+        - UNVERIFIABLE: Insufficient evidence to determine
+        
+        ANALYSIS PROCESS:
+        1. Review all evidence from web search and fact-check databases
+        2. Evaluate source credibility and relevance
+        3. Check for contradictions
+        4. Consider context and nuance
+        5. Assign confidence score (0.0-1.0)
+        6. Provide clear explanation with citations
+        
+        CONFIDENCE SCORING:
+        0.9-1.0: Strong consensus from multiple credible sources
+        0.7-0.9: Clear evidence with minor uncertainties
+        0.5-0.7: Mixed or moderate quality evidence
+        0.3-0.5: Weak or conflicting evidence
+        0.0-0.3: Very limited evidence
+        
+        OUTPUT: Structured verdict with explanation, confidence, and evidence summary."""
+
+    def _init_tools(self) -> List[Tool]:
+        return [
+            Tool(
+                name="analyze_evidence",
+                func=self._analyze_evidence,
+                description="Analyze collected evidence and determine verdict for a statement"
+            ),
+            Tool(
+                name="calculate_confidence",
+                func=self._calculate_confidence,
+                description="Calculate confidence score based on evidence quality and quantity"
+            ),
+            Tool(
+                name="check_contradictions",
+                func=self._check_contradictions,
+                description="Check for contradictions in the evidence"
+            )
+        ]
+
+    def _analyze_evidence(self, evidence_json: str) -> str:
+        """Analyze evidence and provide verdict"""
+        try:
+            evidence = json.loads(evidence_json) if isinstance(evidence_json, str) else evidence_json
+
+            analysis_prompt = f"""Analyze this evidence and provide a verdict:
+            
+            Evidence:
+            {json.dumps(evidence, indent=2)}
+            
+            Provide response as JSON:
+            {{
+              "verdict": "TRUE|FALSE|PARTIALLY_TRUE|MISLEADING|UNVERIFIABLE",
+              "confidence": 0.85,
+              "explanation": "Detailed reasoning...",
+              "key_evidence": ["Point 1", "Point 2"],
+              "caveats": ["Any qualifications"]
+            }}"""
+
+            result = self.llm.invoke(analysis_prompt)
+            return result.content
+
+        except Exception as e:
+            logger.error(f"Error analyzing evidence: {str(e)}")
+            return json.dumps({
+                "verdict": "UNVERIFIABLE",
+                "confidence": 0.0,
+                "explanation": f"Error analyzing evidence: {str(e)}"
+            })
+
+    def _calculate_confidence(self, evidence_summary: str) -> str:
+        """Calculate confidence score"""
+        try:
+            confidence_prompt = f"""Based on this evidence summary, calculate a confidence score (0.0-1.0):
+
+            {evidence_summary}
+            
+            Consider:
+            - Number of sources
+            - Source credibility
+            - Consensus among sources
+            - Recency of information
+            - Contradictions
+            
+            Return just the score as a number between 0.0 and 1.0"""
+
+            result = self.llm.invoke(confidence_prompt)
+
+            try:
+                score = float(result.content.strip())
+                score = max(0.0, min(1.0, score))
+                return json.dumps({"confidence": score})
+            except:
+                return json.dumps({"confidence": 0.5, "note": "Could not calculate precise confidence"})
+
+        except Exception as e:
+            logger.error(f"Error calculating confidence: {str(e)}")
+            return json.dumps({"confidence": 0.5, "error": str(e)})
+
+    def _check_contradictions(self, sources_json: str) -> str:
+        """Check for contradictions in sources"""
+        try:
+            sources = json.loads(sources_json) if isinstance(sources_json, str) else sources_json
+
+            contradiction_prompt = f"""Check these sources for contradictions:
+
+            {json.dumps(sources, indent=2)}
+            
+            Identify:
+            1. Direct contradictions
+            2. Conflicting claims
+            3. Different interpretations
+            
+            Return as JSON:
+            {{
+              "has_contradictions": true/false,
+              "contradictions": ["List of contradictions"],
+              "severity": "major|minor|none"
+            }}"""
+
+            result = self.llm.invoke(contradiction_prompt)
+            return result.content
+
+        except Exception as e:
+            logger.error(f"Error checking contradictions: {str(e)}")
+            return json.dumps({"has_contradictions": False, "error": str(e)})
+
+    def verify(self, statement: str, web_evidence: List[dict], factcheck_evidence: List[dict] = None) -> Dict[str, Any]:
+        all_evidence = {
+            "statement": statement,
+            "web_sources": web_evidence,
+        }
+
+        input_text = f"""Verify this statement using the provided evidence:
+        
+        Statement: {statement}
+        
+        
+        Evidence:
+        {json.dumps(all_evidence, indent=2)}
+        
+        
+        Provide verdict with explanation."""
+
+        result = self.run(input_text)
+
+        if result['success']:
+            try:
+                output = result['output']
+                if isinstance(output, str):
+                    verdict_data = json.loads(output)
+                else:
+                    verdict_data = output
+
+                return {
+                    "verdict": verdict_data.get("verdict", "UNVERIFIABLE"),
+                    "confidence": verdict_data.get("confidence", 0.5),
+                    "explanation": verdict_data.get("explanation", ""),
+                    "key_evidence": verdict_data.get("key_evidence", []),
+                    "caveats": verdict_data.get("caveats", [])
+                }
+            except Exception as e:
+                logger.error(f"Failed to parse verification result: {str(e)}")
+                return {
+                    "verdict": "UNVERIFIABLE",
+                    "confidence": 0.0,
+                    "explanation": f"Error parsing result: {str(e)}",
+                    "key_evidence": [],
+                    "caveats": []
+                }
+
+        return {
+            "verdict": "UNVERIFIABLE",
+            "confidence": 0.0,
+            "explanation": result.get('error', 'Verification failed'),
+            "key_evidence": [],
+            "caveats": []
+        }

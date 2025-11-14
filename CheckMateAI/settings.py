@@ -102,7 +102,33 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
-
+LOGGING = {
+    'version': 1,
+    'disable_existing_loggers': False,
+    'formatters': {
+        'verbose': {
+            'format': '{levelname} {asctime} {module} {message}',
+            'style': '{',
+        },
+    },
+    'handlers': {
+        'console': {
+            'class': 'logging.StreamHandler',
+            'formatter': 'verbose',
+        },
+    },
+    'root': {
+        'handlers': ['console'],
+        'level': 'INFO',
+    },
+    'loggers': {
+        'apps.core': {  # Twoja aplikacja
+            'handlers': ['console'],
+            'level': 'INFO',
+            'propagate': False,
+        },
+    },
+}
 # Internationalization
 # https://docs.djangoproject.com/en/5.2/topics/i18n/
 
@@ -114,7 +140,8 @@ USE_I18N = True
 
 USE_TZ = True
 
-
+OPENAI_API_KEY = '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'
+OLLAMA_API_URL="http://localhost:11434/"
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/5.2/howto/static-files/
 

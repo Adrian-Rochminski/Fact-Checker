@@ -98,12 +98,12 @@ class ArticleStructure(BaseModel):
     content: str = Field(..., description="Full article content")
     title: str = Field(..., description="Article title")
     author: str = Field(None, description="Article author")
-    source_url: str = Field(..., description="Source URL of the article")
+    source_url: Optional[str] = Field(..., description="Source URL of the article")
     published_date: str = Field(None, description="Publication date")
-    language: str = Field(default="", description="Language code (ISO 639-1)")
+    language: Optional[str] = Field(default="", description="Language code (ISO 639-1)")
     comments: Optional[str] = Field(None, description="Comments or additional information")
-    tags: List[str] = Field(default_factory=list, description="List of tags")
-    categories: List[str] = Field(default_factory=list, description="List of categories")
+    #tags: Optional[lis[str]] = Field(description="List of tags")
+    #categories: Optional[List[str]] = Field(description="List of categories")
 
     @field_validator('content')
     @classmethod
@@ -113,8 +113,78 @@ class ArticleStructure(BaseModel):
             raise ValueError('Content cannot be empty')
         return v
 
+##Information structures
+class VerificationResult(BaseModel):
+    statement: str = Field(..., description="statement")
+    verdict: str = Field(..., description="verdict")
+    confidence: str = Field(..., description="confidence")
+
+
+class Statements(BaseModel):
+    source_text: str = Field("", description="Source text")
+    statement_text: str = Field("", description="Statement text")
+    verdict : VerdictEnum = Field(None, description="Verdict enum")
+    sources_links: List[str] = Field([], description="Sources links")
+    similar_links: List[str] = Field([], description="Similar links")
 
 ##Endpoints outputs
 class ArticleCheckOutput(BaseModel):
+    content: str = Field(..., description="Full article content")
+    statements: List[Statements] = Field([], description="Statements")
     errors: Optional[List[ErrorEnum]] = Field(None)
 
+##For twitter
+
+class PostEngagement(BaseModel):
+    likes: int = Field(0, description="Number of likes")
+    retweets: int = Field(0, description="Number of retweets")
+    replies: int = Field(0, description="Number of replies")
+    views: Optional[int] = Field(None, description="Number of views")
+
+class PostStructure(BaseModel):
+    post_id: str = Field(..., description="Unique post identifier")
+    text: str = Field(..., description="Post content")
+    author: str = Field(..., description="Post author username")
+    author_id: Optional[str] = Field(None, description="Author unique ID")
+    created_at: str = Field(..., description="Post creation timestamp")
+    platform: str = Field("twitter", description="Social media platform")
+    url: Optional[str] = Field(None, description="Direct URL to post")
+    engagement: Optional[PostEngagement] = Field(None, description="Post engagement metrics")
+    media_urls: List[str] = Field([], description="URLs of attached media")
+    hashtags: List[str] = Field([], description="Hashtags used in post")
+    mentions: List[str] = Field([], description="Mentioned users")
+
+class PostCheckInput(BaseModel):
+    url: Optional[str] = Field(None, description="Direct URL to post")
+    text: Optional[str] = Field(None, description="Post text content")
+    platform: str = Field("twitter", description="Social media platform")
+    author: Optional[str] = Field(None, description="Post author")
+    date: Optional[str] = Field(None, description="Post date")
+
+class UserPostsInput(BaseModel):
+    username: str = Field(..., description="Username to analyze")
+    platform: str = Field("twitter", description="Social media platform")
+    limit: int = Field(10, description="Number of posts to fetch")
+    mode: str = Field("detailed", description="Analysis mode: detailed or summary")
+
+class PostCheckOutput(BaseModel):
+    post: PostStructure = Field(..., description="Post information")
+    statements: List[Statements] = Field([], description="Extracted statements")
+    errors: Optional[List[ErrorEnum]] = Field(None)
+
+class UserAnalysis(BaseModel):
+    username: str = Field(..., description="Analyzed username")
+    total_posts: int = Field(..., description="Total posts analyzed")
+    true_count: int = Field(0, description="Number of true statements")
+    false_count: int = Field(0, description="Number of false statements")
+    misleading_count: int = Field(0, description="Number of misleading statements")
+    unverified_count: int = Field(0, description="Number of unverified statements")
+    overall_credibility: float = Field(0.0, description="Overall credibility score 0-100")
+    patterns: List[str] = Field([], description="Detected patterns in posting behavior")
+    summary: str = Field("", description="Summary of user's posting history")
+
+class UserPostsOutput(BaseModel):
+    user: Dict[str, Any] = Field(..., description="User information")
+    posts: List[PostCheckOutput] = Field([], description="Analyzed posts")
+    analysis: UserAnalysis = Field(..., description="Overall analysis")
+    errors: Optional[List[ErrorEnum]] = Field(None)
