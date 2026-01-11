@@ -2,7 +2,7 @@ from datetime import datetime
 from typing import List, Dict, Any
 import logging
 import json
-
+import tiktoken
 from apps.core.models import ArticleCheckInput, ArticleCheckOutput, ArticleStructure, Statements, UserPostsOutput, \
     UserAnalysis, PostCheckInput, UserPostsInput, PostCheckOutput, PostStructure, VerdictEnum
 from apps.core.utils import extract_article_from_url
@@ -15,6 +15,17 @@ from apps.core.agents.trusted_source_agent import TrustedSourceSearchAgent
 from apps.core.agents.information_filter_agent import RelevanceFilterAgent
 
 logger = logging.getLogger(__name__)
+
+
+def calculate_tokens(text: str, model_name:  str = "magistral") -> int:
+    try:
+        encoding = tiktoken.encoding_for_model(model_name)
+    except KeyError:
+        encoding = tiktoken.get_encoding("cl100k_base")
+    tokens = encoding.encode(text)
+
+    return len(tokens)
+
 
 class FactCheckerService:
 
@@ -241,11 +252,12 @@ class FactCheckerService:
 
                 trusted_source_data = self.trusted_search_agent.search_with_content(query=statement.statement_text, max_articles=3)
                 print(trusted_source_data)
-                # verdict = self.verification_agent.verify(
-                #     statement=statement.statement_text,
-                #     web_evidence=verified_web_evidence,
-                #     factcheck_evidence=trusted_source_data,
-                # )
+
+                verdict = self.verification_agent.verify(
+                    statement=statement.statement_text,
+                    web_evidence=verified_web_evidence,
+                    factcheck_evidence=trusted_source_data,
+                )
                 # logger.info(f"  - Verdict: {verdict['verdict']} (confidence: {verdict['confidence']})")
                 #
                 # verification_result = VerificationResult(

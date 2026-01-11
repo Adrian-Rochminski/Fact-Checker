@@ -4,11 +4,12 @@ from .agent import BaseAgent
 import json
 import logging
 
+from ..services import calculate_tokens
+
 logger = logging.getLogger(__name__)
 
 
 class VerificationAgent(BaseAgent):
-    """Agent specialized in determining verdict for statements based on evidence"""
 
     def get_instruction_file(self) -> str:
         return "verification"
@@ -62,7 +63,6 @@ class VerificationAgent(BaseAgent):
         ]
 
     def _analyze_evidence(self, evidence_json: str) -> str:
-        """Analyze evidence and provide verdict"""
         try:
             evidence = json.loads(evidence_json) if isinstance(evidence_json, str) else evidence_json
 
@@ -164,7 +164,7 @@ class VerificationAgent(BaseAgent):
         
         
         Provide verdict with explanation."""
-
+        logger.info(f"Verifying statement length : {calculate_tokens(input_text)}")
         result = self.run(input_text)
 
         if result['success']:
