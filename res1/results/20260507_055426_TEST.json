@@ -1,0 +1,33 @@
+{
+  "url": "The balanced-budget amendment once came within one vote of passing Congress but was defeated because of the no vote from a top Senate Republican, and Rick Santorum says he stood up and called for him to resign his chairmanship.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T05:54:26.567441",
+  "statements": [
+    {
+      "statement": "The balanced-budget amendment was one vote away from passing in Congress",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The provided web source indicates that the balanced-budget amendment failed by just one vote in Congress, supporting the statement's claim.",
+      "key_evidence": [
+        "Thirty years ago, Congress failed by just one vote to send to the states a constitutional amendment requiring a balanced budget."
+      ],
+      "web_sources": [
+        "https://thedailyeconomy.org/article/how-a-national-balanced-budget-amendment-failed-by-one-vote/"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "A top Senate Republican voted against the balanced-budget amendment, leading to its defeat",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.3,
+      "explanation": "The provided evidence discusses the failure of a balanced-budget amendment but does not specifically mention that it was defeated due to a vote by a top Senate Republican.",
+      "key_evidence": [
+        "Congress failed by just one vote to send to the states a constitutional amendment requiring a balanced budget"
+      ],
+      "web_sources": [
+        "https://thedailyeconomy.org/article/how-a-national-balanced-budget-amendment-failed-by-one-vote/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

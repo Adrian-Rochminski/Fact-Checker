@@ -1,0 +1,48 @@
+{
+  "url": "The United States is about to have the smallest Army since before WWII, the smallest Navy since WWI and the smallest Air Force ever.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T11:26:35.408525",
+  "statements": [
+    {
+      "statement": "The current size of the US Army is smaller than at any point since before WWII",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The current size of the US Army is indeed smaller than at many points since before WWII, but without specific historical data on army sizes from that era, it's not definitively verifiable to say 'at any point'. The evidence shows a reduction in force structure and ongoing recruiting challenges leading to fewer filled positions.",
+      "key_evidence": [
+        "The U.S. Army is slashing the size of its force by about 24,000",
+        "the total number of active-duty soldiers right now is about 445,000"
+      ],
+      "web_sources": [
+        "https://apnews.com/article/army-cuts-soldiers-recruiting-shortfall-9f2f41cbe512f6330ce6008709e3435b"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "The current size of the US Navy is smaller than at any point since WWI",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The AP News article indicates that the US Navy's fleet size has indeed reached its smallest since the decade following World War I, bottoming out at 271 ships in 2015 and rising slightly to 274 by the time of the report.",
+      "key_evidence": [
+        "The fleet indeed shrank to its smallest sizesince the decade afterWorldWarI— bottoming out at 271 in 2015 before rising to 274 this year, compared with 139 in 1930."
+      ],
+      "web_sources": [],
+      "trusted_sources": [
+        "https://apnews.com/general-news-united-states-government-8e88ac68441f41b0a23e3a639e58e4fe"
+      ]
+    },
+    {
+      "statement": "The current size of the US Air Force is the smallest in its history",
+      "verdict": "FALSE",
+      "confidence": 0.9,
+      "explanation": "The provided evidence does not support the claim that the current size of the US Air Force is the smallest in its history. Instead, it indicates an intention to expand the force significantly from its current state, suggesting that the current size may be small relative to needs but not necessarily the smallest historically.",
+      "key_evidence": [
+        "The Air Force Secretary Heather Wilson argues for a significant increase in squadrons and personnel",
+        "The proposed expansion would bring the service to a size not seen since the early 1990s"
+      ],
+      "web_sources": [
+        "https://www.airandspaceforces.com/article/setting-sights-on-a-bigger-air-force/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

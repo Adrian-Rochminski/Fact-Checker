@@ -1,6 +1,6 @@
 from typing import List
-from langchain.tools import Tool
-from langchain.prompts import PromptTemplate
+from langchain_core.tools import Tool
+from langchain_core.prompts import PromptTemplate
 from .agent import BaseAgent
 import json
 import logging
@@ -59,29 +59,29 @@ class StatementExtractionAgent(BaseAgent):
 
                 Additional context for this task:
                 - Extract verifiable factual statements
-                - Return as JSON array
+                - Return ONLY a raw JSON array, no markdown, no explanation
                 - Focus on specific, verifiable facts
 
                 Article text:
                 {text}
             
                 """,
-                input_variables=["system_instructions","text"]
+                input_variables=["system_instructions", "text"]
             )
 
             chain = extraction_prompt | self.llm
-            result = chain.invoke({"system_instructions": self.instructions,"text": text})
+            result = chain.invoke({"system_instructions": self.instructions, "text": text})
 
-            try:
-                statements = json.loads(result.content)
-                logger.info(f"Extracted {len(statements)} statements")
-                return json.dumps(statements, indent=2)
-            except json.JSONDecodeError:
-                return result.content
+            content = result.content.strip()
+            if content.startswith("```"):
+                content = re.sub(r'^```[a-z]*\n?', '', content)
+                content = re.sub(r'\n?```$', '', content).strip()
+
+            return content
 
         except Exception as e:
             logger.error(f"Error extracting statements: {str(e)}")
-            return json.dumps({"error": str(e)})
+            return "[]"
 
     def _count_statements(self, text: str) -> str:
         sentences = text.split('.')
@@ -90,28 +90,22 @@ class StatementExtractionAgent(BaseAgent):
     def extract(self, article_text: str, article_title: str = "") -> List[dict]:
         """Main method to extract statements from article"""
         input_text = f"Title: {article_title}\n\n{article_text}"
-        result = self.run(input_text)
-
-        if result['success']:
+        try:
+            raw = self._extract_statements(input_text)
             try:
-                intermediate_steps = result.get('intermediate_steps', [])
-
-                if intermediate_steps:
-                    for action, tool_output in intermediate_steps:
-                        if action.tool == "extract_statements":
-                            statements = json.loads(tool_output)
-                            logger.info(f"✓ Extracted {len(statements)} statements from intermediate steps")
-                            return statements if isinstance(statements, list) else []
-
-                output = result['output']
-                if isinstance(output, str):
-                    json_match = re.search(r'\[[\s\S]*\]', output)
-                    if json_match:
-                        statements = json.loads(json_match.group(0))
-                        return statements if isinstance(statements, list) else []
-
-            except Exception as e:
-                logger.error(f"Failed to parse statements: {str(e)}")
-                logger.error(f"Result was: {result}")
-                return []
+                statements = json.loads(raw)
+                if isinstance(statements, list):
+                    logger.info(f"✓ Extracted {len(statements)} statements")
+                    return statements
+            except json.JSONDecodeError:
+                pass
+            # Fallback: find JSON array in output
+            json_match = re.search(r'\[[\s\S]*\]', raw)
+            if json_match:
+                statements = json.loads(json_match.group(0))
+                if isinstance(statements, list):
+                    logger.info(f"✓ Extracted {len(statements)} statements (fallback)")
+                    return statements
+        except Exception as e:
+            logger.error(f"Failed to extract statements: {str(e)}")
         return []

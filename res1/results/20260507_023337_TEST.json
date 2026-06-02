@@ -1,0 +1,16 @@
+{
+  "url": "A far different picture from the prior eight years, which saw 115 increases in taxes and fees.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T02:33:37.562750",
+  "statements": [
+    {
+      "statement": "There were 115 increases in taxes and fees over the prior eight years.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to either support or refute the statement about 115 increases in taxes and fees over the prior eight years.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

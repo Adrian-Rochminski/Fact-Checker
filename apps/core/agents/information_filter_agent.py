@@ -1,5 +1,5 @@
 from typing import List, Dict, Any
-from langchain.tools import Tool
+from langchain_core.tools import Tool
 from .agent import BaseAgent
 import json
 import logging

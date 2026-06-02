@@ -1,0 +1,21 @@
+{
+  "url": "Obama \"supports hate-crimes expansion ... potentially putting churches at risk if they preach the truth about homosexuality.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-12T15:03:03.231402",
+  "statements": [
+    {
+      "statement": "Obama \"supports hate-crimes expansion ... potentially putting churches at risk if they preach the truth about homosexuality.\"",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because it misrepresents Obama's support for hate-crime laws and the Employment Non-Discrimination Act (ENDA). While Obama has indeed supported ENDA, which aims to protect employees from discrimination based on sexual orientation, the claim that this could 'potentially putting churches at risk if they preach the truth about homosexuality' is an exaggeration. Focus on the Family Action's letter inaccurately characterizes the potential impacts of these laws.",
+      "key_evidence": [
+        "Obama has strongly supported the Employment Non-Discrimination Act and hate crime expansion, as stated by PolitiFact.",
+        "The explanations in parentheses that are misleading according to PolitiFact."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/article/2008/apr/23/focus-facts/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

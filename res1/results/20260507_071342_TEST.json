@@ -1,0 +1,22 @@
+{
+  "url": "Phoenix, Arizona, is the No. 2 kidnapping capital of the world.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T07:13:42.732528",
+  "statements": [
+    {
+      "statement": "Phoenix, Arizona, ranks as the second highest in the world for kidnappings.",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement that Phoenix, Arizona ranks as the second highest in the world for kidnappings is misleading due to a lack of reliable empirical data and varying definitions of kidnapping across different regions.",
+      "key_evidence": [
+        "None of the sources could confirm that Phoenix has the second-highest frequency of kidnapping cases worldwide.",
+        "Kidnapping statistics are inherently under-reported, making it difficult to verify such claims."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2010/jun/18/david-dewhurst/dewhurst-says-phoenix-has-more-kidnappings-any-oth/",
+        "https://www.politifact.com/factchecks/2010/jun/28/john-mccain/mccain-says-phoenix-second-kidnapping-capital-worl/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

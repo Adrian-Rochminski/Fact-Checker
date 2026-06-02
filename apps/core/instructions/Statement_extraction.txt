@@ -20,6 +20,14 @@ WHAT TO IGNORE:
 ✗ Questions
 ✗ Emotional or rhetorical language
 ✗ Vague statements without specifics
+✗ Article metadata: publication dates, update timestamps, author names, blog navigation text
+   Examples to NEVER extract:
+   - "The article was published on April 13, 2026 at 04:17 CEST"
+   - "The article was updated on April 13, 2026 at 04:17 CEST"
+   - "First published on Sun 12 Apr 2026 05.00 CEST"
+   - "This blog is now closed"
+   - "Mon 13 Apr 2026 04.17 CEST"
+✗ Repetitive bullet-point summaries that duplicate content already in the article body
 
 OUTPUT FORMAT:
 For each statement provide:

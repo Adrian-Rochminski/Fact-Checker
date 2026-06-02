@@ -1,0 +1,16 @@
+{
+  "url": "Says the 2012-13 state budget leaves $6 billion in a rainy day fund.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T08:38:02.665549",
+  "statements": [
+    {
+      "statement": "The 2012-13 state budget allocated $6 billion to a rainy day fund",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided in the web_sources or factcheck_sources to support or refute the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

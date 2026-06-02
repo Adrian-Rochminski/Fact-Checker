@@ -1,0 +1,22 @@
+{
+  "url": "\"Barack Obama accepted $200,000 from executives and employees of oil companies.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-12T15:55:52.238250",
+  "statements": [
+    {
+      "statement": "\"Barack Obama accepted $200,000 from executives and employees of oil companies.\"",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true based on the evidence provided. Barack Obama did accept contributions from individuals who work for oil and gas companies, amounting to more than $213,000 as reported by FactCheck.org. However, it's important to note that he specifically said he does not take money directly from oil companies, which is technically correct since corporations are prohibited from making direct donations.",
+      "key_evidence": [
+        "Obama has accepted more than $213,000 in contributions from individuals who work for, or whose spouses work for, companies in the oil and gas industry, according to the Center for Responsive Politics.",
+        "Obama doesn’t take money directly from oil companies, but then, no presidential, House or Senate candidate does. They can’t: Corporations have been prohibited from contributing directly to federal candidates since the Tillman Act became law in 1907."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2008/apr/17/hillary-clinton/yes-oil-company-employees-have-donated-to-obama/",
+        "https://www.factcheck.org/2008/03/obamas-oil-spill/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

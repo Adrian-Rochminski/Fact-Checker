@@ -1,0 +1,24 @@
+{
+  "url": "Goodwill Industries International pays workers with disabilities wages as low as pennies per hour.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T14:52:34.412410",
+  "statements": [
+    {
+      "statement": "Goodwill Industries International pays workers with disabilities wages as low as pennies per hour.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true based on the evidence provided. While Goodwill Industries International does not pay all workers with disabilities wages as low as pennies per hour, some affiliates do have the ability to pay below minimum wage due to a provision in the Fair Labor Standards Act. However, according to the evidence, most workers are paid at least the federal minimum wage.",
+      "key_evidence": [
+        "Only 64 affiliate agencies pay disabled workers below minimum wage out of a total of 165 independent affiliates.",
+        "The majority of Goodwill's affiliates do not use the lower wage certificate and pay all their disabled workers at least minimum wage."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2013/dec/18/national-federation-blind/goodwill-faces-criticism-over-pay-disabled-workers/",
+        "https://www.huffpost.com/entry/goodwill-workers-disabilities-low-wage_n_3478013",
+        "https://www.change.org/p/goodwill-industries-international-pay-disabled-workers-a-real-wage",
+        "https://www.ms.now/msnbc/disabled-workers-make-pennies-hour-and-it-msna61371"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

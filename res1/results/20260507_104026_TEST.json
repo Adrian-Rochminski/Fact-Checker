@@ -1,0 +1,26 @@
+{
+  "url": "\"Our own National Security Agency says that (Iran's) nuclear ambitions are advancing, and at the same time ... we are slashing our own nuclear arsenal.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-07T10:40:26.966937",
+  "statements": [
+    {
+      "statement": "The National Security Agency states that Iran's nuclear ambitions are advancing",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The provided evidence does not directly state that the National Security Agency (NSA) has made a statement about Iran's nuclear ambitions advancing. Instead, it mentions Director of National Intelligence Tulsi Gabbard stating that Iran's stockpile of enriched uranium is at its highest levels and unprecedented for a state without nuclear weapons. This suggests an advancement in capability but does not confirm the specific claim attributed to the NSA.",
+      "key_evidence": [
+        "US intelligence agencies had assessed that Iran was not engaged in key weaponization work",
+        "Iran's stockpile of enriched uranium was 'at its highest levels' and 'unprecedented for a state without nuclear weapons'"
+      ],
+      "web_sources": [
+        "https://www.bbc.com/news/articles/cn840275p5yo",
+        "https://www.bbc.com/news/articles/ckglxwp5x03o"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/iran-nuclear-program-us-negotiations-explained-085748abe53152378e017e25b956359f",
+        "https://apnews.com/article/iran-nuclear-program-us-negotiations-explained-c8e7c09a2221c27338e151badade199f",
+        "https://apnews.com/article/iran-nuclear-program-us-tensions-explains-25acc4bfbbe165a374a58ebfa6a4ab41"
+      ]
+    }
+  ]
+}

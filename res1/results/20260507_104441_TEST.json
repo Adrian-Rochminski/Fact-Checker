@@ -1,0 +1,42 @@
+{
+  "url": "\"Our own National Security Agency says that (Iran's) nuclear ambitions are advancing, and at the same time ... we are slashing our own nuclear arsenal.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-07T10:44:41.397140",
+  "statements": [
+    {
+      "statement": "The National Security Agency states that Iran's nuclear ambitions are advancing",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The provided evidence does not directly state that the National Security Agency (NSA) has made a statement about Iran's nuclear ambitions advancing. Instead, it mentions Director of National Intelligence Tulsi Gabbard stating that Iran's stockpile of enriched uranium is at its highest levels and unprecedented for a state without nuclear weapons. This suggests an advancement in capability but does not confirm the specific claim attributed to the NSA.",
+      "key_evidence": [
+        "US intelligence agencies had assessed that Iran was not engaged in key weaponization work",
+        "Iran's stockpile of enriched uranium was 'at its highest levels' and 'unprecedented for a state without nuclear weapons'"
+      ],
+      "web_sources": [
+        "https://www.bbc.com/news/articles/cn840275p5yo",
+        "https://www.bbc.com/news/articles/ckglxwp5x03o"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/iran-nuclear-program-us-negotiations-explained-085748abe53152378e017e25b956359f",
+        "https://apnews.com/article/iran-nuclear-program-us-negotiations-explained-c8e7c09a2221c27338e151badade199f",
+        "https://apnews.com/article/iran-nuclear-program-us-tensions-explains-25acc4bfbbe165a374a58ebfa6a4ab41"
+      ]
+    },
+    {
+      "statement": "There is a reduction in the US nuclear arsenal",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.7,
+      "explanation": "The evidence suggests that there have been unilateral reductions in the US nuclear arsenal, particularly during George H.W. Bush's administration when several thousand short-range nuclear warheads were removed from Europe and Asia. However, it also indicates that current plans do not reflect a reduction but rather a modernization of the existing arsenal.",
+      "key_evidence": [
+        "The US government, during the administration of US president George H.W. Bush, acted unilaterally to remove all US short-range, ground-launched nuclear weapons from Europe and Asia",
+        "Currently, the US government plans to spend $1 trillion over the next 30 years to refurbish the entire US nuclear weapons complex"
+      ],
+      "web_sources": [
+        "https://original.antiwar.com/lawrence-wittner/2016/11/01/lets-reduce-us-nuclear-arsenal/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/russia-united-states-nuclear-weapons-war-9b273fb485cec0fc9dda3b9adda1c768"
+      ]
+    }
+  ]
+}

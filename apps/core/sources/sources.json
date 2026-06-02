@@ -10,19 +10,8 @@
     "country": "Global",
     "language": "multiple",
     "is_active": true,
-    "description": "Aggregates fact-checks from 100+ sources worldwide using ClaimReview schema",
-    "topics": ["politics", "health", "science", "society", "news"],
-    "documentation": "https://developers.google.com/fact-check/tools/api",
-    "pricing": "free",
-    "notes": "Best option - aggregates PolitiFact, FactCheck.org, Snopes, AFP, Full Fact and many more",
-    "api_example": "https://factchecktools.googleapis.com/v1alpha1/claims:search?query={statement}&key={API_KEY}",
-    "api_method": "GET",
-    "api_params": {
-      "query": "{statement}",
-      "languageCode": "en",
-      "pageSize": 10
-    },
-    "response_format": "json"
+    "description": "Aggregates fact-checks from 100+ sources: PolitiFact, FactCheck.org, Snopes, AFP, Full Fact and more",
+    "topics": ["politics", "health", "science", "society", "news"]
   },
   {
     "name": "politifact",
@@ -34,12 +23,10 @@
     "source_type": "fact_checker",
     "country": "United States",
     "language": "en",
-    "is_active": true,
-    "description": "Pulitzer Prize-winning fact-checker with Truth-O-Meter ratings",
+    "is_active": false,
+    "description": "Pulitzer Prize-winning fact-checker",
     "topics": ["politics"],
-    "documentation": null,
-    "pricing": "free",
-    "notes": "Part of Poynter Institute, runs IFCN. No public API - web scraping needed"
+    "notes": "JS-rendered, scraping returns 0 results. Covered by Google Fact Check API."
   },
   {
     "name": "factcheck_org",
@@ -51,12 +38,10 @@
     "source_type": "fact_checker",
     "country": "United States",
     "language": "en",
-    "is_active": true,
-    "description": "Annenberg Public Policy Center project, nonpartisan fact-checker",
+    "is_active": false,
+    "description": "Annenberg Public Policy Center nonpartisan fact-checker",
     "topics": ["politics", "health", "science"],
-    "documentation": null,
-    "pricing": "free",
-    "notes": "Founded 2003, IFCN signatory, Meta partner. No public API"
+    "notes": "Search returns 404. Covered by Google Fact Check API."
   },
   {
     "name": "snopes",
@@ -68,12 +53,10 @@
     "source_type": "fact_checker",
     "country": "United States",
     "language": "en",
-    "is_active": true,
-    "description": "Oldest internet fact-checking site, founded 1994",
+    "is_active": false,
+    "description": "Oldest internet fact-checking site",
     "topics": ["politics", "society", "urban_legends", "viral_content"],
-    "documentation": null,
-    "pricing": "free",
-    "notes": "Best for memes and viral content. No public API"
+    "notes": "JS-rendered, scraping returns 0 results. Covered by Google Fact Check API."
   },
   {
     "name": "reuters",
@@ -85,11 +68,81 @@
     "source_type": "news",
     "country": "United Kingdom",
     "language": "en",
-    "is_active": true,
+    "is_active": false,
     "description": "International news organization",
     "topics": ["news"],
-    "documentation": null,
-    "pricing": "free",
-    "notes": "General news, not specifically fact-checking"
+    "notes": "Returns 401 Unauthorized."
+  },
+  {
+    "name": "afp_fact_check",
+    "display_name": "AFP Fact Check",
+    "base_url": "https://factcheck.afp.com",
+    "search_url": "https://factcheck.afp.com/?s={query}",
+    "api_key_required": false,
+    "credibility": "very_high",
+    "source_type": "fact_checker",
+    "country": "Global",
+    "language": "en",
+    "is_active": false,
+    "description": "AFP international fact-checking service covering global news",
+    "topics": ["politics", "health", "science", "society", "news"],
+    "notes": "Returns 403 Forbidden. Disabled."
+  },
+  {
+    "name": "apnews",
+    "display_name": "AP News",
+    "base_url": "https://apnews.com",
+    "search_url": "https://apnews.com/search?q={query}",
+    "api_key_required": false,
+    "credibility": "very_high",
+    "source_type": "news",
+    "country": "United States",
+    "language": "en",
+    "is_active": true,
+    "description": "Associated Press — authoritative breaking news and international coverage",
+    "topics": ["politics", "health", "science", "society", "news"]
+  },
+  {
+    "name": "bbc_news",
+    "display_name": "BBC News",
+    "base_url": "https://www.bbc.com",
+    "search_url": "https://www.bbc.com/search?q={query}",
+    "api_key_required": false,
+    "credibility": "very_high",
+    "source_type": "news",
+    "country": "United Kingdom",
+    "language": "en",
+    "is_active": true,
+    "description": "BBC international news coverage",
+    "topics": ["politics", "health", "science", "society", "news"]
+  },
+  {
+    "name": "fullfact",
+    "display_name": "Full Fact",
+    "base_url": "https://fullfact.org",
+    "search_url": "https://fullfact.org/search/?q={query}",
+    "api_key_required": false,
+    "credibility": "very_high",
+    "source_type": "fact_checker",
+    "country": "United Kingdom",
+    "language": "en",
+    "is_active": true,
+    "description": "UK's independent fact-checking charity, covers international topics",
+    "topics": ["politics", "health", "science", "society", "news"]
+  },
+  {
+    "name": "reuters_fact_check",
+    "display_name": "Reuters Fact Check",
+    "base_url": "https://www.reuters.com/fact-check",
+    "search_url": "https://www.reuters.com/site-search/?query={query}&section=fact-check",
+    "api_key_required": false,
+    "credibility": "very_high",
+    "source_type": "fact_checker",
+    "country": "Global",
+    "language": "en",
+    "is_active": false,
+    "description": "Reuters dedicated fact-checking section",
+    "topics": ["politics", "health", "science", "society", "news"],
+    "notes": "Reuters site-search returns 401. Disabled."
   }
 ]

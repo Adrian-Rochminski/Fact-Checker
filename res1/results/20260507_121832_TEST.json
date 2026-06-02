@@ -1,0 +1,21 @@
+{
+  "url": "In New York, your chances of getting murdered are 1 in 25,000. In Honduras, its 1 in 14.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T12:18:32.243817",
+  "statements": [
+    {
+      "statement": "The chance of being murdered in New York is 1 in 25,000.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true because the chance of being murdered in New York, as calculated over a lifetime based on reported data, is approximately 1 in 250, which is close to but not exactly 1 in 25,000 per year or lifetime. The discrepancy arises from how the statistic was originally presented and interpreted.",
+      "key_evidence": [
+        "In New York City, the FBI reported 419 homicides in a population of around 8.3 million in 2012.",
+        "The chances of being murdered in New York over a lifetime are approximately 1 in 250."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2014/jul/16/cokie-roberts/cokie-roberts-chances-getting-murdered-new-york-ar/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

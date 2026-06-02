@@ -1,0 +1,16 @@
+{
+  "url": "Says Bruce Springsteen only had 8,000 tickets sold for a Greensboro show and canceled after they didnt get the ticket sales they wanted.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T04:14:57.119645",
+  "statements": [
+    {
+      "statement": "8,000 tickets were sold for Bruce Springsteen's Greensboro show",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.0,
+      "explanation": "There is no evidence provided to verify the number of tickets sold for Bruce Springsteen's Greensboro show.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

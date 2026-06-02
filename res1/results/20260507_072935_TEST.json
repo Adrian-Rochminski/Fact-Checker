@@ -1,0 +1,16 @@
+{
+  "url": "Says women who need a sonogram in the eighth to 10th week of pregnancy have to get a transvaginal sonogram.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T07:29:35.535956",
+  "statements": [
+    {
+      "statement": "Women needing a sonogram between the eighth and tenth weeks of pregnancy must undergo a transvaginal sonogram",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.3,
+      "explanation": "There is no evidence provided in the web_sources or factcheck_sources to verify the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

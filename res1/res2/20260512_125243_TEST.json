@@ -1,0 +1,29 @@
+{
+  "url": "Wealthy taxpayers, not middle-income earners, get most of the deductions in the tax code.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T12:52:43.048799",
+  "statements": [
+    {
+      "statement": "Wealthy taxpayers, not middle-income earners, get most of the deductions in the tax code.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The evidence from Politifact and NPR sources indicates that the majority of tax deductions benefit wealthier taxpayers more than middle-income earners. The Tax Policy Center analysis shows that the top fifth of earners receive two-thirds of the total savings from individual income tax breaks, with the top 5% alone receiving 41% of the benefits. This is further supported by statements from experts who note that higher earners have more to deduct and pay higher tax rates, thus benefiting disproportionately.",
+      "key_evidence": [
+        "The Tax Policy Center analysis shows that the top fifth of earners get two-thirds of the total savings from individual income tax breaks.",
+        "Experts state that wealthier people pay higher tax rates and tend to get more benefit from deductions than lower-income earners."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/aug/29/paul-ryan/ryan-says-wealthy-taxpayers-get-most-deductions-ta/",
+        "https://www.npr.org/2025/11/05/nx-s1-5590112/trump-beautiful-bill-taxes-republican-rich-wealthy",
+        "https://www.theguardian.com/commentisfree/2026/apr/15/tax-day-united-states-unequal-taxation",
+        "https://apnews.com/article/trump-tax-bill-hurts-poor-helps-rich-cbo-f3d9d46ca3e829d6b850dca30b91a2b6",
+        "https://apnews.com/article/trump-tax-cuts-food-stamps-6542e448a2f6ed7b93ab8f7fe84ac53a"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/trump-tax-cuts-food-stamps-6542e448a2f6ed7b93ab8f7fe84ac53a",
+        "https://apnews.com/article/bbd344ade2b74e17a172ac5a371ba756",
+        "https://apnews.com/article/tax-cuts-jobs-act-trump-treasury-agenda-f4031196e0d69d0a1630e3b06b6d3cd7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "url": "\"My opponent here has accepted money from Freddie Mac, Fannie Mae (and) hosted subprime mortgage seminars.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-07T06:58:19.912992",
+  "statements": [
+    {
+      "statement": "The opponent has received funding from Freddie Mac and Fannie Mae",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.0,
+      "explanation": "There is no evidence provided to either support or refute the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    },
+    {
+      "statement": "The opponent hosted subprime mortgage seminars",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.0,
+      "explanation": "There is no evidence provided in the web_sources or factcheck_sources to verify or refute the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

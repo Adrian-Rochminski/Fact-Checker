@@ -1,0 +1,26 @@
+{
+  "url": "\"In the last few months alone, we have apprehended extremists within our borders who were sent here from the border region of Afghanistan and Pakistan to commit new acts of terror.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-07T07:27:03.387481",
+  "statements": [
+    {
+      "statement": "Extremists from the border region of Afghanistan and Pakistan were apprehended within the country's borders in the last few months.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.7,
+      "explanation": "The evidence discusses Pakistan's military operations and airstrikes targeting TTP hideouts within Afghanistan, indicating that there have been actions taken against extremists from the border region. However, it does not explicitly mention apprehensions of these individuals 'within the country's borders' as stated in the original statement.",
+      "key_evidence": [
+        "Pakistan conducted airstrikes on TTP hideouts in Khost and Paktika provinces within Afghanistan",
+        "Casualties were reported from these operations"
+      ],
+      "web_sources": [
+        "https://thepakistandaily.com/escalating-terrorism-al-qaeda-iskp-and-ttp-afghanistans-role-in-regional-instability/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/pakistan-afghanistan-militants-strikes-border-b849ad97b462de8067d1b7f20ffd9f9e",
+        "https://apnews.com/article/pakistan-militants-ptt-afghanistan-border-8ddc968217dec7c18bc039808a618d01",
+        "https://apnews.com/article/pakistan-militants-killed-afghanistan-border-5462df2546f805cb7d972e88bfac5b29",
+        "https://apnews.com/article/pakistan-military-killed-militant-southwest-balochistan-7dfdd26b855b3a52c649da4e4f64fcc1"
+      ]
+    }
+  ]
+}

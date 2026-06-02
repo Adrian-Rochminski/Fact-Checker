@@ -1,0 +1,27 @@
+{
+  "url": "Newly Elected Republican Senators Sign Pledge to Eliminate Food Stamp Program in 2015.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T07:50:44.088692",
+  "statements": [
+    {
+      "statement": "Republican senators elected pledged to eliminate the food stamp program in 2015",
+      "verdict": "FALSE",
+      "confidence": 1.0,
+      "explanation": "The statement is false because the source of the information was a satirical website, and the story about Republican senators signing a pledge to eliminate the food stamp program in 2015 was fabricated.",
+      "key_evidence": [
+        "The Daily Leak is one of a growing number of websites that run 'satire' -- or more accurately, as we’ve noted, fake news.",
+        "More than 115,000 social media users passed along a story headlined, \"Newly Elected Republican Senators Sign Pledge to Eliminate Food Stamp Program in 2015.\" But they failed to do due diligence and were snookered, since the story came from a publication that bills itself (quietly) as a 'satirical, parody website.' We rate the claim Pants on Fire."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/jan/06/facebook-posts/do-all-new-republican-senators-favor-eliminating-f/",
+        "https://www.ajc.com/news/state--regional-govt--politics/viral-facebook-post-new-gop-senators-tying-nix-food-stamps-bogus/3OheuOqrj6kHXEq1h3iS3K/?mode=new",
+        "https://api.politifact.com/factchecks/2015/jan/06/facebook-posts/do-all-new-republican-senators-favor-eliminating-f/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/united-states-government-united-states-congress-b5f3e54f4d674d6fbbfbc781b66765ca",
+        "https://apnews.com/article/---b939b9414e5847c1abc8d374f351fdb1",
+        "https://apnews.com/united-states-government-united-states-congress-7170baad122a4044b84a04a4b49ec87c"
+      ]
+    }
+  ]
+}

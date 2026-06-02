@@ -1,0 +1,21 @@
+{
+  "url": "The United States is about to have the smallest Army since before WWII, the smallest Navy since WWI and the smallest Air Force ever.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T11:17:44.240441",
+  "statements": [
+    {
+      "statement": "The current size of the US Army is smaller than at any point since before WWII",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The current size of the US Army is indeed smaller than at many points since before WWII, but without specific historical data on army sizes from that era, it's not definitively verifiable to say 'at any point'. The evidence shows a reduction in force structure and ongoing recruiting challenges leading to fewer filled positions.",
+      "key_evidence": [
+        "The U.S. Army is slashing the size of its force by about 24,000",
+        "the total number of active-duty soldiers right now is about 445,000"
+      ],
+      "web_sources": [
+        "https://apnews.com/article/army-cuts-soldiers-recruiting-shortfall-9f2f41cbe512f6330ce6008709e3435b"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

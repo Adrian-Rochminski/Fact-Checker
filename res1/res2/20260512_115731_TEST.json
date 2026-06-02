@@ -1,0 +1,21 @@
+{
+  "url": "The Democrats in the Senate last year introduced a constitutional amendment to repeal the free speech protections of the First Amendment.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T11:57:31.396723",
+  "statements": [
+    {
+      "statement": "The Democrats in the Senate last year introduced a constitutional amendment to repeal the free speech protections of the First Amendment.",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because the proposed constitutional amendment did not aim to repeal free speech protections of the First Amendment. Instead, it sought to regulate campaign finance and spending limits on candidates and others influencing elections. While some experts argue that such regulations could impact certain aspects of political speech, no evidence supports the claim that this would lead to a complete repeal of free speech rights.",
+      "key_evidence": [
+        "The text of Senate Joint Resolution 19 does not mention freedom of speech or the First Amendment directly.",
+        "Experts and scholars generally agree that while the amendment could impact campaign finance, it does not represent an outright repeal of free speech protections."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/dec/22/ted-cruz/ted-cruz-overstates-effect-proposed-constitutional/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

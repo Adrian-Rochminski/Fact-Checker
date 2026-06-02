@@ -1,0 +1,22 @@
+{
+  "url": "A far different picture from the prior eight years, which saw 115 increases in taxes and fees.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T14:32:29.268315",
+  "statements": [
+    {
+      "statement": "A far different picture from the prior eight years, which saw 115 increases in taxes and fees.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is supported by the evidence from PolitiFact, which rated Chris Christie's claim as True. The evidence shows that there were indeed 115 increases in taxes and fees over the eight years before Christie became governor, aligning with his statement.",
+      "key_evidence": [
+        "Christie said, 'A far different picture from the prior eight years, which saw 115 increases in taxes and fees,' during his State of the State address.",
+        "Republicans provided a list that included tax and fee hikes as well as tax policy changes between fiscal years 2003 and 2010."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2013/jan/10/chris-christie/chris-christie-says-taxes-fees-raised-115-times-8-/",
+        "https://api.politifact.com/factchecks/2013/jan/10/chris-christie/chris-christie-says-taxes-fees-raised-115-times-8-/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "url": "Milwaukee County taxpayers paid $370,000 to settle a lawsuit over a decision by Sheriff David A. Clarke Jr. to use untrained corrections officers rather than deputies to patrol the lakefront.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T13:11:37.639179",
+  "statements": [
+    {
+      "statement": "Milwaukee County taxpayers paid $370,000 to settle a lawsuit over a decision by Sheriff David A. Clarke Jr. to use untrained corrections officers rather than deputies to patrol the lakefront.",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because it conflates two separate cases involving the use of corrections officers for lakefront patrols and overtime work at the jail. While the $370,000 settlement did occur due to Clarke's decision to use untrained corrections officers, this was part of a larger arbitration case that involved multiple issues.",
+      "key_evidence": [
+        "The $370,000 settlement was for an unrelated case involving overtime work at the jail and not directly related to lakefront patrols.",
+        "Clarke's decision to use untrained corrections officers for lakefront patrols led to a different set of complaints from the deputies' union."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2014/jul/29/chris-moews/chris-moews-says-clarke-decision-lakefront-patrols/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

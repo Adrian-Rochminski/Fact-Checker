@@ -1,0 +1,25 @@
+{
+  "url": "We are only inches away from ceasing to be a free market economy.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T12:40:02.806997",
+  "statements": [
+    {
+      "statement": "We are only inches away from ceasing to be a free market economy.",
+      "verdict": "MISLEADING",
+      "confidence": 0.7,
+      "explanation": "The statement is misleading because it exaggerates the extent of government intervention in the economy and implies an imminent shift away from a free market system. While there has been an increase in government spending as a percentage of GDP, this does not necessarily equate to a significant threat to economic freedom or a move towards socialism. The data shows that government spending was relatively stable for over a decade before increasing slightly, and even at 40%, it is within the range considered by some experts as still compatible with a free market economy.",
+      "key_evidence": [
+        "Government spending has increased but remains within historical ranges (30.4% to 32.9%) and only reached 38% in recent years, which is not unprecedented or catastrophic for economic freedom.",
+        "The tax burden has been falling modestly over the past few years, indicating a reduction rather than an increase in government intervention.",
+        "International comparisons show that the U.S. ranks high on various measures of economic freedom, even according to conservative think tanks like the Heritage Foundation."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/jun/02/mitt-romney/mitt-romney-says-us-only-inches-away-ceasing-be-fr/",
+        "https://c4ss.org/content/tag/markets-not-capitalism/page/8",
+        "https://www.politifact.com/factchecks/2011/aug/12/mitt-romney/mitt-romney-gets-another-pants-fire-saying-were-in/",
+        "https://c4ss.org/content/29172"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "url": "The Republicans have 2 percent of the Muslim vote.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T04:48:26.158350",
+  "statements": [
+    {
+      "statement": "Republicans hold 2 percent of the Muslim vote",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.3,
+      "explanation": "The provided evidence does not contain specific data or statistics that can verify the exact percentage of Muslim votes held by Republicans.",
+      "key_evidence": [
+        "Muslims are a key voting bloc that has traditionally leaned Democratic but have shown some alignment with Republicans on certain topics in recent years.",
+        "There is no direct mention or statistic about Republicans holding exactly 2 percent of the Muslim vote."
+      ],
+      "web_sources": [
+        "https://www.newsweek.com/muslim-voters-republican-party-gop-midterms-trump-11665343",
+        "https://michaelcarbonara.com/religion-in-us-politics-muslim-voters/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/7abead04533f42f99e78f697ba7af091"
+      ]
+    }
+  ]
+}

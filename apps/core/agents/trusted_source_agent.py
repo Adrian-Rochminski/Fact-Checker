@@ -1,5 +1,5 @@
 from typing import List, Dict, Any
-from langchain.tools import Tool
+from langchain_core.tools import Tool
 from .agent import BaseAgent
 from ..sourcesmanager import TrustedSourcesManager
 import json
@@ -8,6 +8,7 @@ import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 import re
+from django.conf import settings
 
 logger = logging.getLogger(__name__)
 
@@ -20,7 +21,7 @@ class TrustedSourceSearchAgent(BaseAgent):
         logger.info(f"Initialized with {len(self.source_manager.get_active())} active trusted sources")
 
     def get_instruction_file(self) -> str:
-        return "trusted_source_search"
+        return "Trusted_source_agent"
 
     def get_default_instructions(self) -> str:
         return """You are a Trusted Source Search Specialist.
@@ -63,7 +64,11 @@ class TrustedSourceSearchAgent(BaseAgent):
 
             for source in sources:
                 try:
-                    results = self._search_single_source(source, query)
+                    if source.get('source_type') == 'fact_checker_api':
+                        results = self._search_api_source(source, query)
+                    else:
+                        results = self._search_single_source(source, query)
+
                     if results:
                         all_results.extend(results)
                         logger.info(f"  ✓ {source['display_name']}: {len(results)} results")
@@ -85,18 +90,90 @@ class TrustedSourceSearchAgent(BaseAgent):
                 "query": query,
                 "sources_searched": len(sources),
                 "total_results": len(all_results),
-                "results": all_results[:15]  # Top 15 results
+                "results": all_results[:15]
             }, indent=2, ensure_ascii=False)
 
         except Exception as e:
             logger.error(f"Error in trusted source search: {str(e)}")
-            return json.dumps({
-                "error": str(e),
-                "query": query,
-                "results": []
-            })
+            return json.dumps({"error": str(e), "query": query, "results": []})
+
+    def _search_api_source(self, source: Dict, query: str) -> List[Dict]:
+        """Handle API-based sources like Google Fact Check Tools API"""
+        if source['name'] == 'google_fact_check':
+            return self._search_google_fact_check(query)
+        return []
+
+    def _search_google_fact_check(self, query: str) -> List[Dict]:
+        try:
+            api_key = getattr(settings, 'GOOGLE_API_KEY', '')
+            if not api_key:
+                logger.warning("GOOGLE_API_KEY not set, skipping Google Fact Check API")
+                return []
+
+            r = requests.get(
+                'https://factchecktools.googleapis.com/v1alpha1/claims:search',
+                params={'query': query, 'languageCode': 'en', 'pageSize': 10, 'key': api_key},
+                timeout=10
+            )
+            r.raise_for_status()
+            data = r.json()
+
+            results = []
+            for claim in data.get('claims', []):
+                for review in claim.get('claimReview', []):
+                    results.append({
+                        "source_name": "google_fact_check",
+                        "source_display_name": review.get('publisher', {}).get('name', 'Unknown'),
+                        "source_type": "fact_checker_api",
+                        "credibility": "very_high",
+                        "title": claim.get('text', '')[:200],
+                        "url": review.get('url', ''),
+                        "snippet": f"Rating: {review.get('textualRating', '')} | Claim by: {claim.get('claimant', 'Unknown')}",
+                        "rating": review.get('textualRating', ''),
+                        "claimant": claim.get('claimant', ''),
+                        "language": "en"
+                    })
+
+            return results
+
+        except Exception as e:
+            logger.error(f"Google Fact Check API error: {e}")
+            return []
+
+    def _search_via_ddgs(self, source: Dict, query: str) -> List[Dict]:
+        """Search a JS-rendered source via DDGS site: restriction."""
+        try:
+            from ddgs import DDGS
+            domain = source['base_url'].replace('https://', '').replace('http://', '').rstrip('/')
+            hits = list(DDGS().text(f"{query} site:{domain}", max_results=5))
+            results = []
+            for r in hits:
+                url = r.get('href', '')
+                title = r.get('title', '')
+                snippet = r.get('body', '')
+                if not url or not title or source['base_url'] not in url:
+                    continue
+                results.append({
+                    "source_name": source['name'],
+                    "source_display_name": source['display_name'],
+                    "source_type": source['source_type'],
+                    "credibility": source['credibility'],
+                    "title": title,
+                    "url": url,
+                    "snippet": snippet,
+                    "country": source.get('country', ''),
+                    "language": source.get('language', 'en'),
+                })
+            return results
+        except Exception as e:
+            logger.warning(f"DDGS fallback failed for {source['name']}: {e}")
+            return []
 
     def _search_single_source(self, source: Dict, query: str) -> List[Dict]:
+        # AP News is JS-rendered — use DDGS site-restricted search instead
+        if source['name'] == 'apnews':
+            return self._search_via_ddgs(source, query)
+
         try:
             search_url = source['search_url'].format(query=query.replace(' ', '+'))
 
@@ -151,7 +228,12 @@ class TrustedSourceSearchAgent(BaseAgent):
             seen_urls = set()
             unique_results = []
             for r in results:
-                if r['url'] not in seen_urls and len(r['title']) > 20:
+                # Skip navigation pages, category pages, and junk
+                snippet = r.get('snippet', '')
+                if (r['url'] not in seen_urls
+                        and len(r['title']) > 20
+                        and len(snippet) > 30
+                        and not any(skip in r['url'] for skip in ['/newsletters', '/search', '/about', '/policy', '/feedback', '/category', '/tag', '/terms', '/privacy', '/contact', '/cookie', '/editorialguidelines'])):
                     seen_urls.add(r['url'])
                     unique_results.append(r)
 
@@ -267,19 +349,37 @@ class TrustedSourceSearchAgent(BaseAgent):
 
     def search_with_content(self, query: str, max_articles: int = 3) -> List[Dict[str, Any]]:
         results = self.search(query)
-        for i, result in enumerate(results[:max_articles]):
+        enriched = []
+        for result in results:
+            if len(enriched) >= max_articles:
+                break
+            # Skip nav/junk results before fetching content
+            title = result.get('title', '')
+            snippet = result.get('snippet', '')
+            if not title or title.strip() == snippet.strip():
+                logger.debug(f"Skipping nav/junk result: {result.get('url')}")
+                continue
+            url = result.get('url', '')
+            # Skip live blogs — JS-rendered, always return 0 chars
+            if '/live/' in url:
+                logger.debug(f"Skipping live blog URL: {url}")
+                continue
             try:
-                url = result.get('url')
                 if url:
                     content_json = self._extract_content(url)
                     content_data = json.loads(content_json)
-                    result['full_content'] = content_data.get('content', '')
-                    logger.info(f"Extracted content for result {i + 1}/{max_articles}")
+                    full_content = content_data.get('content', '')
+                    if len(full_content) < 200:
+                        logger.debug(f"Skipping thin content from {url} ({len(full_content)} chars)")
+                        continue
+                    result['full_content'] = full_content
+                    enriched.append(result)
+                    logger.info(f"Extracted content for trusted result ({len(full_content)} chars): {url}")
             except Exception as e:
                 logger.warning(f"Failed to extract content from {url}: {str(e)}")
-                result['full_content'] = ''
 
-        return results
+        logger.info(f"Trusted sources: {len(enriched)} results with usable content")
+        return enriched
 
     def reload_sources(self):
         self.source_manager = TrustedSourcesManager()

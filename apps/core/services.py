@@ -2,8 +2,11 @@ from datetime import datetime
 from typing import List, Dict, Any
 import logging
 import json
+import re
+import gc
 import tiktoken
-from apps.core.models import ArticleCheckInput, ArticleCheckOutput, ArticleStructure, Statements, UserPostsOutput, \
+from pathlib import Path
+from apps.core.models import ArticleCheckInput, ArticleCheckOutput, ArticleStructure, Statements, UserPostsOutput, ArticleCheckSingleClaim, \
     UserAnalysis, PostCheckInput, UserPostsInput, PostCheckOutput, PostStructure, VerdictEnum
 from apps.core.utils import extract_article_from_url
 from apps.core.models import ErrorEnum
@@ -15,6 +18,14 @@ from apps.core.agents.trusted_source_agent import TrustedSourceSearchAgent
 from apps.core.agents.information_filter_agent import RelevanceFilterAgent
 
 logger = logging.getLogger(__name__)
+
+_service_instance: "FactCheckerService | None" = None
+
+def get_service() -> "FactCheckerService":
+    global _service_instance
+    if _service_instance is None:
+        _service_instance = FactCheckerService()
+    return _service_instance
 
 
 def calculate_tokens(text: str, model_name:  str = "magistral") -> int:
@@ -239,59 +250,234 @@ class FactCheckerService:
                 web_evidence = self.web_search_agent._search_web(statement.statement_text)
                 web_evidence = json.loads(web_evidence)["results"]
                 logger.info(f"  - Found {len(web_evidence)} web sources")
-                verified_web_evidence = []
+
+                snippet_passed = []
                 for evidence in web_evidence:
+                    filter_output = self.relevance_filter_agent.assess_result_relevance(
+                        statement.statement_text, evidence
+                    )
+                    if filter_output["is_relevant"]:
+                        snippet_passed.append(evidence)
+                logger.info(f"  - {len(snippet_passed)}/{len(web_evidence)} passed snippet filter")
+
+                verified_web_evidence = []
+                for evidence in snippet_passed[:8]:
                     try:
                         data = extract_article_from_url(ArticleCheckInput(url=evidence["url"]))
                         evidence["content"] = data.content
-                        filter_output =   self.relevance_filter_agent.assess_result_relevance(statement.statement_text, evidence)
+                        filter_output = self.relevance_filter_agent.assess_result_relevance(
+                            statement.statement_text, evidence
+                        )
                         if filter_output["is_relevant"]:
                             verified_web_evidence.append(evidence)
+                            if len(verified_web_evidence) >= 5:
+                                break
                     except Exception as e:
-                        evidence["relevance"] = False
+                        logger.warning(f"Scrape failed for {evidence.get('url')}: {e}")
+                logger.info(f"  - {len(verified_web_evidence)} results passed full-content filter")
 
-                trusted_source_data = self.trusted_search_agent.search_with_content(query=statement.statement_text, max_articles=3)
-                print(trusted_source_data)
+                trusted_source_data = self.trusted_search_agent.search_with_content(query=statement.statement_text, max_articles=5)
+
+                filtered_trusted = []
+                for source in trusted_source_data:
+                    title = source.get("title", "")
+                    snippet = source.get("snippet", "")
+                    full_content = source.get("full_content", "")
+
+                    if title.strip() == snippet.strip():
+                        logger.debug(f"Skipping nav page: {source.get('url')}")
+                        continue
+
+                    filter_output = self.relevance_filter_agent.assess_result_relevance(
+                        statement.statement_text, {
+                            "title": title,
+                            "snippet": snippet,
+                            "content": full_content[:500],
+                            "url": source.get("url", "")
+                        }
+                    )
+                    if filter_output["is_relevant"]:
+                        filtered_trusted.append(source)
+                logger.info(f"  - {len(filtered_trusted)}/{len(trusted_source_data)} trusted sources passed relevance filter")
+
+                MAX_CONTENT_CHARS = 20000
+                for ev in verified_web_evidence:
+                    if ev.get("content"):
+                        ev["content"] = ev["content"][:MAX_CONTENT_CHARS]
+                for src in filtered_trusted:
+                    if src.get("full_content"):
+                        src["full_content"] = src["full_content"][:MAX_CONTENT_CHARS]
 
                 verdict = self.verification_agent.verify(
                     statement=statement.statement_text,
                     web_evidence=verified_web_evidence,
-                    factcheck_evidence=trusted_source_data,
+                    factcheck_evidence=filtered_trusted,
                 )
-                # logger.info(f"  - Verdict: {verdict['verdict']} (confidence: {verdict['confidence']})")
-                #
-                # verification_result = VerificationResult(
-                #     statement=statement.statement_text,
-                #     verdict=verdict['verdict'].lower(),
-                #     confidence=verdict['confidence'],
-                #     explanation=verdict['explanation'],
-                #     evidence_used=verdict.get('key_evidence', []),
-                #     caveats=verdict.get('caveats', [])
-                # )
-                # verification_results.append(verification_result)
+                logger.info(f"  - Verdict: {verdict['verdict']} (confidence: {verdict['confidence']})")
 
-                # for source in web_evidence[:3]:
-                #     try:
-                #         source_info = SourceInfo(
-                #             title=source.get('title', 'Untitled'),
-                #             url=source.get('url', 'https://example.com'),
-                #             source_type='news',
-                #             relevance_score=0.8,
-                #             credibility_score=0.7,
-                #             excerpt=source.get('snippet', '')[:300],
-                #             notes=f"Found for statement: {statement.statement_text[:50]}"
-                #         )
-                #         all_sources.append(source_info)
-                #     except Exception as e:
-                #         logger.error(f"Error creating SourceInfo: {str(e)}")
+                verification_results.append({
+                    "statement": statement.statement_text,
+                    "source_text": statement.source_text,
+                    "verdict": verdict["verdict"],
+                    "confidence": verdict["confidence"],
+                    "explanation": verdict.get("explanation", ""),
+                    "key_evidence": verdict.get("key_evidence", []),
+                    "web_sources": [e.get("url") for e in verified_web_evidence],
+                    "trusted_sources": [s.get("url") for s in filtered_trusted],
+                })
+                    
+                    
+                logger.info(f"✓ Process done for statement {statement.statement_text}")
+
+                self._save_results(article_input.url, article_data.title, verification_results)
+                gc.collect()
 
             logger.info(f"✓ Completed verification of {len(statements)} statements")
+
+            self._save_results(article_input.url, article_data.title, verification_results)
 
             return ArticleCheckOutput(
                 content=article_data.content,
                 statements=verification_results,
                 errors=None
             )
+
+        except Exception as e:
+            logger.error(f"Error in review_article pipeline: {str(e)}", exc_info=True)
+            return ArticleCheckOutput(
+                errors=[ErrorEnum.PROCESSING_ERROR]
+            )
+            
+    def review_article_test(self, article_input: ArticleCheckSingleClaim) -> ArticleCheckOutput:
+        try:
+            logger.info(f"Starting fact-check pipeline for claim: {article_input.claim}")
+
+            mapped_data = {
+                'content': article_input.claim,
+                'title': 'TEST',
+                'author': 'TEST',
+                'source_url': 'TEST',
+                'published_date':'TEST',
+                'language': 'TEST',
+                'comments': 'TEST',
+                'tags': 'TEST',
+                'categories': 'TEST'
+            }
+            article_data = ArticleStructure(**mapped_data)
+            logger.info(f"✓ Extracted article: {article_data.title}")
+            logger.info(article_data)
+            statements = [Statements(
+                        source_text=article_input.claim,
+                        statement_text=article_input.claim
+                    )]
+            logger.info(f"✓ Extracted {len(statements)} statements")
+
+            if not statements:
+                logger.warning("No statements extracted from article")
+                return ArticleCheckOutput(
+                    errors=[ErrorEnum.PROCESSING_ERROR],
+                )
+
+            verification_results = []
+            all_sources = []
+
+            for idx, statement in enumerate(statements):
+                logger.info(f"Processing statement {idx + 1}/{len(statements)}: {statement.statement_text[:50]}...")
+
+                web_evidence = self.web_search_agent._search_web(statement.statement_text)
+                web_evidence = json.loads(web_evidence)["results"]
+                logger.info(f"  - Found {len(web_evidence)} web sources")
+
+                snippet_passed = []
+                for evidence in web_evidence:
+                    filter_output = self.relevance_filter_agent.assess_result_relevance(
+                        statement.statement_text, evidence
+                    )
+                    if filter_output["is_relevant"]:
+                        snippet_passed.append(evidence)
+                logger.info(f"  - {len(snippet_passed)}/{len(web_evidence)} passed snippet filter")
+
+                verified_web_evidence = []
+                for evidence in snippet_passed[:8]:
+                    try:
+                        data = extract_article_from_url(ArticleCheckInput(url=evidence["url"]))
+                        evidence["content"] = data.content
+                        filter_output = self.relevance_filter_agent.assess_result_relevance(
+                            statement.statement_text, evidence
+                        )
+                        if filter_output["is_relevant"]:
+                            verified_web_evidence.append(evidence)
+                            if len(verified_web_evidence) >= 5:
+                                break
+                    except Exception as e:
+                        logger.warning(f"Scrape failed for {evidence.get('url')}: {e}")
+                logger.info(f"  - {len(verified_web_evidence)} results passed full-content filter")
+
+                trusted_source_data = self.trusted_search_agent.search_with_content(query=statement.statement_text, max_articles=5)
+
+                filtered_trusted = []
+                for source in trusted_source_data:
+                    title = source.get("title", "")
+                    snippet = source.get("snippet", "")
+                    full_content = source.get("full_content", "")
+
+                    if title.strip() == snippet.strip():
+                        logger.debug(f"Skipping nav page: {source.get('url')}")
+                        continue
+
+                    filter_output = self.relevance_filter_agent.assess_result_relevance(
+                        statement.statement_text, {
+                            "title": title,
+                            "snippet": snippet,
+                            "content": full_content[:500],
+                            "url": source.get("url", "")
+                        }
+                    )
+                    if filter_output["is_relevant"]:
+                        filtered_trusted.append(source)
+                logger.info(f"  - {len(filtered_trusted)}/{len(trusted_source_data)} trusted sources passed relevance filter")
+
+                MAX_CONTENT_CHARS = 20000
+                for ev in verified_web_evidence:
+                    if ev.get("content"):
+                        ev["content"] = ev["content"][:MAX_CONTENT_CHARS]
+                for src in filtered_trusted:
+                    if src.get("full_content"):
+                        src["full_content"] = src["full_content"][:MAX_CONTENT_CHARS]
+
+                verdict = self.verification_agent.verify(
+                    statement=statement.statement_text,
+                    web_evidence=verified_web_evidence,
+                    factcheck_evidence=filtered_trusted,
+                )
+                logger.info(f"  - Verdict: {verdict['verdict']} (confidence: {verdict['confidence']})")
+
+                verification_results.append({
+                    "statement": statement.statement_text,
+                    "source_text": statement.source_text,
+                    "verdict": verdict["verdict"],
+                    "confidence": verdict["confidence"],
+                    "explanation": verdict.get("explanation", ""),
+                    "key_evidence": verdict.get("key_evidence", []),
+                    "web_sources": [e.get("url") for e in verified_web_evidence],
+                    "trusted_sources": [s.get("url") for s in filtered_trusted],
+                })
+                    
+                    
+                logger.info(f"✓ Process done for statement {statement.statement_text}")
+
+                self._save_results(article_input.claim, article_data.title, verification_results)
+                gc.collect()
+
+            logger.info(f"✓ Completed verification of {len(statements)} statements")
+
+            self._save_results(article_input.claim, article_data.title, verification_results)
+
+            return ArticleCheckOutput(
+                content=article_data.content,
+                statements=verification_results,
+                errors=[ErrorEnum.NONE]
+                )
 
         except Exception as e:
             logger.error(f"Error in review_article pipeline: {str(e)}", exc_info=True)
@@ -426,6 +612,31 @@ class FactCheckerService:
                 "success": False,
                 "error": str(e)
             }
+
+    def _save_results(self, url: str, title: str, results: List[Dict]) -> None:
+        try:
+            results_dir = Path(__file__).parent.parent.parent / "results"
+            results_dir.mkdir(exist_ok=True)
+
+            # Build filename from title (fallback to URL), sanitized
+            name = title or url
+            slug = re.sub(r'[^\w\s-]', '', name)[:60].strip()
+            slug = re.sub(r'[\s]+', '_', slug)
+            timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+            filename = results_dir / f"{timestamp}_{slug}.json"
+
+            payload = {
+                "url": url,
+                "title": title,
+                "timestamp": datetime.now().isoformat(),
+                "statements": results,
+            }
+            with open(filename, "w", encoding="utf-8") as f:
+                json.dump(payload, f, indent=2, ensure_ascii=False)
+
+            logger.info(f"Results saved to {filename}")
+        except Exception as e:
+            logger.error(f"Failed to save results: {e}")
 
     def get_agent_status(self) -> Dict[str, Any]:
         return {

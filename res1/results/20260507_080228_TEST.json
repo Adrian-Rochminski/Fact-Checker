@@ -1,0 +1,35 @@
+{
+  "url": "Nine hundred people have been fired since I became secretary (of Veterans Affairs). Weve got 60 people that we fired who have manipulated wait times.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T08:02:28.280332",
+  "statements": [
+    {
+      "statement": "900 people were fired after the individual became the Secretary of Veterans Affairs",
+      "verdict": "FALSE",
+      "confidence": 0.9,
+      "explanation": "The statement that 900 people were fired after the individual became the Secretary of Veterans Affairs is misleading because more than half of those terminations were probationary employees, meaning they had been working for less than a year and thus may not have been present during the scandal. Additionally, only 14 individuals were actually removed or resigned in lieu of removal due to wait-time manipulation issues.",
+      "key_evidence": [
+        "More than half (487 out of 900) of those terminated were probationary employees",
+        "Only 14 people were removed for directly manipulating wait times"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/feb/20/robert-mcdonald/va-secretary-claims-900-firings-60-related-wait-ti/"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "60 individuals were fired for manipulating wait times",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The statement that 60 individuals were fired for manipulating wait times is not supported by the evidence provided in the PolitiFact article. As of mid-February, only 14 employees had been terminated due to the scandal, with another five directors or officers removed as well.",
+      "key_evidence": [
+        "As of mid February, 14 employees had been ousted in one way or another due to the scandal, with another five directors or officers removed as well.",
+        "Other employees were disciplined without being terminated."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/feb/20/robert-mcdonald/va-secretary-claims-900-firings-60-related-wait-ti/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

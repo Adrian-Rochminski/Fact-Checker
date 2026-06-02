@@ -1,0 +1,23 @@
+{
+  "url": "Eliminating earmarks \"would make barely a drop in the bucket with regard to the national debt, the deficit.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-12T11:37:41.822497",
+  "statements": [
+    {
+      "statement": "Eliminating earmarks \"would make barely a drop in the bucket with regard to the national debt, the deficit.\"",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is supported by evidence from PolitiFact, which graded Bob Barr's claim as 'Mostly True.' The evidence shows that earmarks contribute only a small portion of the national debt and deficit, with figures indicating that even at their peak, earmarks accounted for less than 20% of the annual deficit. This suggests that eliminating earmarks would have minimal impact on the overall national debt.",
+      "key_evidence": [
+        "Earmarks totaled $17 billion in fiscal 2007, only about 10 percent of the deficit that year.",
+        "Even at their peak in 2005, when earmarks hit $52 billion, according to the Congressional Research Service and the OMB, that was only 16 percent of that year's deficit of $318 billion."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2008/may/13/bob-barr/billions-of-difference-amounts-to-not-much/",
+        "https://archive.thinkprogress.org/bob-barr-wins-libertarian-party-nomination-f5160501d3ff/",
+        "https://apnews.com/article/biden-mccarthy-debt-deficit-8efddbd5813b019325586e9290549873"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

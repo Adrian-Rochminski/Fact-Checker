@@ -1,0 +1,21 @@
+{
+  "url": "Last year, ExxonMobil made $19 billion in profit. Guess what. They paid zero in taxes. They got a $156 million refund from the IRS.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T05:13:48.359387",
+  "statements": [
+    {
+      "statement": "ExxonMobil's profit was $19 billion last year",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is partially true because while ExxonMobil's profit was indeed very high, it was $19.66 billion in the third quarter alone, not for the entire last year.",
+      "key_evidence": [
+        "ExxonMobil broke records with its profits in the third quarter, raking in $19.66 billion in net income.",
+        "The Irving, Texas company said Friday that it booked $112.07 billion in quarterly revenue, more than double the revenue it received last year during the same period."
+      ],
+      "web_sources": [],
+      "trusted_sources": [
+        "https://apnews.com/article/business-darren-woods-84bdc36bfb48b8e23b5365ad83428d26"
+      ]
+    }
+  ]
+}

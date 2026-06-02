@@ -1,0 +1,16 @@
+{
+  "url": "Last year it was discovered that Rhode Islands public employees ranked 4th in average pay, while the private sector ranked 23rd.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T02:54:09.215861",
+  "statements": [
+    {
+      "statement": "Rhode Island's public employees had the 4th highest average pay",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to support or refute the statement about Rhode Island's public employees having the 4th highest average pay.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "url": "Says the U.S. Senate has passed a budget over the last three years called the Budget Control Act.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T07:01:49.655600",
+  "statements": [
+    {
+      "statement": "The U.S. Senate passed a budget called the Budget Control Act in one of the last three years",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The Budget Control Act was passed in 2011, not within the last three years.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

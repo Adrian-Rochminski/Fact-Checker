@@ -1,0 +1,34 @@
+{
+  "url": "Ethanol reduced gas prices by 89 cents per gallon in 2010, and if ethanol disappeared, gas prices could rise by as much as 92 percent.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T02:50:00.792574",
+  "statements": [
+    {
+      "statement": "Ethanol reduced gas prices by 89 cents per gallon in 2010",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement that ethanol reduced gas prices by 89 cents per gallon in 2010 is supported by a study from Iowa State University cited in the evidence, but this figure seems to be an extreme case under specific conditions and not reflective of the average impact over the period studied (2000-2010). The study suggests that ethanol suppressed gasoline prices by an average of 25 cents per gallon between 2000 and 2010, with a more significant reduction in 2010.",
+      "key_evidence": [
+        "The growth in ethanol production from 2000 – 2010 has suppressed gasoline prices by an average of 25 cents per gallon and 89 cents per gallon in 2010.",
+        "Motorists in the Midwest got nowhere near the ostensible 23-cent relative advantage from ethanol, compared to the poor saps on the East Coast."
+      ],
+      "web_sources": [
+        "https://www.instituteforenergyresearch.org/biofuel/does-ethanol-make-gasoline-cheaper/"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Gas prices could rise by up to 92 percent if ethanol disappeared",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement that gas prices could rise by up to 92 percent if ethanol disappeared is supported by a study cited in the evidence, but this scenario assumes an unrealistic immediate halt of ethanol production which is not likely to happen under current policies.",
+      "key_evidence": [
+        "Using mathematical modeling, the study concluded that in 2010, the presence of ethanol reduced gasoline prices by 89 cents per gallon. Meanwhile, the study said, if ethanol production came to an immediate halt, the estimated gasoline price increase would range from 41 percent to 92 percent."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/jul/01/renewable-fuels-association/industry-warns-gas-prices-would-rise-89-cents-with/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "url": "Economic inequality in Multnomah County has a face -- and a name. It has 90,000 faces and names -- the number of county residents who are still unemployed, or underemployed, in the wake of the 2008 Wall Street crash.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T03:50:14.813724",
+  "statements": [
+    {
+      "statement": "There are 90,000 unemployed or underemployed residents in Multnomah County",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The analysis conducted by Politifact indicates that the claim of 90,000 unemployed or underemployed residents in Multnomah County is not supported by the data provided by reliable sources such as the Oregon Employment Department and Worksystems.",
+      "key_evidence": [
+        "According to Amy Vander Vliet from the Oregon Employment Department, the correct figure for Multnomah County unemployment was 27,800 at the time of the claim.",
+        "Rick McKay's estimate of underemployment in both Washington and Multnomah counties combined was 68,000, with an estimated 40,800 residing in Multnomah County."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2014/may/16/jim-francesconi/does-multnomah-county-have-90000-people-who-are-un/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "url": "The DREAM Act was written by members of both parties. When it came up for a vote a year and a half ago, Republicans in Congress blocked it. The bill hadnt changed. ... The only thing that had changed was politics.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T03:26:26.836468",
+  "statements": [
+    {
+      "statement": "The DREAM Act was authored by members from both political parties.",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The DREAM Act was indeed introduced by Dick Durbin, a Democrat from Illinois, and Orrin Hatch, a Republican from Utah, indicating that it was authored by members of both political parties.",
+      "key_evidence": [
+        "Dick Durbin (D-IL) and Orrin Hatch (R-UT) introduced the Development, Relief, and Education for Alien Minors (DREAM) Act in 2001.",
+        "The DREAM Act has been a bipartisan effort since its introduction."
+      ],
+      "web_sources": [
+        "https://library.law.howard.edu/civilrightshistory/immigration/daca",
+        "https://guides.loc.gov/latinx-civil-rights/dream-act-daca",
+        "https://www.brookings.edu/articles/the-dream-act-a-bipartisan-opportunity/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

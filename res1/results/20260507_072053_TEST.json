@@ -1,0 +1,20 @@
+{
+  "url": "Says that according to a report, the tech sector now drives more than one-quarter of Austins economy.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T07:20:53.551711",
+  "statements": [
+    {
+      "statement": "The tech sector drives more than 25% of Austin's economy",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.7,
+      "explanation": "The provided evidence indicates significant growth in the tech sector and its importance to Austin's economy, but it does not explicitly state that the tech sector drives more than 25% of the city's economy.",
+      "key_evidence": [
+        "Between 2018 and 2023, the region's economy surged to become the top in the nation, with the tech sector alone experiencing an impressive 65% growth during that period."
+      ],
+      "web_sources": [
+        "https://www.southside.com/blog/post/2025-austin-economy-report"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

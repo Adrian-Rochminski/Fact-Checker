@@ -1,0 +1,38 @@
+{
+  "url": "There are 100 members of the U.S. Senate. Fifty-seven of them, including Russ Feingold, are lawyers. There are zero manufacturers and one accountant.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T05:01:14.508979",
+  "statements": [
+    {
+      "statement": "The U.S. Senate has 100 members.",
+      "verdict": "TRUE",
+      "confidence": 1.0,
+      "explanation": "The provided Wikipedia excerpt clearly states that the U.S. Senate has had 100 members since 1959, which aligns with the statement to verify.",
+      "key_evidence": [
+        "Each of the 50 states is represented by two senators who serve staggered six-year terms, for a total of 100 members.",
+        "The United States has had 50 states since 1959, thus the Senate has had 100 senators since 1959."
+      ],
+      "web_sources": [
+        "https://en.wikipedia.org/wiki/United_States_Senate",
+        "https://www.britannica.com/topic/United-States-senators-2236815",
+        "https://www.bbc.com/news/articles/cwygr9wzxy2o",
+        "https://www.theguardian.com/us-news/ng-interactive/2022/nov/15/house-election-results-2022-live-senate-us-midterm-state-map-latest-winners-congress"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "57 members of the U.S. Senate are lawyers.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement that there are 57 lawyers in the U.S. Senate is supported by a Congressional Research Service paper cited in PolitiFact's analysis, which shows that 57 members of the Senate graduated from law school. However, having a law degree does not necessarily mean one was a practicing attorney before entering politics.",
+      "key_evidence": [
+        "The Congressional Research Service paper showing 57 senators graduated from law school",
+        "PolitiFact's rating of 'Mostly True' for the claim"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2010/oct/22/ron-johnson/ron-johnson-says-there-are-57-lawyers-including-ru/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

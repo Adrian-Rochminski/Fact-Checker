@@ -1,0 +1,24 @@
+{
+  "url": "Under the Obama administration, we are drilling and producing more domestic energy supplies than we ever had before.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T11:58:24.360723",
+  "statements": [
+    {
+      "statement": "During the Obama administration, domestic energy production reached its highest level.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The provided web source indicates that domestic energy production, specifically oil and natural gas, reached record levels during the Obama administration compared to when he took office in 2009.",
+      "key_evidence": [
+        "current production level is well over double where it was when Barack Obama took office in 2009",
+        "U.S. crude oil production reached an all-time record of 13.29 million bbl/day in December 2023"
+      ],
+      "web_sources": [
+        "https://wattsupwiththat.com/2024/04/24/tracking-the-demise-of-the-u-s-green-energy-transition/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/588d1d2ed42143b6b97a25fa2b7d573e",
+        "https://apnews.com/125d72d0f0874a3ca7c5579d688657cc"
+      ]
+    }
+  ]
+}

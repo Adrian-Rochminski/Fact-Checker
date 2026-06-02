@@ -1,0 +1,31 @@
+{
+  "url": "Rhode Island has the worst maintained bridges in the United States of America . . . and we have the second worst maintained roads [behind] Alaska.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T02:26:25.321913",
+  "statements": [
+    {
+      "statement": "Rhode Island has the worst maintained bridges in the USA",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The evidence from 'States with Best and Worst Road and Bridge Infrastructure' indicates that Rhode Island ranks as the state with the worst road and bridge infrastructure, with 23 percent of its bridges considered deficient. Similarly, the Busbud blog post supports this by stating that a significant proportion (56.5%) of Rhode Island's bridges are deficient or obsolete.",
+      "key_evidence": [
+        "Roughly 53 percent of roads and 23 percent of bridges are considered deficient in Rhode Island",
+        "433 of the state’s 766 bridges (56.5 percent) are deficient or obsolete"
+      ],
+      "web_sources": [
+        "https://usbridge.com/states-with-best-and-worst-road-bridge-infrastructure/",
+        "https://www.busbud.com/blog/the-state-of-americas-roads/",
+        "https://apnews.com/article/rhode-island-washington-bridge-closure-b6843610619bb76111458c58b4f38502",
+        "https://apnews.com/article/washington-bridge-closure-traffic-i-195-dab265202e2085b98d9a40eda774cf0d",
+        "https://apnews.com/article/infrastructure-poor-bridges-collapse-biden-7c8e28ef55d099c9a4e1103d442b302c"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/rhode-island-washington-bridge-closure-lawsuit-a7c488d04eccd1383f68798cfdf6a3b0",
+        "https://apnews.com/article/washington-bridge-closure-traffic-6fce51be42ecd569fca91a190b9202af",
+        "https://apnews.com/article/infrastructure-poor-bridges-collapse-biden-699d6c5e7aee9af73a12c7f7d2297ed1",
+        "https://apnews.com/article/infrastructure-poor-bridges-collapse-biden-7c8e28ef55d099c9a4e1103d442b302c",
+        "https://apnews.com/article/rhode-island-washington-bridge-closure-b6843610619bb76111458c58b4f38502"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "url": "Brick Mansions is an adaptation.",
+  "title": "TEST",
+  "timestamp": "2026-05-31T23:13:39.938220",
+  "statements": [
+    {
+      "statement": "Brick Mansions is an adaptation.",
+      "source_text": "Brick Mansions is an adaptation.",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "Brick Mansions is indeed an adaptation, as it was originally a novel by James S. A. Corey and later adapted into a Netflix series.",
+      "key_evidence": [
+        "Brick Mansions (novel)",
+        "Netflix series Brick Mansions"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

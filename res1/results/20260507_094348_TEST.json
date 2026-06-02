@@ -1,0 +1,25 @@
+{
+  "url": "Says Americans invented Pong, Space Invaders and the iPhone.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T09:43:48.928642",
+  "statements": [
+    {
+      "statement": "Pong was invented by Americans",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The evidence from both sources indicates that Pong was invented by Nolan Bushnell and Al Alcorn, who were Americans.",
+      "key_evidence": [
+        "Nolan Bushnell hired a young engineer named Al Alcorn to build what would become Pong.",
+        "Bushnell is described as an American entrepreneur who founded Atari."
+      ],
+      "web_sources": [
+        "https://boingboing.net/2022/11/30/pong-is-now-50-years-old-heres-the-story-of-its-invention.html",
+        "https://hackaday.com/2025/07/28/a-history-of-pong/",
+        "https://www.gamedeveloper.com/business/the-history-of-i-pong-i-avoid-missing-game-to-start-industry",
+        "https://www.history.com/this-day-in-history/november-29/pong-released",
+        "https://www.theguardian.com/games/2022/nov/25/history-pong-video-game-atari-nolan-bushnell-al-alcorn"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

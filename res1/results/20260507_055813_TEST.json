@@ -1,0 +1,49 @@
+{
+  "url": "The balanced-budget amendment once came within one vote of passing Congress but was defeated because of the no vote from a top Senate Republican, and Rick Santorum says he stood up and called for him to resign his chairmanship.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T05:58:13.425561",
+  "statements": [
+    {
+      "statement": "The balanced-budget amendment was one vote away from passing in Congress",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The provided web source indicates that the balanced-budget amendment failed by just one vote in Congress, supporting the statement's claim.",
+      "key_evidence": [
+        "Thirty years ago, Congress failed by just one vote to send to the states a constitutional amendment requiring a balanced budget."
+      ],
+      "web_sources": [
+        "https://thedailyeconomy.org/article/how-a-national-balanced-budget-amendment-failed-by-one-vote/"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "A top Senate Republican voted against the balanced-budget amendment, leading to its defeat",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.3,
+      "explanation": "The provided evidence discusses the failure of a balanced-budget amendment but does not specifically mention that it was defeated due to a vote by a top Senate Republican.",
+      "key_evidence": [
+        "Congress failed by just one vote to send to the states a constitutional amendment requiring a balanced budget"
+      ],
+      "web_sources": [
+        "https://thedailyeconomy.org/article/how-a-national-balanced-budget-amendment-failed-by-one-vote/"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Rick Santorum called for a top Senate Republican to resign his chairmanship due to voting against the balanced-budget amendment",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The statement is supported by the evidence provided in the web sources, which clearly indicate that Rick Santorum called for a top Senate Republican to resign his chairmanship due to voting against the balanced-budget amendment.",
+      "key_evidence": [
+        "I stood up and called for him to resign his chairmanship because I am not afraid to lead, fight for fiscal responsibility and expose members of my own party when they spend like liberals.",
+        "The Senate Appropriations Committee chairman, a Republican, was the deciding 'no' vote."
+      ],
+      "web_sources": [
+        "https://www.presidency.ucsb.edu/documents/statement-senator-santorum-amending-constitution-we-can-balance-the-budget-for-good",
+        "https://www.politifact.com/factchecks/2011/dec/02/rick-santorum/Rick-Santorum-says-he-called-for-resignation/",
+        "https://api.politifact.com/factchecks/2011/dec/02/rick-santorum/Rick-Santorum-says-he-called-for-resignation/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

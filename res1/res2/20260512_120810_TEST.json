@@ -1,0 +1,26 @@
+{
+  "url": "\"We have seen hate crimes skyrocket in the wake of the immigration debate.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-12T12:08:10.673867",
+  "statements": [
+    {
+      "statement": "\"We have seen hate crimes skyrocket in the wake of the immigration debate.\"",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is supported by President Obama's direct quote, where he explicitly mentions that hate crimes have skyrocketed in the wake of the immigration debate as it has been conducted in Washington. Additionally, the evidence from 'A New Wave of Hate' further corroborates this claim by stating that anti-Latino hate crimes have indeed increased over the last decade due to the intensification and racialization of anti-immigrant political discourse.",
+      "key_evidence": [
+        "We have seen hate crimes skyrocket in the wake of the immigration debate as it has been conducted in Washington, and that is unacceptable.",
+        "...anti-Latinohatecrimeshaveskyrocketedinthelast decade becauseoftheintensification and racializationofanti-immigrant political discourse."
+      ],
+      "web_sources": [
+        "https://www.latintimes.com/10-obama-quotes-immigration-reform-celebrate-his-birthday-197421",
+        "https://lulac.org/a_new_wave_of_hate/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/europe-migration-racism-trump-eb27a3bc4c68c20a10820f6709f704f2",
+        "https://apnews.com/article/donald-trump-racism-united-nations-panel-019aba7d9462bb6f95043b37715ab0aa",
+        "https://apnews.com/article/az-state-wire-tx-state-wire-race-and-ethnicity-el-paso-caribbean-7d0949974b1648a2bb592cab1f85aa16"
+      ]
+    }
+  ]
+}

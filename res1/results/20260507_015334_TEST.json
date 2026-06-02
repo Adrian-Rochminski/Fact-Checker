@@ -1,0 +1,20 @@
+{
+  "url": "The Libertarian Party is the third-largest political party in the U.S.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T01:53:34.121362",
+  "statements": [
+    {
+      "statement": "The Libertarian Party ranks as the third-largest political party in the United States",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The provided web source indicates that the Libertarian Party is the third-largest political party in the United States, with approximately 700,000 registered members as of 2023.",
+      "key_evidence": [
+        "As of 2023, the Libertarian Party boasts some 700,000 registered members, which makes it the third largest among all United States political parties."
+      ],
+      "web_sources": [
+        "https://goodparty.org/blog/article/5-examples-third-parties-united-states"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

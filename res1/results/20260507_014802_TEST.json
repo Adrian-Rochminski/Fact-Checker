@@ -1,0 +1,29 @@
+{
+  "url": "The poverty level in the Dallas school district is one of the highest in the country, higher than New York, Chicago, Los Angeles, Houston, Detroit and Newark.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T01:48:02.760168",
+  "statements": [
+    {
+      "statement": "Poverty level in the Dallas school district is among the highest nationally",
+      "verdict": "TRUE",
+      "confidence": 0.85,
+      "explanation": "The article mentions that nearly one out of three kids in Dallas lives in poverty, indicating a high level of poverty in the area which aligns with the statement.",
+      "key_evidence": [
+        "Children living in the poverty — which is nearly one out of three kids in Dallas — have to overcome trauma that can include homelessness, hunger, illnesses and even violence."
+      ],
+      "web_sources": [],
+      "trusted_sources": [
+        "https://apnews.com/2b82f600da94410f9f529a50a6f301e0"
+      ]
+    },
+    {
+      "statement": "Poverty level in the Dallas school district exceeds that of New York, Chicago, Los Angeles, Houston, Detroit, and Newark",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to support or refute the statement about poverty levels in school districts.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

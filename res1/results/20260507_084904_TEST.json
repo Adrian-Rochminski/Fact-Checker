@@ -1,0 +1,25 @@
+{
+  "url": "Electric car sales in Georgia have dropped dramatically since a $5,000 tax credit was eliminated and a $200 annual registration fee was imposed July 1.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T08:49:04.297532",
+  "statements": [
+    {
+      "statement": "Electric car sales in Georgia have decreased significantly",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.0,
+      "explanation": "There is no evidence provided to support or refute the statement about electric car sales in Georgia.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    },
+    {
+      "statement": "A $5,000 tax credit for electric cars was removed in Georgia",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to either confirm or deny the statement about a $5,000 tax credit for electric cars being removed in Georgia.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

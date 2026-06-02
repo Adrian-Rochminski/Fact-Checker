@@ -1,0 +1,26 @@
+{
+  "url": "Some 500 detainees were released from Guantanamo during the Bush administration.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T04:24:11.362875",
+  "statements": [
+    {
+      "statement": "During the Bush administration, approximately 500 detainees were released from Guantanamo.",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The provided evidence from Politifact and CNN supports the statement that more than 500 detainees were released or transferred during the Bush administration.",
+      "key_evidence": [
+        "government documents indicate more than 500 detainees were released or transferred from Guantanamo while George W. Bush was president",
+        "According to Human Rights First, 500 detainees were transferred or released during the Bush Administration"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2009/jun/18/steny-hoyer/hoyer-correct-500-guantanamo-detainees-were-releas/",
+        "https://www.cnn.com/2013/09/09/americas/guantanamo-bay-naval-station-fast-facts"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/1ce6088fd605486d93b926ef6bd2ec94",
+        "https://apnews.com/general-news-2dedf022d9f340c0b2844eb157c8e69b",
+        "https://apnews.com/article/acdc3a7bf4bc4279b56b197cbddb314a"
+      ]
+    }
+  ]
+}

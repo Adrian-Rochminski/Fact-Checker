@@ -1,11 +1,9 @@
 #!/usr/bin/env python
-"""Django's command-line utility for administrative tasks."""
 import os
 import sys
 
 
 def main():
-    """Run administrative tasks."""
     os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'CheckMateAI.settings')
     try:
         from django.core.management import execute_from_command_line
@@ -15,6 +13,13 @@ def main():
             "available on your PYTHONPATH environment variable? Did you "
             "forget to activate a virtual environment?"
         ) from exc
+
+    from dotenv import load_dotenv
+    load_dotenv()
+    port = os.environ.get('DJANGO_PORT', '8000')
+    if len(sys.argv) == 1 or sys.argv[1] == 'runserver':
+        sys.argv = [sys.argv[0], 'runserver', f'127.0.0.1:{port}']
+
     execute_from_command_line(sys.argv)
 
 

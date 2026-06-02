@@ -1,0 +1,23 @@
+{
+  "url": "The economic impact of new Atlanta Braves stadium includes 9,241 new jobs and $295 million in wages.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T16:14:31.951829",
+  "statements": [
+    {
+      "statement": "The economic impact of new Atlanta Braves stadium includes 9,241 new jobs and $295 million in wages.",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement claims that the economic impact of the new Atlanta Braves stadium includes 9,241 new jobs and $295 million in wages. However, PolitiFact's analysis reveals several issues with these numbers. The study used a 'job year' measure for construction jobs, which means that not all jobs will be filled by Cobb residents. Additionally, the majority of the jobs created are expected to go to non-residents or existing workers moving from downtown Atlanta. Furthermore, the $295 million in wages is based on a regional number and does not specifically refer to Cobb County residents.",
+      "key_evidence": [
+        "Only about 784 out of 5,227 construction jobs are expected to go to Cobb residents.",
+        "About 27% of full-time jobs and 30% of part-time jobs during the operation phase are expected to go to county residents.",
+        "The $295 million in wages is based on a regional number rather than specifically for Cobb County."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2013/dec/20/revitalize-cobb/braves-stadium-jobs-and-wages-numbers-fall-short/",
+        "https://www.politifact.com/baseball/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

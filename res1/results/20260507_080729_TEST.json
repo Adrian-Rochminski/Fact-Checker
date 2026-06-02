@@ -1,0 +1,21 @@
+{
+  "url": "Emergency rooms account for 2 percent of all health care spending.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T08:07:29.025334",
+  "statements": [
+    {
+      "statement": "Emergency rooms account for 2% of total healthcare spending.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The article mentions that 'less than two cents of every health care dollar goes to emergency care', which aligns with the statement that emergency rooms account for 2% of total healthcare spending.",
+      "key_evidence": [
+        "It is unfortunate that less than two cents of every health care dollar goes to emergency care when the ER provides care for every person, at any time of day or night, and any one of us may be the next patient as we are all one heartbeat away from an emergency."
+      ],
+      "web_sources": [
+        "https://www.huffpost.com/entry/expanding-the-emergency-r_b_14444940",
+        "https://news.brown.edu/articles/2013/04/emergency"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

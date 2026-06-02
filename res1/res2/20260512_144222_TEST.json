@@ -1,0 +1,22 @@
+{
+  "url": "Richmond is the most vegan-friendly city.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T14:42:22.249652",
+  "statements": [
+    {
+      "statement": "Richmond is the most vegan-friendly city.",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement 'Richmond is the most vegan-friendly city' is misleading because WalletHub's report ranks Los Angeles, Orlando, and Portland as the top three cities in terms of vegan-friendliness. Richmond is not included in the top 20 list provided by WalletHub. The evidence shows that while Richmond has a number of vegan-friendly restaurants, it does not rank among the most vegan-friendly cities according to this reputable source.",
+      "key_evidence": [
+        "WalletHub's report ranks Los Angeles, Orlando, and Portland as the top three cities for vegan-friendliness.",
+        "Richmond is not included in the top 20 list provided by WalletHub."
+      ],
+      "web_sources": [
+        "https://plantbasednews.org/lifestyle/travel/most-vegan-friendly-cities-usa/",
+        "https://www.vegancookingwithlove.com/blog/vegan-friendly-restaurants-in-richmond-va"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "url": "Assault weapons and handguns are allowed in the state Capitol while bullhorns, trumpets, helium balloons and flags on poles are banned.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T09:21:27.997023",
+  "statements": [
+    {
+      "statement": "Assault weapons and handguns are permitted in the state Capitol",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.3,
+      "explanation": "The provided evidence does not specifically address the possession of assault weapons and handguns in state Capitol buildings. It discusses general gun laws in California but lacks specific information about regulations within the state Capitol.",
+      "key_evidence": [
+        "California allows a maximum of one handgun purchase every 30 days.",
+        "Possession of assault weapons that were bought before the state ban is legal, as long as the gun is registered."
+      ],
+      "web_sources": [
+        "https://www.sfgate.com/politics/article/SF-doctor-was-told-by-the-NRA-to-stay-in-her-13389302.php?t=e581d19170"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/indiana-capitol-guns-7ffbf56413a591e8c2fd502ce3076922",
+        "https://apnews.com/article/states-split-gun-politics-capitols-9903608d536405dc2c9620cf3def7147",
+        "https://apnews.com/iowa-to-become-latest-state-to-allow-guns-in-its-capitol-cd75b20eac104fa694f83730b9ae8fc7",
+        "https://apnews.com/article/handguns-open-carry-tennessee-18-21-a2c7fec5320712ba1beab51f67b39baf"
+      ]
+    }
+  ]
+}

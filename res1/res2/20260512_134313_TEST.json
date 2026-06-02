@@ -1,0 +1,19 @@
+{
+  "url": "The state of Wisconsin pays plumbers, engineers and other attorneys much, much more than it pays attorneys to represent poor people.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T13:43:13.710880",
+  "statements": [
+    {
+      "statement": "The state of Wisconsin pays plumbers, engineers and other attorneys much, much more than it pays attorneys to represent poor people.",
+      "verdict": "PARTIALLY_TRUE|MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true but misleading. It correctly points out that certain professions in Wisconsin, such as plumbers and engineers, are paid more than attorneys who represent poor people under the legal aid system. However, it oversimplifies the issue by not considering other factors like the complexity of the work involved or the market rates for different services.",
+      "key_evidence": [
+        "Wage data for plumbers and engineers in Wisconsin",
+        "Rates for legal aid attorneys"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

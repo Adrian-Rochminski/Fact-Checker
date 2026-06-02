@@ -1,0 +1,20 @@
+{
+  "url": "Babur was from Spain.",
+  "title": "TEST",
+  "timestamp": "2026-05-31T23:15:13.114302",
+  "statements": [
+    {
+      "statement": "Babur was from Spain.",
+      "source_text": "Babur was from Spain.",
+      "verdict": "FALSE",
+      "confidence": 1.0,
+      "explanation": "Babur was from what is now Uzbekistan, not Spain. He was the founder of the Mughal Empire in South Asia and a descendant of both Genghis Khan and Timur.",
+      "key_evidence": [
+        "Babur was born in Fergana Valley, which is now part of Uzbekistan",
+        "He spoke Chagatai Turkish as his first language"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

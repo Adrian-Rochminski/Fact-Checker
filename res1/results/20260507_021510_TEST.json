@@ -1,0 +1,21 @@
+{
+  "url": "\"I signed the largest single tax cut in the history of Florida, a $25 billion tax cut over five years, directed at property tax cuts.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-07T02:15:10.825431",
+  "statements": [
+    {
+      "statement": "A $25 billion tax cut was signed into law in Florida over five years",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement that a $25 billion tax cut was signed into law in Florida over five years is partially true based on the projections made by the governor's office at the time of signing the legislation. However, these estimates were based on assumptions about property value growth and local government behavior which did not materialize as predicted due to falling property values.",
+      "key_evidence": [
+        "The $25 billion estimate was derived from two bills signed into law by Governor Crist in 2007: House Bill 1B ($15.6 billion over five years) and Amendment 1 (House Bill 5B, $9.3 billion over five years).",
+        "Estimates were based on assumptions about property value growth which did not hold due to the economic downturn."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2009/nov/10/charlie-crist/charlie-crist-is-taking-credit-for-floridas-larges/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

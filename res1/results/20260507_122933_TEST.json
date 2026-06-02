@@ -1,0 +1,20 @@
+{
+  "url": "Says over the last 48 years, every governor at the midterm of his first term or her first term has lost seats in the Legislature, with the exception of Jim McGreevey in 2003.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T12:29:33.453074",
+  "statements": [
+    {
+      "statement": "Every governor midterms during their first term have lost legislative seats over the last 48 years",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The provided evidence supports the idea that historically, in midterm elections during a president's first term, the party holding the White House tends to lose seats in Congress. However, this does not directly translate to every governor losing legislative seats as governors and their state legislatures operate at different levels of government with varying dynamics.",
+      "key_evidence": [
+        "In the modern era, the party that’s held the White House has lost congressional seats in virtually every first-term president’s midterm election."
+      ],
+      "web_sources": [],
+      "trusted_sources": [
+        "https://apnews.com/article/control-of-congress-2022-midterms-8ed2936a3b8596320f239f13faa3011b"
+      ]
+    }
+  ]
+}

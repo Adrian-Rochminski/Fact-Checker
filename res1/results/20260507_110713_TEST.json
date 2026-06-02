@@ -1,0 +1,21 @@
+{
+  "url": "President Obama has never received a paycheck from a profitmaking business in his entire life.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T11:07:13.668608",
+  "statements": [
+    {
+      "statement": "President Obama did not receive any paychecks from profit-making businesses throughout his life",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The statement that President Obama did not receive any paychecks from profit-making businesses throughout his life is false based on the evidence provided. The evidence lists several instances where he worked for and was paid by for-profit companies.",
+      "key_evidence": [
+        "1983-84 — research assistant, Business International Corporation — New York",
+        "1990-1991 — associate and partner (starting 1996), Davis, Miner, Barnhill & Galland — Chicago"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2009/apr/15/joe-scarborough/heres-scoop-obama-has-worked-ice-cream-business-am/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

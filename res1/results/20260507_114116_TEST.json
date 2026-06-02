@@ -1,0 +1,23 @@
+{
+  "url": "Says Thomas Jefferson helped craft the Constitution.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T11:41:16.942734",
+  "statements": [
+    {
+      "statement": "Thomas Jefferson was involved in crafting the Constitution",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.9,
+      "explanation": "Thomas Jefferson did not directly help write the Constitution due to his diplomatic assignment in France during the Constitutional Convention of 1787. However, he influenced its shaping through correspondence and advocacy for certain principles such as the inclusion of a Bill of Rights.",
+      "key_evidence": [
+        "Jefferson was serving abroad as the United States Minister to France during the 1787 Constitutional Convention",
+        "His ideas found their way into the final document through his correspondence with James Madison"
+      ],
+      "web_sources": [
+        "https://itsamerica.org/did-thomas-jefferson-help-write-the-constitution/",
+        "https://www.politifact.com/factchecks/2015/nov/27/ben-carson/carson-falsely-says-thomas-jefferson-helped-craft-/",
+        "https://michaelcarbonara.com/jefferson-us-constitution-what-did-he-do/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

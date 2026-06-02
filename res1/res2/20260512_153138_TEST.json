@@ -1,0 +1,24 @@
+{
+  "url": "New financial regulation \"actually guarantees future bailouts of Wall Street banks.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-12T15:31:38.414038",
+  "statements": [
+    {
+      "statement": "New financial regulation \"actually guarantees future bailouts of Wall Street banks.\"",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because it implies that new financial regulation directly guarantees future bailouts of Wall Street banks, which is not supported by the evidence provided. The evidence suggests that there are provisions in place for potential bailouts, but these are not explicitly guaranteed or mandated by the new regulations. Instead, they appear to be emergency measures and responses to specific crises.",
+      "key_evidence": [
+        "The financial reform bill authorizes Federal Reserve banks to provide as much as $4 trillion in emergency funding the next time Wall Street crashes.",
+        "Treasury is amending PSPAs to allow the cap on Treasury's funding commitment under these agreements to increase as necessary."
+      ],
+      "web_sources": [
+        "https://www.economicpopulist.com/content/get-ready-another-wall-street-bailout",
+        "https://apnews.com/article/silicon-valley-banks-taxpayers-bailout-b562a3d4aefa4af7ecc09ac99258e9a0"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/3aa7863bdc01ebdfcdfdd11a2d70f686"
+      ]
+    }
+  ]
+}

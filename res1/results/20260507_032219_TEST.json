@@ -1,0 +1,21 @@
+{
+  "url": "Says Hillary Clinton helped get done the Childrens Health Insurance Program.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T03:22:19.058261",
+  "statements": [
+    {
+      "statement": "Hillary Clinton played a role in establishing the Children's Health Insurance Program",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The Wikipedia excerpt directly states that Hillary Clinton played a leading role in promoting the creation of the State Children's Health Insurance Program.",
+      "key_evidence": [
+        "In 1997 and 1999, Clinton played a leading role in promoting the creation of the State Children's Health Insurance Program"
+      ],
+      "web_sources": [
+        "https://en.wikipedia.org/wiki/Hillary_Clinton",
+        "https://www.politifact.com/factchecks/2008/jan/06/hillary-clinton/clinton-promoted-childrens-health-care/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

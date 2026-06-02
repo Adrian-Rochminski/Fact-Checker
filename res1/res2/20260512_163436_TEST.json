@@ -1,0 +1,21 @@
+{
+  "url": "The racial and ethnic makeup of the Gwinnett County Sheriffs Office mirrors the community it serves.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T16:34:36.202046",
+  "statements": [
+    {
+      "statement": "The racial and ethnic makeup of the Gwinnett County Sheriffs Office mirrors the community it serves.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true because the data shows that while the Gwinnett County Sheriff’s Office is more diverse than the overall Gwinnett County government, it still mirrors the racial and ethnic makeup of the community to some extent. However, there are discrepancies in the exact representation.",
+      "key_evidence": [
+        "The department is more diverse than Gwinnett County government as a whole",
+        "Data shows the department mirrors the community it serves in racial and ethnic diversity"
+      ],
+      "web_sources": [
+        "https://www.ajc.com/news/state--regional-govt--politics/gwinnett-sheriff-corrrect-demographics-his-department/kgWaGniwSzwD4Gioh9gkiM/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

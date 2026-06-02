@@ -1,0 +1,22 @@
+{
+  "url": "Warren Buffett recently said Scrap Obamacare and Start All Over.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T11:27:43.153284",
+  "statements": [
+    {
+      "statement": "Warren Buffett recently said Scrap Obamacare and Start All Over.",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The statement is misleading as the evidence shows that Warren Buffett's comments were made in a 2010 interview, not recently. The comments were part of his criticism of the pending health care bill at the time and did not reflect his views after the law was implemented.",
+      "key_evidence": [
+        "The comments came from an interview in 2010 when the health care bill was still being debated.",
+        "Buffett said he would vote for the Senate bill in preference to doing nothing, indicating support for the law despite its imperfections."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/truth-o-meter/statements/2013/sep/17/blog-posting/bloggers-say-warren-buffett-recently-turned-agains/",
+        "https://www.politifact.com/factchecks/2013/sep/27/tom-graves/rep-graves-wrong-about-buffetts-health-law-stance/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

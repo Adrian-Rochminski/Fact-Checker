@@ -1,0 +1,37 @@
+{
+  "url": "The DREAM Act was written by members of both parties. When it came up for a vote a year and a half ago, Republicans in Congress blocked it. The bill hadnt changed. ... The only thing that had changed was politics.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T03:30:40.028671",
+  "statements": [
+    {
+      "statement": "The DREAM Act was authored by members from both political parties.",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The DREAM Act was indeed introduced by Dick Durbin, a Democrat from Illinois, and Orrin Hatch, a Republican from Utah, indicating that it was authored by members of both political parties.",
+      "key_evidence": [
+        "Dick Durbin (D-IL) and Orrin Hatch (R-UT) introduced the Development, Relief, and Education for Alien Minors (DREAM) Act in 2001.",
+        "The DREAM Act has been a bipartisan effort since its introduction."
+      ],
+      "web_sources": [
+        "https://library.law.howard.edu/civilrightshistory/immigration/daca",
+        "https://guides.loc.gov/latinx-civil-rights/dream-act-daca",
+        "https://www.brookings.edu/articles/the-dream-act-a-bipartisan-opportunity/"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Republicans in Congress voted against the DREAM Act one and a half years ago.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true because Republicans in Congress did vote against the DREAM Act, but the timeline of 'one and a half years ago' does not align with the evidence provided which indicates the last significant votes were in December 2010, making it closer to two years at the time of Obama's speech in June 2012.",
+      "key_evidence": [
+        "Republicans voted against the DREAM Act in December 2010",
+        "The bill could not garner enough support from Republicans in the Senate"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/jun/26/barack-obama/obama-says-dream-act-hasnt-changed-republicans-sup/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

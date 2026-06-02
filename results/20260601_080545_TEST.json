@@ -1,0 +1,19 @@
+{
+  "url": "The Stanford prison experiment was funded by the U.S. Office of Education.",
+  "title": "TEST",
+  "timestamp": "2026-06-01T08:05:45.856579",
+  "statements": [
+    {
+      "statement": "The Stanford prison experiment was funded by the U.S. Office of Education.",
+      "source_text": "The Stanford prison experiment was funded by the U.S. Office of Education.",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The Stanford prison experiment was actually funded by the U.S. Office of Naval Research (ONR), not the U.S. Office of Education. This funding was part of a larger study on the effects of situational factors on human behavior.",
+      "key_evidence": [
+        "The Stanford prison experiment was funded by the U.S. Office of Naval Research (ONR)."
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

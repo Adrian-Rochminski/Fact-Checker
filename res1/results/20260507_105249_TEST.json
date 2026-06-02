@@ -1,0 +1,21 @@
+{
+  "url": "In the class of 1968 at Patrice Lumumba University in Moscow, Mahmoud Abbas was one of the members of that class, and so was Ali Khamenei. And thats where they first established relationships with the young Vladimir Putin.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T10:52:49.000606",
+  "statements": [
+    {
+      "statement": "Mahmoud Abbas was a member of the class of 1968 at Patrice Lumumba University in Moscow",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.6,
+      "explanation": "The evidence suggests that Mahmoud Abbas did have some connection with Patrice Lumumba University, but there is no hard evidence to confirm his presence at the university in 1968 specifically.",
+      "key_evidence": [
+        "A 2010 article from Ria Novosti mentions Abbas as a graduate of the law faculty at Patrice Lumumba University.",
+        "Most biographies place Abbas working for Palestinian organizations in 1967 and 1968, suggesting he was not studying abroad during that time."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/oct/09/ben-carson/ben-carson-says-mahmoud-abbas-ali-khamenei-vladimi/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

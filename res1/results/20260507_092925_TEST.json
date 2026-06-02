@@ -1,0 +1,16 @@
+{
+  "url": "Milwaukee police and firefighters are routinely getting 4 percent raises annually while everybody else is either getting zero or one percent raises.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T09:29:25.998728",
+  "statements": [
+    {
+      "statement": "Milwaukee police and firefighters receive annual raises of 4 percent",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to either support or refute the statement regarding the annual raises for Milwaukee police and firefighters.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

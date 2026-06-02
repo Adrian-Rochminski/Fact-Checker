@@ -1,0 +1,29 @@
+{
+  "url": "In Japan, permanent residency is not given to Muslims, the propagation of Islam is banned, one cannot import a Koran published in the Arabic language, and Muslims cannot even rent a house.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T01:20:05.911156",
+  "statements": [
+    {
+      "statement": "Muslims are not granted permanent residency in Japan",
+      "verdict": "MISLEADING",
+      "confidence": 0.7,
+      "explanation": "The sources provided suggest that there is a unofficial bias against Muslims in Japan, but they do not provide concrete evidence of an official policy denying permanent residency to all Muslims. The second source is particularly vague and lacks credible backing.",
+      "key_evidence": [
+        "Permanent residency is seldom granted to Muslims.",
+        "Muslims who go to Japan are usually employees of foreign companies."
+      ],
+      "web_sources": [
+        "https://www.wnd.com/2015/09/japan-has-it-right-on-muslims/",
+        "https://letvent.com/2013/02/24/japan-and-muslims/",
+        "http://drcarolehhaynes.com/articles/islam/103-japan-has-it-right-on-muslims"
+      ],
+      "trusted_sources": [
+        "https://fullfact.org/online/japan-restrictions-islam-list-claims-false/",
+        "https://fullfact.org/online/japan-restrictions-islam-list-claims-false/",
+        "https://fullfact.org/online/japan-restrictions-islam-list-claims-false/",
+        "https://fullfact.org/online/japan-restrictions-islam-list-claims-false/",
+        "https://fullfact.org/online/japan-restrictions-islam-list-claims-false/"
+      ]
+    }
+  ]
+}

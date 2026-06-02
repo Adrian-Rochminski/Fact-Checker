@@ -1,0 +1,22 @@
+{
+  "url": "Crimea became part of Ukraine only in 1954. Crimea was historically part of Russia, and (Nikita) Khrushchev gave it to Ukraine in a gesture that mystified some people.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T06:03:03.127729",
+  "statements": [
+    {
+      "statement": "Crimea became part of Ukraine in 1954",
+      "verdict": "TRUE",
+      "confidence": 1.0,
+      "explanation": "The provided web sources consistently state that Soviet leader Nikita Khrushchev transferred Crimea from Russia to Ukraine in 1954, when both were part of the USSR.",
+      "key_evidence": [
+        "Soviet leader Nikita Khrushchev transferred Crimea from Russia to Ukraine in 1954",
+        "to commemorate the 300th anniversary of the unification of Moscow and Kyiv"
+      ],
+      "web_sources": [
+        "https://apnews.com/article/crimea-ukraine-russia-war-putin-d6c9d21427844a0aae9253e94ea055c4",
+        "https://apnews.com/article/russia-ukraine-crimea-putin-zelenskyy-war-92573bf088a9b25fc6a6a317e7cc2fed"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

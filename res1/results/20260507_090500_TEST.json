@@ -1,0 +1,21 @@
+{
+  "url": "Data on violent crime shows Wisconsin has become less safe than it was when Scott Walker took office.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T09:05:00.045206",
+  "statements": [
+    {
+      "statement": "Wisconsin's level of violent crime is higher now compared to when Scott Walker became governor",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.7,
+      "explanation": "The available data up to 2012 shows an increase in violent crime rates compared to the period before Scott Walker became governor, supporting the statement partially. However, this evidence only covers part of his term and does not account for later years.",
+      "key_evidence": [
+        "Violent crime increased in Wisconsin in 2012, which was during Scott Walker's first year as governor.",
+        "The data is limited to 2012, which means it doesn't cover the entire period since he became governor."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2014/oct/02/wisconsin-professional-police-association/violent-crime-wisconsin-higher-under-scott-walker-/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

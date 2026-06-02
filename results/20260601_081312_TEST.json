@@ -1,0 +1,26 @@
+{
+  "url": "Mandy Moore is part of the music industry.",
+  "title": "TEST",
+  "timestamp": "2026-06-01T08:13:12.438170",
+  "statements": [
+    {
+      "statement": "Mandy Moore is part of the music industry.",
+      "source_text": "Mandy Moore is part of the music industry.",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The statement is supported by the evidence, which clearly indicates that Mandy Moore has a significant career in the music industry. She released multiple albums and singles, including her debut single 'Candy' which reached number 41 on the Billboard Hot 100, and her album 'So Real', which received platinum certification from the Recording Industry Association of America (RIAA).",
+      "key_evidence": [
+        "She rose to fame with her 1999 debut single \"Candy\", which peaked at number 41 on the Billboard Hot 100.",
+        "Her debut studio album, So Real (1999), received platinum certification from the Recording Industry Association of America (RIAA)."
+      ],
+      "web_sources": [
+        "https://en.wikipedia.org/wiki/Mandy_Moore",
+        "https://en.wadaef.net/what-is-mandy-moores-contribution-to-the-music-industry/",
+        "https://www.thelist.com/2180739/mandy-moore-pop-music-return/",
+        "https://popculture.com/celebrity/news/mandy-moore-looks-back-wild-unthinkable-music-career-exclusive/",
+        "https://www.theguardian.com/tv-and-radio/2022/jul/03/mandy-moore-star-of-this-is-us-on-the-end-of-the-show-motherhood-and-music"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

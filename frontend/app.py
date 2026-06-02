@@ -27,18 +27,18 @@ def main():
     with col1:
         st.markdown("## Welcome to CheckMateAI")
         st.markdown("""
-        CheckMateAI is an advanced fact-checking system powered by multiple AI agents and a comprehensive knowledge base.
+        CheckMateAI is an advanced fact-checking system powered by multiple AI agents.
 
         **Features:**
-        - 📝 **Add Articles** - Build your knowledge base with verified articles
-        - 🔍 **Fact Verification** - Verify claims using AI agents and web sources
-        - 📊 **Knowledge Search** - Search through your knowledge base
+        - 📝 **Check Articles** - Verify claims using AI agents and web sources
+        - 📝 **Check Post** - Veryfi post of a specific user on twitter(Work in progress)
+        - 📝 **Check User** - Verify posts history of specific user on twitter and give verdict about credibility(Work in progress)
         - 🤖 **Multi-Agent System** - Collaborative AI agents for accurate verification
         """)
 
         st.markdown("### Quick Start")
         st.markdown("""
-        1. **Add articles** to build your knowledge base
+        1. **Click  ""Go to Article Check""**  to go to Fact checking site 
         2. **Submit claims** for fact-checking
         3. **Review results** with detailed explanations and sources
         """)
@@ -75,16 +75,17 @@ def main():
             st.switch_page("pages/Check_article.py")
 
     with col2:
-        st.markdown("### 🔍Check post ")
+        st.markdown("### 🔍Check post")
         st.markdown("Submit claims for verification using our multi-agent AI system.")
         if st.button("Go to Post Check", use_container_width=True):
             st.switch_page("pages/Fact_check.py")
 
     with col3:
-        st.markdown("### 📊 Knowledge Base")
-        st.markdown("Search and explore your knowledge base of verified information.")
-        if st.button("Go to Knowledge Base", use_container_width=True):
-            st.switch_page("pages/3_📊_Knowledge_Base.py")
+        st.markdown("### 📊 Check user")
+        st.markdown("Verify user post creditibility.")
+        if st.button("Go to User Check", use_container_width=True):
+            pass
+            #st.switch_page("pages/")
 
     st.markdown("---")
 
@@ -94,7 +95,7 @@ def main():
 
         - **SearchAgent**: Finds relevant sources from the web and knowledge base
         - **AnalysisAgent**: Analyzes source credibility and extracts key information
-        - **SynthesisAgent**: Synthesizes findings into a final verdict
+        - **VerificationAgent**: Synthesizes findings into a final verdict
 
         """)
 

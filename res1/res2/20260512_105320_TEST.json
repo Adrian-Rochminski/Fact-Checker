@@ -1,0 +1,19 @@
+{
+  "url": "Thirty-five states have accepted high-speed intercity rail money.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T10:53:20.335917",
+  "statements": [
+    {
+      "statement": "Thirty-five states have accepted high-speed intercity rail money.",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because it does not specify the source of the 'high-speed intercity rail money' and the criteria for states to be counted as having accepted this money. The term 'high-speed intercity rail' can vary in definition, making the accuracy of the claim difficult to verify without additional context.",
+      "key_evidence": [
+        "definition of high-speed intercity rail",
+        "criteria for accepting federal funds"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

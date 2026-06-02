@@ -1,0 +1,16 @@
+{
+  "url": "The FBI is involved in an investigation about people in the Rio Grande Valley who are using cocaine to buy votes.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T11:53:27.434662",
+  "statements": [
+    {
+      "statement": "The FBI is investigating individuals in the Rio Grande Valley for allegedly buying votes with cocaine",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided from web sources or fact-checking sources to verify the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

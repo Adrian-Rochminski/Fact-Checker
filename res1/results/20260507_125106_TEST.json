@@ -1,0 +1,18 @@
+{
+  "url": "Says that even if you have no children, under Obamacare, you would still have to carry insurance that covers pediatric, maternity and newborn care even though you do not need it.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T12:51:06.189378",
+  "statements": [
+    {
+      "statement": "Under Obamacare, individuals without children are required to have insurance coverage for pediatric care",
+      "verdict": "FALSE",
+      "confidence": 1.0,
+      "explanation": "Obamacare, also known as the Affordable Care Act (ACA), requires insurance plans to cover essential health benefits but does not mandate that individuals without children must have coverage specifically for pediatric care.",
+      "key_evidence": [
+        "The ACA mandates coverage of essential health benefits which includes services like pediatric care, but this is a requirement on insurers rather than an individual mandate based on whether one has children."
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "Arizona schools rank 45th in the nation, dead last in funding per student.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T07:09:00.553763",
+  "statements": [
+    {
+      "statement": "Arizona schools rank 45th nationally",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.0,
+      "explanation": "There is no evidence provided to either support or refute the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Arizona is last in funding per student nationwide",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The evidence from the web sources indicates that Arizona is indeed last in funding per student nationwide, with one source specifically stating that Arizona ranked 50th in overall education spending and was last in funding education as of September 2023.",
+      "key_evidence": [
+        "Arizona ranked 50th in overall education spending and last in funding education as of September 2023",
+        "During that same period, Arizona’s schools spent $9,070 per pupil for a total of $10.3 billion annually"
+      ],
+      "web_sources": [
+        "https://www.k12dive.com/news/arizona-school-facilities-funding-lawsuit/717912/",
+        "https://www.kold.com/2021/02/18/report-arizona-continues-trail-other-states-higher-ed-support/",
+        "https://www.goldwaterinstitute.org/record-breaking-15k-per-kid-spending-in-az-public-schools-amid-esa-growth/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/94ac3615ea614d689a5c21c4089ae380"
+      ]
+    }
+  ]
+}

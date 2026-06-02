@@ -1,0 +1,23 @@
+{
+  "url": "Teddy Roosevelt first called for (health care) reform nearly a century ago.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T08:14:20.078474",
+  "statements": [
+    {
+      "statement": "Teddy Roosevelt advocated for health care reform around the early 20th century",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The evidence from NBC News and AP News confirms that Theodore Roosevelt advocated for national health insurance when he ran as the Progressive Party candidate in 1912, which falls within the early 20th century.",
+      "key_evidence": [
+        "Roosevelt backed national health insurance during his campaign in 1912",
+        "The Progressive platform called for protection against medical hazards through social insurance"
+      ],
+      "web_sources": [
+        "https://www.nbcnews.com/id/wbna33485431"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/us-supreme-court-business-health-health-care-reform-congress-9c86ce328cae450aa4746720793bbec9"
+      ]
+    }
+  ]
+}

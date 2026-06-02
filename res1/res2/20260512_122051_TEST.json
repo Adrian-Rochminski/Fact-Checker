@@ -1,0 +1,22 @@
+{
+  "url": "The majority of public funding for the Marlins stadium came from hotel taxes, the burden of which is incurred by tourists who are visiting our city, NOT the resident taxpayers.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T12:20:51.732922",
+  "statements": [
+    {
+      "statement": "The majority of public funding for the Marlins stadium came from hotel taxes, the burden of which is incurred by tourists who are visiting our city, NOT the resident taxpayers.",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because while it correctly notes that hotel taxes, which are paid by tourists, contributed a significant portion of the public funding for the Marlins stadium, it omits the fact that these taxes can also be paid by residents and other visitors to the city. Additionally, the overall burden on taxpayers includes both direct contributions from the county and indirect costs associated with the project.",
+      "key_evidence": [
+        "Miami-Dade County: In March 2009, commissioners voted for a plan that was largely funded by three different hotel bed taxes that added up to almost $300 million. (The county also pitched in other sources of money, including $50 million from an earlier voter-approved bond referendum that is being paid off with property taxes.)",
+        "While tourists pay bed taxes, so does anyone else who stays in a hotel or motel for any reason. That includes business people visiting the area, friends and family who visit local residents, and locals who live in hotels or need a room for the night."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2013/mar/05/jeffrey-loria/marlins-owner-jeff-loria-says-tourists-not-taxpaye/",
+        "https://econofact.org/stadiums-as-public-investments"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

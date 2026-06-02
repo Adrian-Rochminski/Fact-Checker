@@ -1,0 +1,16 @@
+{
+  "url": "Europe and U.S. households waste 15 times more food than a person in Africa.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T08:17:23.400013",
+  "statements": [
+    {
+      "statement": "Households in Europe and the U.S. waste 15 times more food compared to those in Africa.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no specific evidence provided to support or refute the statement about food waste comparison between households in Europe, the U.S., and Africa.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

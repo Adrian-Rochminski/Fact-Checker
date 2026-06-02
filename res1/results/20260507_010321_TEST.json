@@ -1,0 +1,21 @@
+{
+  "url": "Thirty-five states have accepted high-speed intercity rail money.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T01:03:21.075147",
+  "statements": [
+    {
+      "statement": "Thirty-five states have received funding for high-speed intercity rail.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true because while 35 states have received funding, the funds were not exclusively for high-speed rail projects but also included intercity rail and other related improvements.",
+      "key_evidence": [
+        "Justin Nisly, a spokesman with the U.S. Department of Transportation, said that, in total, 35 states and the District of Columbia have received federal funding through the High-Speed Intercity Passenger Rail Program either as part of the 2009 stimulus or the 2010 grant awards.",
+        "The list includes several caveats where some states did not plan high-speed lines but intercity service, and others used funds for planning documents or station renovations."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/mar/04/raymond-lahood/us-transportation-secretary-ray-lahood-35-states-h/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "url": "Taking the Fifth Amendment in a deposition about the Columbia/HCA hospital chain he founded means a truthful answer to the questions that (Rick Scott) was asked would incriminate him.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T03:43:58.944484",
+  "statements": [
+    {
+      "statement": "Rick Scott invoked the Fifth Amendment during a deposition regarding the Columbia/HCA hospital chain.",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The Wikipedia snippet explicitly states that Rick Scott invoked the Fifth Amendment during a deposition related to Columbia/HCA, which aligns with the statement to verify.",
+      "key_evidence": [
+        "In 2000,duringa depositionfor a civil suit unrelated to the fraud investigation,Scottpleadedthe FifthAmendment75 times."
+      ],
+      "web_sources": [
+        "https://en.wikipedia.org/wiki/Rick_Scott",
+        "https://www.politifact.com/factchecks/2014/jun/17/florida-democratic-party/rick-scott-took-5th-75-times-democratic-party-ad-s/",
+        "https://www.tampabay.com/news/politics/national/politifact-did-rick-scott-invoke-the-fifth-amendment-75-times/2185493/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/-----b6b17e6656274a68925a8a2e286f21bf"
+      ]
+    }
+  ]
+}

@@ -19,8 +19,6 @@ if 'check_result' not in st.session_state:
     st.session_state.check_result = None
 if 'is_loading' not in st.session_state:
     st.session_state.is_loading = False
-if 'selected_statement' not in st.session_state:
-    st.session_state.selected_statement = None
 
 url_input = st.text_input(
     "Article URL",
@@ -40,11 +38,29 @@ if submit_button:
         st.error("❌ URL must start with http:// or https://")
     else:
         st.session_state.is_loading = True
-        st.session_state.selected_statement = None
-        with st.spinner("🔄 Fetching and analyzing article..."):
-            result = client.check_article(url_input)
-            st.session_state.check_result = result
-            st.session_state.is_loading = False
+
+        status_placeholder = st.empty()
+        start_time = __import__('time').time()
+
+        import threading
+        result_holder = {}
+
+        def run_check():
+            result_holder['result'] = client.check_article(url_input)
+
+        thread = threading.Thread(target=run_check, daemon=True)
+        thread.start()
+
+        while thread.is_alive():
+            elapsed = int(__import__('time').time() - start_time)
+            mins, secs = divmod(elapsed, 60)
+            status_placeholder.info(f"🔄 Analyzing article... {mins}m {secs}s elapsed — this may take several minutes.")
+            __import__('time').sleep(2)
+
+        status_placeholder.empty()
+        result = result_holder.get('result', {"success": False, "error": "No result returned"})
+        st.session_state.check_result = result
+        st.session_state.is_loading = False
 
 st.markdown("---")
 
@@ -53,284 +69,251 @@ if st.session_state.check_result:
 
     if result.get('success'):
         data = result.get('data', {})
-        content = data.get('content', '')
-        statements = data.get('statements', [])
-        errors = data.get('errors', [])
 
-        if errors:
-            for error in errors:
-                st.warning(f"⚠️ {error}")
+        # Convert list-of-pairs to dict if needed (Django sometimes serializes dicts this way)
+        if isinstance(data, list) and data and isinstance(data[0], (list, tuple)) and len(data[0]) == 2:
+            data = dict(data)
+
+        if isinstance(data, list):
+            raw_statements = data
+            article_title = ""
+            article_url = url_input
+        elif isinstance(data, dict):
+            raw_statements = data.get('statements', data.get('content', []))
+            if isinstance(raw_statements, str):
+                raw_statements = []
+            article_title = data.get('title', '')
+            article_url = data.get('url', url_input)
+        else:
+            raw_statements = []
+            article_title = ""
+            article_url = url_input
+
+        statements = [item for item in raw_statements if isinstance(item, dict)]
+
+        if article_title:
+            st.subheader(f"📰 {article_title}")
+
+        VERDICT_CONFIG = {
+            'TRUE':           ('✅', 'green',  '#d4edda', '#28a745'),
+            'FALSE':          ('❌', 'red',    '#f8d7da', '#dc3545'),
+            'MISLEADING':     ('⚠️', 'orange', '#fff3cd', '#ffc107'),
+            'PARTIALLY_TRUE': ('🔶', 'orange', '#fff3cd', '#fd7e14'),
+            'UNVERIFIABLE':   ('❓', 'blue',   '#e7f3ff', '#17a2b8'),
+            'UNVERIFIED':     ('❓', 'blue',   '#e7f3ff', '#17a2b8'),
+        }
+
+        def get_cfg(verdict):
+            return VERDICT_CONFIG.get(verdict.upper(), ('•', 'gray', '#f8f9fa', '#6c757d'))
+
+        # Summary metrics
+        verdict_counts = {}
+        for stmt in statements:
+            v = stmt.get('verdict', 'UNVERIFIED').upper()
+            verdict_counts[v] = verdict_counts.get(v, 0) + 1
 
         st.success(f"✅ Article analyzed! Found {len(statements)} statements to verify")
 
-        verdict_counts = {
-            'TRUE': 0,
-            'FALSE': 0,
-            'MISLEADING': 0,
-            'UNVERIFIED': 0
-        }
-
-        for stmt in statements:
-            verdict = stmt.get('verdict', 'UNVERIFIED')
-            if verdict in verdict_counts:
-                verdict_counts[verdict] += 1
-
-        col1, col2, col3, col4 = st.columns(4)
-        with col1:
-            st.metric("✅ True", verdict_counts['TRUE'], delta=None)
-        with col2:
-            st.metric("❌ False", verdict_counts['FALSE'], delta=None)
-        with col3:
-            st.metric("⚠️ Misleading", verdict_counts['MISLEADING'], delta=None)
-        with col4:
-            st.metric("❓ Unverified", verdict_counts['UNVERIFIED'], delta=None)
+        cols = st.columns(len(verdict_counts) or 1)
+        for col, (verdict, count) in zip(cols, verdict_counts.items()):
+            icon, *_ = get_cfg(verdict)
+            col.metric(f"{icon} {verdict.title()}", count)
 
         st.markdown("---")
 
-        tab1, tab2 = st.tabs(["📄 Annotated Article", "📊 Statement List"])
+        tab1, tab2 = st.tabs(["📊 Statement List", "📄 Annotated Article"])
 
+        # ── Tab 1: Statement cards ──────────────────────────────────────────
         with tab1:
-            st.markdown("### Article with Fact-Check Annotations")
-            st.caption("Click on highlighted statements to see details")
-
-
-            def get_verdict_color(verdict):
-                colors = {
-                    'TRUE': '#d4edda',
-                    'FALSE': '#f8d7da',
-                    'MISLEADING': '#fff3cd',
-                    'UNVERIFIED': '#e7f3ff'
-                }
-                return colors.get(verdict, '#f8f9fa')
-
-
-            def get_verdict_icon(verdict):
-                icons = {
-                    'TRUE': '✅',
-                    'FALSE': '❌',
-                    'MISLEADING': '⚠️',
-                    'UNVERIFIED': '❓'
-                }
-                return icons.get(verdict, '•')
-
-
-            annotated_html = f"""
-            <style>
-                .article-container {{
-                    background: white;
-                    padding: 30px;
-                    border-radius: 10px;
-                    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-                    line-height: 1.8;
-                    font-size: 16px;
-                }}
-                .statement-highlight {{
-                    padding: 4px 8px;
-                    border-radius: 4px;
-                    cursor: pointer;
-                    transition: all 0.3s ease;
-                    border-left: 4px solid;
-                    margin: 2px 0;
-                    display: inline-block;
-                }}
-                .statement-highlight:hover {{
-                    opacity: 0.8;
-                    transform: translateX(2px);
-                }}
-                .verdict-true {{
-                    background-color: {get_verdict_color('TRUE')};
-                    border-left-color: #28a745;
-                }}
-                .verdict-false {{
-                    background-color: {get_verdict_color('FALSE')};
-                    border-left-color: #dc3545;
-                }}
-                .verdict-misleading {{
-                    background-color: {get_verdict_color('MISLEADING')};
-                    border-left-color: #ffc107;
-                }}
-                .verdict-unverified {{
-                    background-color: {get_verdict_color('UNVERIFIED')};
-                    border-left-color: #17a2b8;
-                }}
-                .statement-number {{
-                    display: inline-block;
-                    background: rgba(0,0,0,0.1);
-                    border-radius: 50%;
-                    width: 24px;
-                    height: 24px;
-                    text-align: center;
-                    line-height: 24px;
-                    font-size: 12px;
-                    font-weight: bold;
-                    margin-right: 6px;
-                }}
-            </style>
-            <div class="article-container">
-            """
-
-            current_pos = 0
-            content_parts = []
-
-            sorted_statements = sorted(
-                enumerate(statements),
-                key=lambda x: content.find(x[1].get('statement_text', ''))
-            )
-
-            for idx, statement in sorted_statements:
-                statement_text = statement.get('statement_text', '')
-                if not statement_text or statement_text not in content:
-                    continue
-
-                statement_pos = content.find(statement_text, current_pos)
-                if statement_pos == -1:
-                    continue
-
-                content_parts.append(content[current_pos:statement_pos])
-
-                verdict = statement.get('verdict', 'UNVERIFIED')
-                verdict_class = f"verdict-{verdict.lower()}"
-                icon = get_verdict_icon(verdict)
-
-                highlighted = f"""
-                <span class="statement-highlight {verdict_class}" 
-                      id="statement-{idx}" 
-                      title="Click to see details">
-                    <span class="statement-number">{icon}</span>{statement_text}
-                </span>
-                """
-                content_parts.append(highlighted)
-
-                current_pos = statement_pos + len(statement_text)
-
-            content_parts.append(content[current_pos:])
-            annotated_html += ''.join(content_parts)
-            annotated_html += "</div>"
-
-            st.markdown(annotated_html, unsafe_allow_html=True)
-
-            st.markdown("---")
-            st.markdown("### 💡 Legend")
-            col1, col2, col3, col4 = st.columns(4)
-            with col1:
-                st.markdown("✅ **True** - Verified accurate")
-            with col2:
-                st.markdown("❌ **False** - Verified incorrect")
-            with col3:
-                st.markdown("⚠️ **Misleading** - Partially true/context missing")
-            with col4:
-                st.markdown("❓ **Unverified** - Cannot confirm")
-
-        with tab2:
             st.markdown("### All Statements")
+            for idx, stmt in enumerate(statements):
+                verdict = stmt.get('verdict', 'UNVERIFIED').upper()
+                text = stmt.get('statement', stmt.get('statement_text', ''))
+                source_text = stmt.get('source_text', '')
+                explanation = stmt.get('explanation', '')
+                confidence = stmt.get('confidence')
+                key_evidence = stmt.get('key_evidence', [])
+                web_sources = stmt.get('web_sources', stmt.get('sources_links', []))
+                trusted_sources = stmt.get('trusted_sources', [])
 
-            for idx, statement in enumerate(statements):
-                verdict = statement.get('verdict', 'UNVERIFIED')
-                statement_text = statement.get('statement_text', '')
-                source_text = statement.get('source_text', '')
-                sources = statement.get('sources_links', [])
-                similar = statement.get('similar_links', [])
+                icon, color, bg, border = get_cfg(verdict)
+                label = f"{icon} Statement {idx + 1}: {text[:80]}{'...' if len(text) > 80 else ''}"
 
-                if verdict == 'TRUE':
-                    verdict_color = 'green'
-                    verdict_icon = '✅'
-                elif verdict == 'FALSE':
-                    verdict_color = 'red'
-                    verdict_icon = '❌'
-                elif verdict == 'MISLEADING':
-                    verdict_color = 'orange'
-                    verdict_icon = '⚠️'
-                else:
-                    verdict_color = 'blue'
-                    verdict_icon = '❓'
+                with st.expander(label, expanded=(idx == 0)):
+                    col_left, col_right = st.columns([3, 1])
 
-                with st.expander(f"{verdict_icon} Statement {idx + 1}: {statement_text[:80]}...", expanded=(idx == 0)):
-                    col1, col2 = st.columns([3, 1])
+                    with col_left:
+                        st.markdown("**Statement:**")
+                        st.info(text)
+                        if source_text:
+                            st.markdown("**Source text from article:**")
+                            st.caption(f'"{source_text}"')
+                        if explanation:
+                            st.markdown("**Explanation:**")
+                            st.write(explanation)
+                        if key_evidence:
+                            st.markdown("**Key Evidence:**")
+                            for ev in key_evidence:
+                                st.markdown(f"> {ev}")
 
-                    with col1:
-                        st.markdown(f"**Statement:**")
-                        st.info(statement_text)
-
-                        if source_text and source_text != statement_text:
-                            st.markdown(f"**Source Context:**")
-                            st.caption(source_text)
-
-                    with col2:
-                        st.markdown(f"**Verdict:**")
-                        if verdict == 'TRUE':
-                            st.success(f"{verdict_icon} {verdict}")
-                        elif verdict == 'FALSE':
-                            st.error(f"{verdict_icon} {verdict}")
-                        elif verdict == 'MISLEADING':
-                            st.warning(f"{verdict_icon} {verdict}")
+                    with col_right:
+                        st.markdown("**Verdict:**")
+                        if color == 'green':
+                            st.success(f"{icon} {verdict}")
+                        elif color == 'red':
+                            st.error(f"{icon} {verdict}")
+                        elif color == 'orange':
+                            st.warning(f"{icon} {verdict}")
                         else:
-                            st.info(f"{verdict_icon} {verdict}")
+                            st.info(f"{icon} {verdict}")
 
-                    if sources:
-                        st.markdown("**📚 Verification Sources:**")
-                        for source_url in sources:
-                            st.markdown(f"- [{source_url}]({source_url})")
+                        if confidence is not None:
+                            st.metric("Confidence", f"{int(confidence * 100)}%")
 
-                    if similar:
-                        st.markdown("**🔗 Similar Articles:**")
-                        for similar_url in similar:
-                            st.markdown(f"- [{similar_url}]({similar_url})")
+                    all_sources = list(dict.fromkeys(web_sources + trusted_sources))
+                    if all_sources:
+                        st.markdown("**📚 Sources:**")
+                        for src in all_sources:
+                            st.markdown(f"- [{src}]({src})")
 
-                    if not sources and not similar:
-                        st.caption("No sources available for this statement")
+        # ── Tab 2: Full article with hover tooltips on source_text spans ────
+        with tab2:
+            import html as html_lib
+            import streamlit.components.v1 as components
 
-        st.markdown("---")
+            article_content = data.get('content', '') if isinstance(data, dict) else ''
 
-        col1, col2, col3 = st.columns(3)
+            if not article_content:
+                st.info("No article content available for annotation.")
+            else:
+                st.markdown("### Annotated Article")
+                st.caption("Hover over highlighted passages to see the fact-check details.")
 
-        with col1:
-            if st.button("💾 Save Analysis", use_container_width=True):
-                with st.spinner("Saving analysis..."):
-                    save_result = client.save_article_analysis(
-                        content=content,
-                        statements=statements,
-                        url=url_input
+                # Build a map of source_text -> replacement span
+                replacements = []
+                for stmt in statements:
+                    src = stmt.get('source_text', '')
+                    if not src or src not in article_content:
+                        continue
+                    verdict = stmt.get('verdict', 'UNVERIFIED').upper()
+                    text = stmt.get('statement', stmt.get('statement_text', ''))
+                    explanation = stmt.get('explanation', '')
+                    confidence = stmt.get('confidence')
+                    icon, _, bg, border = get_cfg(verdict)
+                    conf_str = f" · {int(confidence * 100)}%" if confidence is not None else ""
+                    tooltip = html_lib.escape(f"{icon} {verdict}{conf_str}\n\n📌 {text}\n\n💬 {explanation}")
+                    replacements.append((src, verdict.lower(), bg, border, tooltip))
+
+                # Replace longest first to avoid partial overlaps
+                replacements.sort(key=lambda x: len(x[0]), reverse=True)
+
+                # Placeholder approach: replace source_text in plain text, escape rest, restore spans
+                marked = article_content
+                placeholder_map = {}
+                for i, (src, cls, bg, border, tooltip) in enumerate(replacements):
+                    ph = f"|||PH{i}|||"
+                    span = (
+                        f'<span style="background:{bg};border-bottom:2px solid {border};'
+                        f'padding:2px 3px;border-radius:3px;cursor:help;" '
+                        f'class="fc" data-tooltip="{tooltip}">'
+                        f'{html_lib.escape(src)}</span>'
                     )
-                    if save_result.get('success'):
-                        st.success("✅ Analysis saved!")
-                        st.balloons()
-                    else:
-                        st.error(f"❌ Error: {save_result.get('error')}")
+                    marked = marked.replace(src, ph, 1)
+                    placeholder_map[ph] = span
 
-        with col2:
-            if st.button("📥 Export Results", use_container_width=True):
-                import json
+                # Escape plain text, then restore span placeholders (placeholders are safe ASCII)
+                escaped = html_lib.escape(marked)
+                for ph, span in placeholder_map.items():
+                    escaped = escaped.replace(ph, span)
 
-                export_data = {
-                    'url': url_input,
-                    'content': content,
-                    'statements': statements,
-                    'summary': verdict_counts
-                }
-                st.download_button(
-                    label="Download JSON",
-                    data=json.dumps(export_data, indent=2),
-                    file_name=f"fact_check_{url_input.split('/')[-1]}.json",
-                    mime="application/json"
+                paragraphs = ''.join(
+                    f'<p style="margin:0 0 1em 0">{line}</p>'
+                    for line in escaped.split('\n') if line.strip()
                 )
 
-        with col3:
+                components.html(f"""
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body {{ font-family: sans-serif; font-size: 16px; line-height: 1.8;
+          max-width: 860px; margin: 0; padding: 8px 16px; color: #262730; }}
+  .fc {{ display: inline; }}
+  .fc-tooltip {{
+    display: none;
+    position: fixed;
+    background: #1e1e1e;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.6;
+    max-width: 360px;
+    white-space: pre-wrap;
+    z-index: 9999;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    pointer-events: none;
+  }}
+</style>
+</head>
+<body>
+<div id="tooltip" class="fc-tooltip"></div>
+{paragraphs}
+<script>
+  const tip = document.getElementById('tooltip');
+  document.querySelectorAll('.fc').forEach(el => {{
+    el.addEventListener('mouseenter', e => {{
+      tip.textContent = el.getAttribute('data-tooltip');
+      tip.style.display = 'block';
+    }});
+    el.addEventListener('mousemove', e => {{
+      tip.style.left = (e.clientX + 14) + 'px';
+      tip.style.top  = (e.clientY + 14) + 'px';
+    }});
+    el.addEventListener('mouseleave', () => {{ tip.style.display = 'none'; }});
+  }});
+</script>
+</body>
+</html>
+""", height=max(600, len(article_content) // 4), scrolling=True)
+
+                # Legend
+                st.markdown("---")
+                lcols = st.columns(5)
+                for col, (v, (ico, _, bg, brd)) in zip(lcols, VERDICT_CONFIG.items()):
+                    col.markdown(
+                        f'<span style="background:{bg};border-bottom:2px solid {brd};'
+                        f'padding:2px 6px;border-radius:3px;font-size:13px;">'
+                        f'{ico} {v}</span>',
+                        unsafe_allow_html=True
+                    )
+
+        st.markdown("---")
+        col1, col2 = st.columns(2)
+        with col1:
+            import json
+            st.download_button(
+                label="📥 Export JSON",
+                data=json.dumps(data if isinstance(data, dict) else {"statements": statements}, indent=2),
+                file_name="fact_check_results.json",
+                mime="application/json",
+                use_container_width=True
+            )
+        with col2:
             if st.button("🔄 Check Another Article", use_container_width=True):
                 st.session_state.check_result = None
-                st.session_state.selected_statement = None
                 st.rerun()
 
     else:
         st.error(f"❌ Error: {result.get('error', 'Unknown error occurred')}")
 
         status_code = result.get('status_code')
-
         if status_code == 503:
             st.warning("⚠️ Backend is not responding. Make sure Django server is running.")
         elif status_code == 404:
             st.info("💡 The URL might be invalid or the page doesn't exist.")
         elif status_code == 408:
-            st.info("💡 Request timeout. The website might be slow or unreachable.")
+            st.info("💡 Request timed out. The analysis took too long — try a shorter article.")
 
         if result.get('details'):
             with st.expander("🔍 Error Details"):
@@ -342,39 +325,16 @@ if st.session_state.check_result:
 
 else:
     st.markdown("### 💡 How it works")
-
     col1, col2, col3 = st.columns(3)
-
     with col1:
         st.markdown("#### 1️⃣ Enter URL")
         st.markdown("Paste the article URL in the field above")
-
     with col2:
         st.markdown("#### 2️⃣ AI Analysis")
         st.markdown("Our system extracts and verifies statements")
-
     with col3:
         st.markdown("#### 3️⃣ Review Results")
         st.markdown("See annotated article with fact-checks")
-
-    st.markdown("---")
-
-    with st.expander("ℹ️ Supported Features"):
-        st.markdown("""
-        - **Statement Extraction**: Automatically identifies verifiable claims
-        - **Fact Verification**: Checks statements against reliable sources
-        - **Visual Annotations**: Highlights statements with verdict colors
-        - **Source Links**: Provides verification sources for each statement
-        - **Export Results**: Download analysis in JSON format
-        """)
-
-    with st.expander("📌 Tips"):
-        st.markdown("""
-        - Longer articles may take more time to analyze
-        - The system works best with news and factual articles
-        - Articles behind paywalls might not be accessible
-        - Click on highlighted statements to see verification details
-        """)
 
 st.markdown("---")
 st.markdown("*Powered by CheckMateAI*")

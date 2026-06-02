@@ -1,0 +1,16 @@
+{
+  "url": "The state of Wisconsin pays plumbers, engineers and other attorneys much, much more than it pays attorneys to represent poor people.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T01:56:48.966463",
+  "statements": [
+    {
+      "statement": "Wisconsin pays plumbers, engineers, and other attorneys significantly higher salaries compared to attorneys representing poor people.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.3,
+      "explanation": "There is no evidence provided to support or refute the statement regarding salary comparisons between plumbers, engineers, attorneys in general, and attorneys representing poor people in Wisconsin.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "url": "State Department officials actually directed contracts for the Haitian recovery after the earthquake to friends of the Clintons.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T13:09:51.955326",
+  "statements": [
+    {
+      "statement": "State Department officials directed contracts for the Haitian recovery to friends of the Clintons",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The evidence provided by PolitiFact and ABC News indicates that while there was contact between State Department officials and friends of the Clintons, no contracts were actually awarded to these individuals or their firms for Haiti relief efforts.",
+      "key_evidence": [
+        "State Department emails show special notice but not actual contract awards",
+        "No government contract databases show any contracts directed towards Clinton donors"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2016/oct/19/mike-pence/pence-wrong-haiti-contracts-steered-clinton-friend/",
+        "https://apnews.com/events-united-states-presidential-election-general-news-838793724a8a4a7296186f69500f1dd4",
+        "https://www.foxnews.com/us/clintons-led-haitis-post-earthquake-rebuild-supporters-call-them-lifesavers-critics-allege-dirty-deals",
+        "https://www.theguardian.com/world/2019/oct/11/haiti-and-the-failed-promise-of-us-aid",
+        "https://www.bbc.com/news/election-us-2016-37826098"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/united-states-presidential-election-general-news-events-997308bef7e742e99f5ca16547b4241d",
+        "https://apnews.com/events-united-states-presidential-election-general-news-838793724a8a4a7296186f69500f1dd4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "url": "\"I signed the largest single tax cut in the history of Florida, a $25 billion tax cut over five years, directed at property tax cuts.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-12T14:16:34.906358",
+  "statements": [
+    {
+      "statement": "\"I signed the largest single tax cut in the history of Florida, a $25 billion tax cut over five years, directed at property tax cuts.\"",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because the tax cut of $25 billion over five years, as claimed by Charlie Crist, was a combination of two separate pieces of legislation: House Bill 1B and House Bill 5B. The actual savings to taxpayers were $15.6 billion from HB 1B and $9.3 billion from Amendment 1 (HB 5B), totaling $24.9 billion. Additionally, the projections used by Crist's office were based on assumptions that did not account for falling property values, leading to overestimations of the savings.",
+      "key_evidence": [
+        "The combined savings from House Bill 1B and Amendment 1 (HB 5B) total $24.9 billion, not $25 billion as claimed by Crist.",
+        "Analysts' projections were based on assumptions that did not account for falling property values, leading to overestimations of the savings."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2009/nov/10/charlie-crist/charlie-crist-is-taking-credit-for-floridas-larges/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

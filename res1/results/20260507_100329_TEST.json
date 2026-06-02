@@ -1,0 +1,20 @@
+{
+  "url": "A working woman will earn $7.70 on $10.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T10:03:29.442848",
+  "statements": [
+    {
+      "statement": "A working woman earns $7.70 for every $10.",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The provided evidence indicates that women earn approximately 76 cents for every $1 earned by their male counterparts, not $7.70 for every $10.",
+      "key_evidence": [
+        "76 cents For every $1 their male counterparts earn, that is the amount women earn who work full time, year-round."
+      ],
+      "web_sources": [
+        "https://www.womans-connection.com/blog/2017/4/27/womens-financial-statistics"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "url": "Says Sen. Bill Nelson voted to spend $144,541 to see how monkeys react under the influence of cocaine.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T10:09:35.390568",
+  "statements": [
+    {
+      "statement": "Sen. Bill Nelson voted to allocate $144,541 for a study on monkey reactions to cocaine.",
+      "verdict": "MISLEADING",
+      "confidence": 0.9,
+      "explanation": "While the study on monkey reactions to cocaine did receive funding, Sen. Bill Nelson did not vote specifically for this project. The funding was part of a larger stimulus package that he voted in favor of.",
+      "key_evidence": [
+        "The grant total matches the project's profile on Recovery.gov.",
+        "Nelson voted in favor of a stimulus bill that directed large sums of money to scientific research, but did not vote specifically for this monkey-cocaine study."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/apr/13/connie-mack/connie-mack-says-bill-nelson-voted-study-monkeys-c/",
+        "https://www.huffpost.com/entry/connie-mack-ad-bill-nelson_n_1418788",
+        "https://www.browardpalmbeach.com/news/connie-mack-says-bill-nelson-voted-for-getting-monkeys-high-on-coke-video-6438028/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "url": "Goodwill Industries International pays workers with disabilities wages as low as pennies per hour.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T02:38:52.388887",
+  "statements": [
+    {
+      "statement": "Goodwill Industries International pays some workers with disabilities wages as low as pennies per hour.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The article provides specific examples of Goodwill entities paying employees with disabilities less than the minimum wage, which aligns with the statement that some workers are paid 'pennies per hour.' The practice is legal under Section 14(c) of the Fair Labor Standards Act but remains controversial.",
+      "key_evidence": [
+        "Five California-based Goodwill charities pay hundreds of employees less than minimum wage",
+        "Goodwill Industries International Inc., the parent organization for all of North America’s charitable affiliates, confirmed that 7,300 employees nationwide are employed under the special minimum wage program."
+      ],
+      "web_sources": [
+        "https://calwatchdog.com/2012/10/03/five-calif-goodwill-charities-pay-employees-less-than-minimum-wage/",
+        "http://wafflesatnoon.com/goodwill-disabled-pay/",
+        "https://wafflesatnoon.com/goodwill-disabled-pay/",
+        "https://msmagazine.com/2021/12/14/workers-disability-subminimum-wage-build-back-better/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

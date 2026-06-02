@@ -2,15 +2,20 @@ from http import HTTPStatus
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
 from django.urls import get_resolver
-from apps.core.models import ArticleCheckInput, PostCheckInput, ErrorEnum, UserPostsInput
-from apps.core.services import FactCheckerService
+from apps.core.models import ArticleCheckInput, PostCheckInput, ErrorEnum, UserPostsInput, ArticleCheckSingleClaim
+from apps.core.services import FactCheckerService, get_service
 import requests
 
 @api_view(['POST'])
 def review_article(request) -> Response:
-    factchecker = FactCheckerService()
     articleinput = ArticleCheckInput(**request.data)
-    output = factchecker.review_article(article_input=articleinput)
+    output = get_service().review_article(article_input=articleinput)
+    return Response(output, status=HTTPStatus.OK)
+
+@api_view(['POST'])
+def review_article_test(request) -> Response:
+    articleinput = ArticleCheckSingleClaim(**request.data)
+    output = get_service().review_article_test(article_input=articleinput)
     return Response(output, status=HTTPStatus.OK)
 
 @api_view(['GET'])
@@ -39,12 +44,10 @@ def list_endpoints(request):
 @api_view(['POST'])
 def review_post(request) -> Response:
     try:
-        factchecker = FactCheckerService()
         post_input = PostCheckInput(**request.data)
-        output = factchecker.review_post(post_input=post_input)
+        output = get_service().review_post(post_input=post_input)
         return Response(output.dict(), status=HTTPStatus.OK)
     except Exception as e:
-        logger.error(f"Error in review_post endpoint: {str(e)}")
         return Response(
             {'error': str(e), 'errors': [ErrorEnum.PROCESSING_ERROR]},
             status=HTTPStatus.INTERNAL_SERVER_ERROR
@@ -53,12 +56,10 @@ def review_post(request) -> Response:
 @api_view(['POST'])
 def review_user_posts(request) -> Response:
     try:
-        factchecker = FactCheckerService()
         user_input = UserPostsInput(**request.data)
-        output = factchecker.review_user_posts(user_input=user_input)
+        output = get_service().review_user_posts(user_input=user_input)
         return Response(output.dict(), status=HTTPStatus.OK)
     except Exception as e:
-        logger.error(f"Error in review_user_posts endpoint: {str(e)}")
         return Response(
             {'error': str(e), 'errors': [ErrorEnum.PROCESSING_ERROR]},
             status=HTTPStatus.INTERNAL_SERVER_ERROR

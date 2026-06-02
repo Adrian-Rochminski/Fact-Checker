@@ -1,0 +1,43 @@
+{
+  "url": "Says Donald Trump was asked if he would defend our allies. He said well, first hed want to know if they made any payments to us to defend them.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T13:26:02.746207",
+  "statements": [
+    {
+      "statement": "Donald Trump was questioned about defending allied countries.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The evidence from multiple sources indicates that Donald Trump has indeed questioned whether NATO allies would be willing to defend the United States if needed, and he has criticized their contributions in conflicts such as Afghanistan.",
+      "key_evidence": [
+        "Trump has repeatedly questioned NATO’s willingness to support the US",
+        "He has criticized allied contributions in Afghanistan"
+      ],
+      "web_sources": [
+        "https://www.cnn.com/2026/01/23/world/trump-nato-afghanistan-frontlines-intl",
+        "https://www.cbsnews.com/news/trump-nato-article-5-collective-defense-europe-doubt-us-treaty-commitment/",
+        "https://www.nbcnews.com/politics/donald-trump/rebuffed-allies-trump-help-defending-strait-hormuz-rcna263917",
+        "https://abcnews.com/Politics/trump-questions-nato-defend-us-1000-allies-killed/story?id=119529187",
+        "https://www.theguardian.com/us-news/2025/mar/07/donald-trump-nato-alliance-us-security-support"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Trump stated that he would first check if allies had paid for their defense.",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The statement is supported by multiple sources indicating that Trump expressed he would not come to the defense of a NATO ally if they had not paid their dues for defense.",
+      "key_evidence": [
+        "Politico's report on Trump stating he wouldn't protect an ally who hasn't paid enough for its defense",
+        "Trump's comments at a rally in South Carolina where he recounted his stance on defending NATO allies based on their payment of dues"
+      ],
+      "web_sources": [
+        "https://dianeravitch.net/2024/02/11/politico-trump-says-he-wont-defend-nato-partner-if-it-hasnt-paid-its-dues/",
+        "https://politicalactionalerts.com/trumps-bold-declare-america-first-allies-last-in-global-game/",
+        "https://www.theguardian.com/us-news/2025/mar/07/donald-trump-nato-alliance-us-security-support",
+        "https://apnews.com/article/trump-nato-rutte-iran-war-981d250a7265774a4913b63d8797fc34",
+        "https://www.bbc.com/news/articles/c0l1w1w41xzo"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

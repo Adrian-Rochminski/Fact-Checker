@@ -1,0 +1,17 @@
+{
+  "url": "Nobody took Hebe's job after her.",
+  "title": "TEST",
+  "timestamp": "2026-06-01T08:08:04.490340",
+  "statements": [
+    {
+      "statement": "Nobody took Hebe's job after her.",
+      "source_text": "Nobody took Hebe's job after her.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.0,
+      "explanation": "The statement 'Nobody took Hebe's job after her' cannot be verified or refuted without additional information about the specific context, such as the time period and the organization in question.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

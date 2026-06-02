@@ -1,0 +1,16 @@
+{
+  "url": "His biography says he was the top ROTC officer in the nation.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T05:40:30.502336",
+  "statements": [
+    {
+      "statement": "He was the top ROTC officer in the nation.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.0,
+      "explanation": "There is no evidence provided to support or refute the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

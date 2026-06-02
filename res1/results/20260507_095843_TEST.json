@@ -1,0 +1,21 @@
+{
+  "url": "Says Planned Parenthood CEO Cecile Richards was forced to concede that 86 percent of Planned Parenthoods revenue is from abortion.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T09:58:43.848564",
+  "statements": [
+    {
+      "statement": "Cecile Richards, the CEO of Planned Parenthood, conceded that 86 percent of Planned Parenthood's revenue comes from abortion.",
+      "verdict": "MISLEADING",
+      "confidence": 0.85,
+      "explanation": "The statement is misleading because it omits crucial context about the revenue sources and misrepresents Cecile Richards' concession. The figure of 86% only applies to non-government health services revenue, not total revenue, and Richards did not concede that this percentage comes from abortion but rather discussed the relative cost of abortion procedures compared to others.",
+      "key_evidence": [
+        "The 86 percent figure refers specifically to non-government health services revenue, which is a subset of Planned Parenthood's total revenue.",
+        "Richards' comments were about the relatively higher costs of abortion procedures compared to other services, not an admission that 86% of revenue comes from abortions."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/oct/05/dana-loesch/Planned-parenthood-86-percent-abortion-revenue/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

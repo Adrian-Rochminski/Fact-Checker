@@ -1,0 +1,26 @@
+{
+  "url": "Says Gov. Scott Walkers proposed reduction in university spending is about the size of the one under Democratic Gov. Jim Doyle, but Democrats didnt treat Doyles cut as so dire.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T06:33:25.891339",
+  "statements": [
+    {
+      "statement": "The proposed reduction in university spending by Gov. Scott Walker is similar in magnitude to the reduction under Gov. Jim Doyle",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The reduction in university spending proposed by Gov. Scott Walker is similar in magnitude to the reduction under Gov. Jim Doyle, both around a 12-13% cut of state general-fund aid to the university system. However, there are differences in context and impact, such as tuition hikes allowed under Doyle but not under Walker.",
+      "key_evidence": [
+        "The largest cut to higher education during Doyle’s tenure was $250 million from 2003 to 2005, a 12% reduction.",
+        "Walker's proposed cut amounts to between $278 million and $297 million in the 2015-’17 budget, or about 12-13%. ",
+        "Doyle allowed tuition hikes to offset cuts; Walker has proposed a tuition freeze."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/mar/25/robin-vos/robin-vos-says-walker-cut-uw-budget-similar-doyles/",
+        "https://www.politifact.com/factchecks/2013/mar/25/scott-walker/walker-says-doyle-cut-education-funding-without-gi/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/walker-backs-off-removing-wisconsin-idea-from-uw-mission-747261ebc08e459fbc3b764baaed3a11",
+        "https://apnews.com/article/business-elections-wisconsin-presidential-elections-milwaukee-1630c447bb58414eb411153c9f68eb47"
+      ]
+    }
+  ]
+}

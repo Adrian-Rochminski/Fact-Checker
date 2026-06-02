@@ -1,0 +1,25 @@
+{
+  "url": "Says Hillary Clinton helped get done the Childrens Health Insurance Program.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T16:24:08.749641",
+  "statements": [
+    {
+      "statement": "Says Hillary Clinton helped get done the Childrens Health Insurance Program.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The evidence shows that Hillary Clinton played a role in advocating for and helping to pass the Children's Health Insurance Program (CHIP) during her time as First Lady. While Ted Kennedy received more direct credit for shepherding the legislation through Congress, Clinton worked behind the scenes to push for it and was pivotal in encouraging the White House to support the bill. However, the evidence also indicates that there is some dispute over the extent of her involvement and whether she worked with members of both parties as extensively as claimed.",
+      "key_evidence": [
+        "Bill Clinton said Hillary Clinton sought to expand health care piecemeal including the 'Children's Health Insurance Program.'",
+        "Late-Sen. Ted Kennedy, D-Mass., received much of the credit for CHIP because he shepherded the legislation through a Republican-controlled Congress.",
+        "Participants in the campaign for the health bill both on and off Capitol Hill said the first lady had played a crucial behind-the-scenes role in lining up White House support."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2016/jul/27/bill-clinton/bill-clinton-says-hillary-clinton-helped-get-done-/",
+        "https://www.abc15.com/news/state/fact-check-did-hillary-clinton-help-create-health-care-for-children",
+        "https://www.presidency.ucsb.edu/documents/from-the-senate-statement-senator-hillary-rodham-clinton-passage-the-childrens-health",
+        "https://www.denver7.com/news/politics/politifact-check-did-hillary-clinton-win-health-care-for-8-million-children-as-first-lady"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

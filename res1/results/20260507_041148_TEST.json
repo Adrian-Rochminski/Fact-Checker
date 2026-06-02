@@ -1,0 +1,16 @@
+{
+  "url": "Weve seen a remarkable reduction in the number of Americans being executed -- its down nearly two-thirds over the past generation.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T04:11:48.214991",
+  "statements": [
+    {
+      "statement": "The number of executions of Americans has decreased by nearly two-thirds over the past generation.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no specific evidence provided to support or refute the statement about the decrease in executions of Americans over the past generation.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

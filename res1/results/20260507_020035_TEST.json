@@ -1,0 +1,16 @@
+{
+  "url": "Providence teachers can go five or six years without an evaluation.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T02:00:35.672099",
+  "statements": [
+    {
+      "statement": "In Providence, teachers may not receive evaluations for up to six years.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to either confirm or deny the statement about teachers in Providence not receiving evaluations for up to six years.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

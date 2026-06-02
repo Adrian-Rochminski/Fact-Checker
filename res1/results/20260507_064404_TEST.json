@@ -1,0 +1,24 @@
+{
+  "url": "The average minimum wage worker is 35 years old.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T06:44:04.763961",
+  "statements": [
+    {
+      "statement": "The average age of a minimum wage worker is 35 years old",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The provided evidence from the Economic Policy Institute (EPI) report directly states that 'the average age of affected workers is 35 years old,' which aligns with the statement to verify.",
+      "key_evidence": [
+        "- The average age of affected workers is 35 years old;",
+        "Roughly half of low-wage workers were over the age of 35 and more than a quarter were over 50."
+      ],
+      "web_sources": [
+        "https://www.epi.org/publication/wage-workers-older-88-percent-workers-benefit/",
+        "https://apnews.com/article/minimum-wage-california-ballot-measure-c430b0821884b1f53d62f5cf4178143c"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/general-news-264f41997d0b4000a00bde290dfed914"
+      ]
+    }
+  ]
+}

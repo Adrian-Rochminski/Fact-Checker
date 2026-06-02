@@ -1,0 +1,30 @@
+{
+  "url": "U.S. Reps. Hank Johnson, John Lewis and other members of the Congressional Progressive Caucus are socialists who are openly serving in the U.S. Congress.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T03:08:10.820247",
+  "statements": [
+    {
+      "statement": "Hank Johnson is a member of the Congressional Progressive Caucus and identifies as a socialist",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.7,
+      "explanation": "The evidence confirms that Hank Johnson is a member of the Congressional Progressive Caucus, which aligns with part of the statement. However, both Johnson and his spokesperson reject any claims to being socialists or members of the Democratic Socialists of America.",
+      "key_evidence": [
+        "U.S. Reps.HankJohnson, John Lewis and othermembersoftheCongressionalProgressiveCaucusare \"socialistswho are openly serving in the U.S. Congress.\"",
+        "Spokespeople for Johnson and Lewis both rejected any claims to being socialists or members of the DSA."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/sep/02/sovereign-citizens-united/did-group-get-it-right-calling-caucus-socialists/"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "John Lewis was a member of the Congressional Progressive Caucus and identified as a socialist",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There are no web sources or fact-checking sources provided to verify the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "url": "The $1.8 billion in [transportation] bonding, we dont have a repayment mechanism.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T04:51:19.577275",
+  "statements": [
+    {
+      "statement": "$1.8 billion was allocated for transportation bonding without a specified repayment mechanism",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to either confirm or deny the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

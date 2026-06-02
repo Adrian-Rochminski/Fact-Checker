@@ -1,0 +1,23 @@
+{
+  "url": "Says Barack Obama is the only American president who has not visited the D-Day Monument in Normandy on D-Day.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T07:40:32.997919",
+  "statements": [
+    {
+      "statement": "Barack Obama did not visit the D-Day Monument in Normandy on D-Day",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The provided evidence indicates that Barack Obama did not visit the D-Day Monument in Normandy on D-Day for several years during his presidency, specifically in 2010, 2011, and 2012. This is consistent with the statement to verify.",
+      "key_evidence": [
+        "Barack Obama did not attend D-Day memorial ceremonies in Normandy in 2010, 2011, and 2012.",
+        "Any public presidential activity paying tribute to fallen U.S. and Allied soldiers on the anniversary of D-Day has been an exception rather than the rule."
+      ],
+      "web_sources": [
+        "https://www.snopes.com/fact-check/false-only-obama-fails-to-visit-d-day-monument/",
+        "https://skeptics.stackexchange.com/questions/41647/did-obama-defy-precedent-by-not-visiting-the-d-day-monument",
+        "https://www.truthorfiction.com/obama-no-show-d-day/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

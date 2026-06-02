@@ -1,0 +1,22 @@
+{
+  "url": "Says Oregon canned blueberries will be cheaper in South Korea thanks to a trade agreement.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T15:11:45.172319",
+  "statements": [
+    {
+      "statement": "Says Oregon canned blueberries will be cheaper in South Korea thanks to a trade agreement.",
+      "verdict": "MOSTLY_TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is accurate in that the tariff on canned blueberries from Oregon to South Korea will decrease over time, leading to potentially lower prices for consumers. However, it is misleading because the full reduction will not be immediate and may take several years to fully impact consumer prices.",
+      "key_evidence": [
+        "The tariff on canned blueberries will be phased out to zero percent over a decade.",
+        "South Koreans who want Oregon blueberries are gonna see their prices go down due to the elimination of a 45% tariff."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/dec/20/ron-wyden/will-free-trade-deal-drop-price-oregon-canned-blue/",
+        "https://www.politifact.com/personalities/ron-wyden/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

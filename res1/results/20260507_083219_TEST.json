@@ -1,0 +1,50 @@
+{
+  "url": "\"First, he (Obama) opposed the surge. Then he confidently predicted that it would fail. Then he tried to prevent funding for the troops who carried out the surge.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-07T08:32:19.259965",
+  "statements": [
+    {
+      "statement": "Obama opposed the troop surge",
+      "verdict": "FALSE",
+      "confidence": 0.9,
+      "explanation": "The statement 'Obama opposed the troop surge' is false based on the evidence provided. The content clearly indicates that Obama ordered a surge of 30,000 additional troops to Afghanistan in December 2009.",
+      "key_evidence": [
+        "In December 2009, President Barack Obama ordered a surge force of 30,000 additional troops to Afghanistan",
+        "Obama announced his decision at West Point and implied that, given the stakes, he had appropriately matched means to ends"
+      ],
+      "web_sources": [
+        "https://www.militarystrategymagazine.com/article/was-obamas-2009-afghanistan-surge-based-on-sound-strategy/",
+        "https://www.britannica.com/event/Afghanistan-War/Obama-and-the-U-S-troop-surge",
+        "https://www.politifact.com/factchecks/2008/aug/12/john-mccain/obama-tried-to-defund-troops-not-exactly/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/d429e3433da740b39a87c801a15b8ee9",
+        "https://apnews.com/article/a368769c4ccc4a38a90aed4c9642f51f"
+      ]
+    },
+    {
+      "statement": "Obama predicted that the troop surge would fail",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.7,
+      "explanation": "The evidence suggests that Obama was cautious about the troop surge and expressed skepticism, but there is no direct quote or clear statement from him predicting its failure. The article discusses criticisms of the strategy and outcomes, indicating a negative view on the effectiveness of the surge.",
+      "key_evidence": [
+        "Obama's decision to send fewer troops than requested",
+        "Setting political and military benchmarks for withdrawal"
+      ],
+      "web_sources": [
+        "https://www.theipinionsjournal.com/obamas-afghan-surge-fails/",
+        "https://www.bookwormroom.com/2008/07/25/while-barack-gets-the-press-mccain-says-the-important-stuff/"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Obama attempted to prevent funding for the troops involved in the surge",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to either support or refute the statement about Obama attempting to prevent funding for troops involved in the surge.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "url": "The Libertarian Party is the third-largest political party in the U.S.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T13:37:50.211309",
+  "statements": [
+    {
+      "statement": "The Libertarian Party is the third-largest political party in the U.S.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is supported by the evidence provided, which includes a direct claim from the Libertarian Party's official website and historical data from Britannica that confirms its status as the third-largest political party in the U.S.",
+      "key_evidence": [
+        "As America’s third-largest political party, we advocate for policies that empower individuals and communities while reducing the influence of government in our lives.",
+        "In opposing the purported right of the state “to dispose of the lives of individuals and the fruits of their labour,” the Libertarian Party contends that a completely free market is a necessary economic condition for prosperity and liberty. To this end most Libertarians call for the repeal of personal and corporate income taxes; the replacement of most government-provided services, including Social Security and the post office, with private and voluntary arrangements; the repeal of regulations, including minimum wage and gun-control laws; and the dismantling of all regulatory bodies that do not promote freely contracted trade."
+      ],
+      "web_sources": [
+        "https://lp.org/",
+        "https://www.britannica.com/topic/Libertarian-Party"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/libertarians-chase-oliver-trump-rfk-9bb7450f2e10cb811a1de641098c77c8"
+      ]
+    }
+  ]
+}

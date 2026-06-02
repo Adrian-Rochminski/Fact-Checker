@@ -1,0 +1,23 @@
+{
+  "url": "In Japan, permanent residency is not given to Muslims, the propagation of Islam is banned, one cannot import a Koran published in the Arabic language, and Muslims cannot even rent a house.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T12:29:19.932542",
+  "statements": [
+    {
+      "statement": "In Japan, permanent residency is not given to Muslims, the propagation of Islam is banned, one cannot import a Koran published in the Arabic language, and Muslims cannot even rent a house.",
+      "verdict": "FALSE",
+      "confidence": 0.9,
+      "explanation": "The statement is false based on the evidence provided by PolitiFact, which interviewed experts and found that none of the claims in the graphic are accurate. Permanent residency can be given to Muslims in Japan, the propagation of Islam is not banned, one can import a Koran published in Arabic, and there is no specific discrimination against Muslims when renting houses.",
+      "key_evidence": [
+        "Permanent residency can be given to Muslims in Japan",
+        "Propagation of Islam is not banned in Japan",
+        "One can import a Koran published in the Arabic language",
+        "There is no specific discrimination against Muslims when renting houses"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/nov/17/viral-image/viral-graphic-says-japan-keeps-out-radical-islam-t/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

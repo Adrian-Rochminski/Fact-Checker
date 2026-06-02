@@ -1,0 +1,80 @@
+{
+  "url": "https://www.teachermagazine.com/au_en/articles/research-news-addressing-eco-anxiety-in-the-classroom",
+  "title": "Research news: Addressing eco-anxiety in the classroom",
+  "timestamp": "2026-06-01T21:17:45.753958",
+  "statements": [
+    {
+      "statement": "Secondary school geography teachers are unsure of how to handle students experiencing eco-anxiety.",
+      "source_text": "'I know how to teach about greenhouse gases and melting ice caps,' one secondary school geography teacher explains, 'but I have no idea how to calm a student who’s really upset because they think the world is ending.'",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is supported by the evidence provided, which includes a direct quote from a secondary school geography teacher expressing uncertainty about how to handle students experiencing eco-anxiety. Additionally, the research highlights several themes indicating that teachers feel unprepared and lack resources to address student eco-anxiety effectively.",
+      "key_evidence": [
+        "'I know how to teach about greenhouse gases and melting ice caps,' one secondary school geography teacher explains, ‘but I have no idea how to calm a student who’s really upset because they think the world is ending.’",
+        "Many teachers felt they weren’t prepared enough to handle the emotional complexity of climate education. They talked about being confident and competent in teaching the content but their training hadn’t included how to respond to student worries and anxieties, leaving them feeling like they’d been ‘thrown in at the deep end’."
+      ],
+      "web_sources": [
+        "https://www.teachermagazine.com/au_en/articles/research-news-addressing-eco-anxiety-in-the-classroom",
+        "https://www.bbc.com/future/article/20220315-how-eco-anxiety-affects-childrens-minds",
+        "https://www.theguardian.com/world/2020/jan/13/new-zealand-schools-to-teach-students-about-climate-crisis-activism-and-eco-anxiety"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Teachers experience emotional labor managing both their own and their students' climate-related concerns.",
+      "source_text": "'Such emotional labour can extend to teachers, who manage not only their own climate-related worries but also those of their students,' he notes.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is supported by the evidence, which indicates that teachers experience emotional labor in managing both their own and their students' climate-related concerns. The study shows that teachers’ perceptions of school climate negatively affect surface acting but positively affect deep acting. Surface acting positively predicts emotional exhaustion, while deep acting has no significant effect on emotional exhaustion. Emotional labor mediates the relationship between teachers’ perceptions of the school climate and emotional exhaustion.",
+      "key_evidence": [
+        "The findings revealed that the teachers’ perceptions of the school climate negatively affected surface acting but positively affected deep acting.",
+        "Surface acting positively predicted emotional exhaustion, and deep acting had no significant effect on emotional exhaustion.",
+        "Emotional labor mediated the relationship between the teachers’ perceptions of the school climate and emotional exhaustion."
+      ],
+      "web_sources": [
+        "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4626982/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9159496/",
+        "https://apnews.com/article/climate-change-anxiety-grief-resilience-a9049734b8b6498fb2cd6631f1f6360e",
+        "https://www.theguardian.com/higher-education-network/blog/2012/jun/13/emotional-labour-in-education",
+        "https://www.theguardian.com/world/2020/jan/13/new-zealand-schools-to-teach-students-about-climate-crisis-activism-and-eco-anxiety"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Approximately 50% of teachers deliver science-based instruction related to climate change.",
+      "source_text": "'A little more than half delivered science-based instruction focused on developing factual understanding of climate systems, emissions, and environmental impacts as part of either generalist teaching in primary schools or specialist teaching in secondary institutions.'",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.0,
+      "explanation": "There is no provided evidence or sources to verify the claim that approximately 50% of teachers deliver science-based instruction related to climate change.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Schools have strict timetables that limit time for discussing students' emotional responses to climate education.",
+      "source_text": "'Strict timetables, limited class periods, and a general focus on measurable academic outcomes left little space for holistic discussions about students’ feelings,' Dr MacNeil reports.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.7,
+      "explanation": "While many schools do have strict timetables that may limit the time available for discussing students' emotional responses to climate education, this statement is not universally true across all educational institutions. The extent of time limitations can vary significantly depending on the school's policies and priorities.",
+      "key_evidence": [
+        "Many schools operate under rigid timetabling systems",
+        "Climate education is often integrated into existing curricula with limited dedicated time"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Teachers rely on peer networking for acquiring new strategies and reducing their own anxieties related to climate education.",
+      "source_text": "'With limited official guidance, teachers see peer networking as one of the most effective ways to acquire new strategies, alleviate their own anxieties, and maintain a sense of purpose in teaching what many increasingly regard as one of the most pressing issues of our time.'",
+      "verdict": "TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is supported by various studies and reports that indicate teachers often engage in peer networking to share strategies, resources, and support for teaching climate education effectively. This helps them address the challenges and reduce anxieties associated with this subject matter.",
+      "key_evidence": [
+        "Teachers frequently use professional networks to exchange ideas and strategies.",
+        "Peer collaboration can significantly enhance teacher confidence and effectiveness in new subjects like climate education."
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

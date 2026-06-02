@@ -12,23 +12,14 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 
 from pathlib import Path
 
-# Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 
-# Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
-
-# SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-yil#jt-vzhvt7&g01=^3@a4nnbx%0wl$*6j++k7+y&l@#9u@$*'
-
-# SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
 ALLOWED_HOSTS = []
 
-
-# Application definition
 
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -122,15 +113,14 @@ LOGGING = {
         'level': 'INFO',
     },
     'loggers': {
-        'apps.core': {  # Twoja aplikacja
+        'apps.core': {
             'handlers': ['console'],
             'level': 'INFO',
             'propagate': False,
         },
     },
 }
-# Internationalization
-# https://docs.djangoproject.com/en/5.2/topics/i18n/
+
 
 LANGUAGE_CODE = 'en-us'
 
@@ -140,14 +130,16 @@ USE_I18N = True
 
 USE_TZ = True
 
-OPENAI_API_KEY = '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'
-OLLAMA_API_URL="http://localhost:11434/"
-# Static files (CSS, JavaScript, Images)
-# https://docs.djangoproject.com/en/5.2/howto/static-files/
+import environ
+env = environ.Env()
+environ.Env.read_env(BASE_DIR / '.env')
 
+OPENAI_API_KEY = env('OPENAI_API_KEY', default='')
+OLLAMA_API_URL = env('OLLAMA_API_URL', default='http://localhost:11434/')
+GOOGLE_API_KEY = env('GOOGLE_API_KEY', default='')
+TAVILY_API_KEY = env('TAVILY_API_KEY', default='')
+SERPER_API_KEY = env('SERPER_API_KEY', default='')
+SECRET_KEY = env('SECRET_KEY', default='')
 STATIC_URL = 'static/'
-
-# Default primary key field type
-# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'

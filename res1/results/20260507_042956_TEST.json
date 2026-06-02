@@ -1,0 +1,25 @@
+{
+  "url": "Lyme disease is one of the fastest growing infectious diseases in the United States, and Rhode Island has the second-highest incidence of this disease in the country.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T04:29:56.972935",
+  "statements": [
+    {
+      "statement": "Rhode Island has the second-highest incidence of Lyme disease in the United States",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true based on the evidence provided, which indicates that Rhode Island has had a high incidence of Lyme disease in certain years but not consistently as 'second-highest'. The most recent data from Statista for 2023 shows Rhode Island among the top states with the highest rates, though it does not specify its exact ranking. However, older evidence from PolitiFact suggests that while Rhode Island was second in some years (like 2002), this position has fluctuated over time.",
+      "key_evidence": [
+        "In 2023, the U.S. states with the highest rates of Lyme disease were Rhode Island, Vermont, and Maine.",
+        "Rhode Island was number two in the country in 2002 (behind Connecticut) and number one in 2003."
+      ],
+      "web_sources": [
+        "https://www.statista.com/statistics/742936/incidence-rates-of-lyme-disease-cases-by-state/",
+        "https://www.politifact.com/factchecks/2011/feb/20/susan-sosnowski/sen-sosnowski-says-rhode-island-ranks-second-us-ly/",
+        "https://www.statista.com/topics/4261/lyme-disease-in-the-us/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/ri-state-wire-rhode-island-health-lyme-disease-d490345c7cd13b60c0f0045f759df0f0"
+      ]
+    }
+  ]
+}

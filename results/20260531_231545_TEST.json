@@ -1,0 +1,21 @@
+{
+  "url": "Robert Singer (producer) worked on a tv show.",
+  "title": "TEST",
+  "timestamp": "2026-05-31T23:15:45.183554",
+  "statements": [
+    {
+      "statement": "Robert Singer (producer) worked on a tv show.",
+      "source_text": "Robert Singer (producer) worked on a tv show.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true because the evidence does not directly state that Robert Singer (producer) worked on The Boys TV show, but it mentions a character named Robert Singer in the show who shares a name with the producer. However, it does suggest a connection between the character and the producer's involvement through the gag reference.",
+      "key_evidence": [
+        "The nameRobertSingeris a gag at the character he played in Supernatural along with theproducerof theshowboth named BobbySingerandRobertSingerrespectively."
+      ],
+      "web_sources": [
+        "https://beebom.com/the-boys-robert-singer/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

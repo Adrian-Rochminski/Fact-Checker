@@ -11,7 +11,7 @@ class DjangoAPIClient:
 
     def __init__(self, base_url: Optional[str] = None):
         self.base_url = base_url or os.getenv('DJANGO_API_URL', 'http://localhost:8000/api/')
-        self.timeout = 30
+        self.timeout = 3600  
 
     def _make_request(self, method: str, endpoint: str, data: Optional[Dict] = None, params: Optional[Dict] = None) -> \
     Dict[str, Any]:
@@ -72,3 +72,7 @@ class DjangoAPIClient:
         """Extract and analyze article from URL"""
         data = {"url": url}
         return self._make_request('POST', '/review-article/', data=data)
+    
+    def check_article_test(self, claim: str) -> Dict[str, Any]:
+        data = {"claim": claim}
+        return self._make_request('POST', '/review-article-test/', data=data)

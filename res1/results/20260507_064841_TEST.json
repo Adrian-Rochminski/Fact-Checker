@@ -1,0 +1,23 @@
+{
+  "url": "There are nearly 500,000 registered sex offenders across the country and at any one time about 100,000 are unaccounted for.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T06:48:41.276724",
+  "statements": [
+    {
+      "statement": "There are approximately 500,000 registered sex offenders in the country",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The statement claims there are approximately 500,000 registered sex offenders in the country; however, according to the evidence provided from SafeHome.org, the total number of registered sex offenders approached 800,000 nationwide in 2024.",
+      "key_evidence": [
+        "In 2024, the total number of registered sex offenders approached 800,000 nationwide.",
+        "Our analysis reveals that 795,066 people appeared on sex offender registries throughout the United States in 2024."
+      ],
+      "web_sources": [
+        "https://www.safehome.org/data/registered-sex-offender-stats/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/supreme-court-of-the-united-states-4807d52b0a8e491d8bfe73e6736596d4"
+      ]
+    }
+  ]
+}

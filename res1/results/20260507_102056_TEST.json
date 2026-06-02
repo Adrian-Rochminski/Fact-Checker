@@ -1,0 +1,24 @@
+{
+  "url": "Says Rick Scott cut education by over a billion dollars, meaning thousands of teachers lost their jobs and class sizes went up.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T10:20:56.030988",
+  "statements": [
+    {
+      "statement": "Rick Scott reduced education funding by more than one billion dollars",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The statement that Rick Scott reduced education funding by more than one billion dollars is supported by the evidence provided, which indicates a cut of over $1.3 billion in his first year as governor.",
+      "key_evidence": [
+        "FLASHBACK: Rick Scott's $1.3 Billion Cut to Public Education",
+        "A narrator in the attached video makes the timeframe a little more clear, saying \"when Rick Scott became governor he subtracted more than $1 billion from local public schools.\""
+      ],
+      "web_sources": [
+        "https://floridawatch.org/flashback-rick-scotts-1-3-billion-cut-to-public-education/",
+        "https://www.politifact.com/factchecks/2018/sep/28/bill-nelson/bill-nelson-cherry-picks-rick-scotts-education-fun/",
+        "https://www.jacksonville.com/story/news/politics/2011/02/07/rick-scotts-budget-plan-calls-deep-cuts/15915454007/",
+        "https://www.politifact.com/factchecks/2013/nov/11/charlie-crist/charlie-crist-says-rick-scott-cut-k-12-13-billion-/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

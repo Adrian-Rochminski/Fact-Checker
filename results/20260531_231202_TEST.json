@@ -1,0 +1,24 @@
+{
+  "url": "A.J. Styles is a professional wrestler.",
+  "title": "TEST",
+  "timestamp": "2026-05-31T23:12:02.397393",
+  "statements": [
+    {
+      "statement": "A.J. Styles is a professional wrestler.",
+      "source_text": "A.J. Styles is a professional wrestler.",
+      "verdict": "TRUE",
+      "confidence": 1.0,
+      "explanation": "The evidence clearly states that A.J. Styles is a retired professional wrestler who had an extensive career in various wrestling promotions, including WWE, WCW, and TNA. The sources provide detailed information about his career achievements and the different roles he played throughout his career.",
+      "key_evidence": [
+        "AJStylesis a retiredprofessionalwrestlerwho wrestled in WWE, WWF, WCW, and TNA over a 28 year career.",
+        "Styles had his first match in 1998 for National Championship Wrestling (NCW), where he wrestled under a mask as “Mr. Olympia”. By late 1999, he had adopted the ring name AJ Styles, and by 2001, he made his way to World Championship Wrestling (WCW) as part of a tag team called Air Raid with Air Paris."
+      ],
+      "web_sources": [
+        "https://wrestlingprofiles.com/wrestler/aj-styles/",
+        "https://www.wrestlinginc.com/2087151/aj-styles-career-evolution/",
+        "https://www.thesmackdownhotel.com/wrestlers/aj-styles"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

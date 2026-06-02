@@ -1,0 +1,19 @@
+{
+  "url": "Obamacare is so flat-out unpopular, that even the Obama administration chose to reject part of Obamacare last Friday, when they tried to throw out the CLASS Act, which is the long-term care function.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T13:30:18.725449",
+  "statements": [
+    {
+      "statement": "Obamacare is so flat-out unpopular, that even the Obama administration chose to reject part of Obamacare last Friday, when they tried to throw out the CLASS Act, which is the long-term care function.",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because it implies that the Obama administration rejected part of Obamacare due to its unpopularity, which is not supported by factual evidence. The CLASS Act was indeed proposed and then later abandoned by the administration in 2011 as a standalone bill, but this decision was based on budgetary concerns rather than public opinion or unpopularity of the overall Affordable Care Act (Obamacare).",
+      "key_evidence": [
+        "The CLASS Act was not part of Obamacare but a separate proposal",
+        "The Obama administration abandoned the CLASS Act due to budget issues"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

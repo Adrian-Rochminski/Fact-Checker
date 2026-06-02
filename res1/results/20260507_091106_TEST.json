@@ -1,0 +1,24 @@
+{
+  "url": "Texas has 600,000 registered voters who dont have the kind of photo ID needed to vote.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T09:11:06.458430",
+  "statements": [
+    {
+      "statement": "There are 600,000 registered voters in Texas without the required photo ID for voting.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "Multiple sources, including a federal court context and news articles from credible sources like AP News, indicate that approximately 600,000 registered voters in Texas did not have the required photo ID under the original strict voter ID law.",
+      "key_evidence": [
+        "Approximately 600,000 registered voters did not have acceptable ID required under the original strict law (ElectionLawBlog.org).",
+        "The new Voter ID requirement will potentially disenfranchise more than 600,000 registered Texas voters who do not have the required photo ID (Latin Post)."
+      ],
+      "web_sources": [
+        "https://electionlawblog.org/?p=85172",
+        "https://www.latinpost.com/articles/24879/20141031/texas-elections-2014-voter-id-laws-very-favorable-registered-voters.htm"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/cff38b07f8564eae8c0dd2440e8c20be"
+      ]
+    }
+  ]
+}

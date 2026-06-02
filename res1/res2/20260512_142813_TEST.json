@@ -1,0 +1,24 @@
+{
+  "url": "Rhode Island has the worst maintained bridges in the United States of America . . . and we have the second worst maintained roads [behind] Alaska.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T14:28:13.199338",
+  "statements": [
+    {
+      "statement": "Rhode Island has the worst maintained bridges in the United States of America . . . and we have the second worst maintained roads [behind] Alaska.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true as Rhode Island indeed has a high number of poorly maintained bridges, with 15.2% of its total bridge inventory rated in poor condition (119 out of 783). However, the claim about Alaska having the second-worst maintained roads is not supported by the provided evidence and appears to be incorrect based on other sources.",
+      "key_evidence": [
+        "Rhode Island has 119 bridges in poor condition (15.2% of 783 total bridges)"
+      ],
+      "web_sources": [
+        "https://www.bridgereport.org/worst-bridges/ri",
+        "https://www.oceanstatemedia.org/news-and-culture/rhode-islands-crumbling-bridges-are-they-safe"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/6f43ad311d9fbe4a9ca44e831125d7cd",
+        "https://apnews.com/article/infrastructure-poor-bridges-collapse-biden-699d6c5e7aee9af73a12c7f7d2297ed1"
+      ]
+    }
+  ]
+}

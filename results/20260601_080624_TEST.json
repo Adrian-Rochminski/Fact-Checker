@@ -1,0 +1,28 @@
+{
+  "url": "Minor League Baseball is a professional baseball league hierarchy.",
+  "title": "TEST",
+  "timestamp": "2026-06-01T08:06:24.500494",
+  "statements": [
+    {
+      "statement": "Minor League Baseball is a professional baseball league hierarchy.",
+      "source_text": "Minor League Baseball is a professional baseball league hierarchy.",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The statement is supported by the evidence provided in the Wikipedia article, which describes Minor League Baseball as a hierarchy of professional baseball leagues that compete at levels below Major League Baseball and provide opportunities for player development. The article also mentions the structure of these minor leagues, including their organization into different tiers.",
+      "key_evidence": [
+        "MinorLeagueBaseballisahierarchyofprofessionalbaseballleaguesin the Americas",
+        "The lowest levels of professional baseball serve primarily as development systems for the sport's most inexperienced prospects"
+      ],
+      "web_sources": [
+        "https://en.wikipedia.org/wiki/Baseball_in_the_United_States",
+        "https://www.baseballbiographies.com/what-is-the-hierarchy-of-minor-league-baseball/",
+        "https://usinsider.com/tiers-of-baseball-leagues-us/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/general-news-1512f5a4cf9a65f16a2641244e0c00fd",
+        "https://apnews.com/article/mlb-health-coronavirus-pandemic-baseball-minor-league-baseball-5a890c09c20d6a830e94e3e34a9be366",
+        "https://apnews.com/article/mlb-baseball-minor-league-baseball-san-francisco-lawsuits-5e128d988db7583f03ed7bafb5a19a61"
+      ]
+    }
+  ]
+}

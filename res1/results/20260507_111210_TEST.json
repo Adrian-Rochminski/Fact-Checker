@@ -1,0 +1,16 @@
+{
+  "url": "Education funding of $7,176 per student is a historic level.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T11:12:10.606649",
+  "statements": [
+    {
+      "statement": "The education funding reached $7,176 per student",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to either support or refute the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

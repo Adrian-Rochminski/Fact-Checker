@@ -1,0 +1,82 @@
+{
+  "url": "https://www.teachermagazine.com/au_en/articles/research-news-addressing-eco-anxiety-in-the-classroom",
+  "title": "Research news: Addressing eco-anxiety in the classroom",
+  "timestamp": "2026-06-01T21:26:13.268257",
+  "statements": [
+    {
+      "statement": "Secondary school geography teachers are unsure of how to address students' eco-anxiety.",
+      "source_text": "'I know how to teach about greenhouse gases and melting ice caps,' one secondary school geography teacher explains, 'but I have no idea how to calm a student who’s really upset because they think the world is ending.'",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The evidence from Dr Robert MacNeil's study indicates that many secondary school geography teachers are indeed unsure of how to address students' eco-anxiety. This is supported by the key points such as insufficient teacher training, lack of mental health resources, and institutional barriers.",
+      "key_evidence": [
+        "Many teachers felt they weren’t prepared enough to handle the emotional complexity of climate education.",
+        "There were concerns about limited mental health resources for students with eco-anxiety and teachers needing guidance on how to support them."
+      ],
+      "web_sources": [
+        "https://www.teachermagazine.com/au_en/articles/research-news-addressing-eco-anxiety-in-the-classroom"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Teachers experience emotional labor managing both their own and their students' climate-related concerns.",
+      "source_text": "'Such emotional labour can extend to teachers, who manage not only their own climate-related worries but also those of their students,' he notes.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The evidence supports that teachers experience emotional labor managing both their own and their students' climate-related concerns. The article provides examples of teachers expressing their own emotional distress related to climate change, such as 'had a long cry on my commute home,' and strategies they use to manage these emotions while teaching, like encouraging students to express their feelings through various activities.",
+      "key_evidence": [
+        "'had a long cry on my commute home'",
+        "Teachers encouraged students to express how they feel in terms of colours, animals, weather, or other forms that can help express emotions in ways beyond the intellectual."
+      ],
+      "web_sources": [
+        "https://cliscep.com/2021/08/26/getting-kids-climate-misery-just-right/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/climate-change-anxiety-grief-resilience-a9049734b8b6498fb2cd6631f1f6360e"
+      ]
+    },
+    {
+      "statement": "Teachers felt unprepared for addressing students' emotional responses during climate education.",
+      "source_text": "Many teachers felt they weren’t prepared enough to handle the emotional complexity of climate education. They talked about being confident and competent in teaching the content and agreed this had been developed in pre-service training and further professional development, but their training hadn’t included how to respond to student worries and anxieties, leaving them feeling like they’d been ‘thrown in at the deep end’.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is supported by evidence from a nonprofit organization's article, which states that 'A significant portion of teachers feel ill-equipped to teach about climate change. Many struggle to convey the technical intricacies of climate science and its effects to their students, whether due to a lack of training, resources, or assurance in their knowledge.' This directly aligns with the statement that teachers felt unprepared for addressing students' emotional responses during climate education.",
+      "key_evidence": [
+        "A significant portion of teachers feel ill-equipped to teach about climate change. Many struggle to convey the technical intricacies of climate science and its effects to their students, whether due to a lack of training, resources, or assurance in their knowledge."
+      ],
+      "web_sources": [
+        "https://nonprofitquarterly.org/educators-lack-confidence-to-teach-climate-change-whats-being-done-at-the-policy-level/",
+        "https://www.neefusa.org/event/addressing-climate-emotions-groundbreaking-toolkit-educators"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Approximately 50% of teachers provided science-based instruction related to climate systems, emissions, and environmental impacts.",
+      "source_text": "'A little more than half delivered science-based instruction focused on developing factual understanding of climate systems, emissions, and environmental impacts as part of either generalist teaching in primary schools or specialist teaching in secondary institutions.'",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.0,
+      "explanation": "There is no provided evidence or sources to verify the claim that approximately 50% of teachers provided science-based instruction related to climate systems, emissions, and environmental impacts.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    },
+    {
+      "statement": "Timetables and academic pressures limit time for addressing students' emotional responses in climate education.",
+      "source_text": "'Strict timetables, limited class periods, and a general focus on measurable academic outcomes left little space for holistic discussions about students’ feelings,' Dr MacNeil reports.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is supported by the evidence from Dr. MacNeil's research, which indicates that strict timetables and limited class periods leave little time for addressing students' emotional responses in climate education. Additionally, teachers reported feeling constrained by a general focus on measurable academic outcomes.",
+      "key_evidence": [
+        "Strict timetables, limited class periods, and a general focus on measurable academic outcomes left little space for holistic discussions about students’ feelings",
+        "A lack of time and other teaching priorities was another area of concern. ‘Strict timetables, limited class periods, and a general focus on measurable academic outcomes left little space for holistic discussions about students’ feelings,’ Dr MacNeil reports."
+      ],
+      "web_sources": [
+        "https://www.teachermagazine.com/au_en/articles/research-news-addressing-eco-anxiety-in-the-classroom",
+        "https://teachingsustainability.blogg.lu.se/2025/08/26/addressing-students-eco-anxiety-when-teaching-sustainability-in-higher-education-inspired-by-eriksson-et-al-2022/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/climate-change-anxiety-grief-resilience-a9049734b8b6498fb2cd6631f1f6360e"
+      ]
+    }
+  ]
+}

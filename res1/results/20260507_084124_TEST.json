@@ -1,0 +1,21 @@
+{
+  "url": "In some communities, for $10,000 worth of (PIP) coverage its $1,500 a year.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T08:41:24.087148",
+  "statements": [
+    {
+      "statement": "The annual cost for $10,000 worth of PIP coverage is $1,500.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true as the evidence shows that in some instances, drivers do pay $1,500 a year or more for $10,000 worth of PIP coverage, particularly in areas with high allegations of fraud. However, this cost can vary significantly based on individual circumstances and location.",
+      "key_evidence": [
+        "A state report shows that in some instances, drivers pay $1,500 a year -- or even more -- for $10,000 worth of coverage.",
+        "The cost is higher in areas with high allegations of PIP fraud."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/mar/02/rick-scott/rick-scott-floridians-pay-1500-pip-premium/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

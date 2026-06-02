@@ -1,0 +1,16 @@
+{
+  "url": "Says when an interviewer asked Donald Trump if he treats women with respect, Trump replied, I cant say that.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T09:00:08.830988",
+  "statements": [
+    {
+      "statement": "Donald Trump responded 'I can't say that' when asked if he treats women with respect",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.3,
+      "explanation": "There is no evidence provided to verify or refute the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

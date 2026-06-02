@@ -1,9 +1,9 @@
 from abc import ABC, abstractmethod
 from typing import Dict, Any, List, Optional
 from langchain_ollama import ChatOllama
-from langchain.prompts import ChatPromptTemplate
-from langchain.agents import AgentExecutor, create_tool_calling_agent
-from langchain.tools import Tool
+from langchain_core.prompts import ChatPromptTemplate
+from langchain_classic.agents import AgentExecutor, create_tool_calling_agent
+from langchain_core.tools import Tool
 from django.conf import settings
 from pathlib import Path
 import logging
@@ -22,7 +22,7 @@ class BaseAgent(ABC):
 
     def _init_llm(self) -> ChatOllama:
         return ChatOllama(
-            model="mistral",
+            model="qwen2.5:7b",
             temperature=0.3,
             base_url=settings.OLLAMA_API_URL,
         )

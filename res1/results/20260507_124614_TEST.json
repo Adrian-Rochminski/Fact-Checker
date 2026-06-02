@@ -1,0 +1,32 @@
+{
+  "url": "\"Obama has proposed a 1.4% pay increase for active duty military in 2011. This is THE LOWEST SINCE 1973 ... A LOWER PAY INCREASE THAN WELFARE RECIPIENTS!!!\"",
+  "title": "TEST",
+  "timestamp": "2026-05-07T12:46:14.184603",
+  "statements": [
+    {
+      "statement": "In 2011, Obama proposed a 1.4% pay increase for active duty military.",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The provided evidence from Politifact confirms that Obama proposed a 1.4% pay increase for military personnel in 2011, consistent with the Employment Cost Index (ECI) as required by law.",
+      "key_evidence": [
+        "So, this viral Facebook update is correct that Obama proposed a 1.4 percent pay increase for military personnel in 2011.",
+        "Obama recently released his budget for 2011, and it included a 1.4 percent pay raise for military personnel, which, again, is in line with the ECI."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2010/mar/11/chain-email/obama-pay-increase-military-based-formula/",
+        "https://www.factcheck.org/2010/03/misleading-on-military-pay/",
+        "https://www.militaryspot.com/finance/basic-pay-rates-fy2011"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "The proposed 1.4% pay increase in 2011 was the lowest since 1973.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to support or refute the claim about the pay increase being the lowest since 1973.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

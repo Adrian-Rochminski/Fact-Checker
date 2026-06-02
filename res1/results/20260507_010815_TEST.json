@@ -1,0 +1,22 @@
+{
+  "url": "Warren Buffett recently said Scrap Obamacare and Start All Over.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T01:08:15.239764",
+  "statements": [
+    {
+      "statement": "Warren Buffett called for the scrapping of Obamacare",
+      "verdict": "MISLEADING",
+      "confidence": 0.9,
+      "explanation": "Warren Buffett did express a desire to scrap the bill and start over in March 2010, but this was taken out of context and used to falsely claim he currently supports scrapping Obamacare. He has since reiterated his support for the Affordable Care Act.",
+      "key_evidence": [
+        "Buffett's denial that he wants to 'scrap' Obamacare calling such reports 'totally false'",
+        "His past comments were taken out of context by bloggers"
+      ],
+      "web_sources": [
+        "https://www.factcheck.org/2013/09/warren-buffett-on-obamacare/",
+        "http://fromthetrenchesworldreport.com/buffett-scrap-obamacare-and-start-all-over/61162"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

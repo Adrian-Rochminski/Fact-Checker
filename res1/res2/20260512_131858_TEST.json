@@ -1,0 +1,19 @@
+{
+  "url": "The poverty level in the Dallas school district is one of the highest in the country, higher than New York, Chicago, Los Angeles, Houston, Detroit and Newark.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T13:18:58.190251",
+  "statements": [
+    {
+      "statement": "The poverty level in the Dallas school district is one of the highest in the country, higher than New York, Chicago, Los Angeles, Houston, Detroit and Newark.",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because it compares the overall poverty level of the Dallas school district with other major cities in a broad sense, which may not be accurate when considering specific measures such as student poverty rates within the school districts. The poverty rate for a city can be influenced by various factors outside the school district boundaries.",
+      "key_evidence": [
+        "Poverty rates are measured at different geographical levels",
+        "Comparing overall city poverty with school district poverty is not straightforward"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

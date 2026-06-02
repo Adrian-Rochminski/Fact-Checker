@@ -1,0 +1,16 @@
+{
+  "url": "The federal government only ordered BP to pay \"to do one of those six segments\" of sand barriers for Louisiana.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T03:45:56.832144",
+  "statements": [
+    {
+      "statement": "The federal government ordered BP to fund one out of six segments of sand barriers in Louisiana.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided from web sources or fact-checking sources to support or refute the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "url": "There has not been a Democratic woman in Congress from New Jersey in almost four decades.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T04:43:08.021843",
+  "statements": [
+    {
+      "statement": "No Democratic woman has served in Congress from New Jersey for nearly 40 years.",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The statement is false because there have been Democratic women serving in Congress from New Jersey within the past 40 years, such as Bonnie Watson Coleman and Mikie Sherrill.",
+      "key_evidence": [
+        "Bonnie Watson Coleman served as a U.S. Representative for New Jersey's 12th district from 2013 to 2023.",
+        "Mikie Sherrill currently serves as a U.S. Representative for New Jersey's 11th district since 2019."
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

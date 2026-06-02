@@ -1,0 +1,16 @@
+{
+  "url": "Says Texas is the only state that exempts jet fuel from its state motor fuels tax.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T08:56:14.496204",
+  "statements": [
+    {
+      "statement": "Texas is the only state to exempt jet fuel from its state motor fuels tax",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.3,
+      "explanation": "There is no evidence provided from web sources or fact-checking sources to verify the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

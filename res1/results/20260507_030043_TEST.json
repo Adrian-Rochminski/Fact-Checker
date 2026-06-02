@@ -1,0 +1,16 @@
+{
+  "url": "\"Barack Obama accepted $200,000 from executives and employees of oil companies.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-07T03:00:43.460762",
+  "statements": [
+    {
+      "statement": "Barack Obama received $200,000 from individuals associated with oil companies",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to either support or refute the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "url": "Says Ronald Reagan reversed his worlds largest tax cut and raised taxes when revenues did not match the expectations.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T06:38:47.301150",
+  "statements": [
+    {
+      "statement": "Ronald Reagan raised taxes after implementing a large tax cut",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The evidence provided indicates that Ronald Reagan implemented tax cuts in the early 1980s but later raised taxes to address the budget deficit, including raising corporate taxes and closing loopholes.",
+      "key_evidence": [
+        "Reagan also wound up taking back pieces of the 1981 income-tax cuts to address the budget deficit and later raised corporate taxes and closed loopholes, as well as those on gasoline."
+      ],
+      "web_sources": [
+        "https://www.cnbc.com/2010/09/27/ideology-not-economics-may-be-at-core-of-tax-policy.html",
+        "https://www.theguardian.com/us-news/2015/sep/19/political-myth-ronald-reagan-republican-moderate-conservative"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

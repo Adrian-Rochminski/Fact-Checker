@@ -1,0 +1,22 @@
+{
+  "url": "Pat Toomey advocated for eliminating all corporate taxes.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T12:09:10.133125",
+  "statements": [
+    {
+      "statement": "Pat Toomey advocated for the elimination of all corporate taxes",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The evidence shows that Pat Toomey did indeed advocate for the elimination of all corporate taxes, particularly in a CNBC interview from 2007 where he stated his preference for not taxing corporations at all.",
+      "key_evidence": [
+        "In the CNBC interview, Toomey said: \"Let’s not tax corporations. Let’s allow them to compete most aggressively on the global economy.\", and in his book, he mentions it as one of his two favored tax plans."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2016/apr/29/katie-mcginty/did-sen-pat-toomey-say-he-wanted-eliminate-all-cor/",
+        "https://whyy.org/articles/toomeys-long-road-to-2016/",
+        "https://talkingpointsmemo.com/news/sestak-s-first-ad-hits-toomey-on-corporate-taxes"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

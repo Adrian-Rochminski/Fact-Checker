@@ -1,0 +1,38 @@
+{
+  "url": "Mark Warner voted for nearly $1 trillion in new taxes and $7 trillion in new debt.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T11:49:30.253588",
+  "statements": [
+    {
+      "statement": "Mark Warner voted for approximately $1 trillion in new taxes",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The evidence from AP News, a very credible source, indicates that Mark Warner voted for nearly $1 trillion in tax increases.",
+      "key_evidence": [
+        "He voted for $7 trillion in new debt and nearly $1 trillion in tax increases"
+      ],
+      "web_sources": [],
+      "trusted_sources": [
+        "https://apnews.com/united-states-congress-senate-elections-united-states-senate-united-states-government-e927bcdd451a4808922824008d9b7f5a"
+      ]
+    },
+    {
+      "statement": "Mark Warner voted for $7 trillion in new debt",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The statement that Mark Warner voted for $7 trillion in new debt is supported by the evidence from PolitiFact, which indicates that he voted for a Senate budget plan authored by Patty Murray that projected an increase of total U.S. debt to $24.4 trillion by fiscal year 2023, representing a $7.3 trillion increase.",
+      "key_evidence": [
+        "Mark Warner supported the Democratic budget plan (authored by Senator Patty Murray) which estimated a $7.3 trillion increase in national debt from $17.1 trillion in fiscal year 2013 to $24.4 trillion in fiscal year 2023.",
+        "PolitiFact rated Gillespie's claim as 'True' based on Warner's support for the budget plan."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2014/feb/10/ed-gillespie/gillespie-says-warner-voted-new-taxes-and-more-deb/",
+        "https://www.politifact.com/article/2014/nov/04/top-claims/",
+        "https://slate.com/news-and-politics/2014/01/meet-ed-gillespie-hardworking-communications-consultant.html"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/united-states-congress-senate-elections-united-states-senate-united-states-government-e927bcdd451a4808922824008d9b7f5a"
+      ]
+    }
+  ]
+}

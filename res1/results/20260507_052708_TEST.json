@@ -1,0 +1,24 @@
+{
+  "url": "Says his average federal tax rate was 36 percent.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T05:27:08.458929",
+  "statements": [
+    {
+      "statement": "His average federal tax rate was 36 percent.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement that Jeb Bush's average federal tax rate was 36 percent is partially true, but it depends on the method used to calculate this rate. The calculation provided by Bush uses a weighted average which gives more weight to higher-earning years and includes payroll taxes in his income tax calculation.",
+      "key_evidence": [
+        "Bush arrived at that 36 percent average by weighting his income -- so higher income and tax rate years counted more than the years when he earned far less, including four years when he paid nothing in taxes and therefore had a zero tax rate.",
+        "Experts noted different methods of calculating the average federal tax rate which resulted in rates ranging from about 21.3 percent to 33.7 percent."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2020/jul/09/jeb-bush/jeb-bush-says-his-average-federal-tax-rate-was-36-/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/02b0a87e14924c43a7c9cb91387783f0",
+        "https://apnews.com/tax-bills-for-rich-families-approach-30-year-high-02b0a87e14924c43a7c9cb91387783f0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "url": "In the last 15 years, weve witnessed a dramatic expansion in the jailing of immigrants, from about 70,000 people detained annually to about 400,000.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T10:15:44.897986",
+  "statements": [
+    {
+      "statement": "The number of immigrants detained annually increased from about 70,000 to about 400,000 over the last 15 years.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is supported by evidence from a PolitiFact article which verifies the claim using data from the U.S. Justice Department report and other sources, indicating an increase in the number of immigrants detained annually from about 70,000 to more than 400,000 over the last 15 years.",
+      "key_evidence": [
+        "The Justice Department report indicates a rise from 72,154 during FY 1994 to 188,547 during FY 2001",
+        "ICE data for fiscal year 2011 shows 429,247 illegal immigrants detained"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/dec/17/aclu-georgia-foundation/group-says-number-detainees-has-skyrocketed-15-yea/",
+        "https://www.huffpost.com/entry/detained-immigrants-exploited-profit_b_2422599",
+        "https://www.theguardian.com/us-news/ng-interactive/2025/aug/29/trump-immigration-ice-cbp-data"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

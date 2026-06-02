@@ -1,0 +1,26 @@
+{
+  "url": "Says Chris Christie vetoed equal pay for women 3 times. He only let the bill pass once it became a damaging campaign issue.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T04:00:28.044371",
+  "statements": [
+    {
+      "statement": "Chris Christie vetoed an equal pay bill for women three times.",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The provided evidence indicates that Chris Christie vetoed an equal pay bill for women at least once but does not support the claim of three vetoes.",
+      "key_evidence": [
+        "Governor Chris Christie conditionally vetoed the bill in May 2016.",
+        "There is no mention of a second or third veto."
+      ],
+      "web_sources": [
+        "https://njappleseed.org/2017/02/01/equal-pay-law/",
+        "https://njappleseed.org/2018/04/04/landmark-equal-pay-bill-awaits-signature/",
+        "https://www.politifact.com/personalities/chris-christie/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/general-news-fbda664f80d04dcf8d6eae72b8cc9baf",
+        "https://apnews.com/article/b69cccbd59fb4150a4da3ba5c648ff29"
+      ]
+    }
+  ]
+}

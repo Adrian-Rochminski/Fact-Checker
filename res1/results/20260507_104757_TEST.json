@@ -1,0 +1,24 @@
+{
+  "url": "Three of our cities are among the top five worst cities in the U.S. for asthma.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T10:47:57.625550",
+  "statements": [
+    {
+      "statement": "Three U.S. cities rank among the top five worst for asthma.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The web source provides a list of the worst cities for asthma, with three U.S. cities (Fresno, CA; Phoenix, AZ; and Chicago, IL) appearing among the top five.",
+      "key_evidence": [
+        "1. Fresno, CA",
+        "2. Phoenix, AZ",
+        "3. Chicago, IL"
+      ],
+      "web_sources": [
+        "https://www.drugwatch.com/singulair/survey-asthma-cities/",
+        "https://nchstats.com/air-quality-and-asthma-hospitalizations/",
+        "https://theconversation.com/new-report-ranks-philadelphia-and-allentown-among-toughest-cities-in-america-for-people-with-asthma-264084"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

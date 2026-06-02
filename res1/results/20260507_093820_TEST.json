@@ -1,0 +1,23 @@
+{
+  "url": "In the state of Indiana, Ive signed more than $3.5 billion in tax relief.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T09:38:20.700840",
+  "statements": [
+    {
+      "statement": "More than $3.5 billion in tax relief has been signed.",
+      "verdict": "FALSE",
+      "confidence": 0.9,
+      "explanation": "The provided evidence indicates that the amount of tax relief is $2.9 billion, which does not exceed $3.5 billion as claimed in the statement.",
+      "key_evidence": [
+        "$2.9 billion in tax relief has been certified by the State Auditor Suzanne Bump",
+        "The Baker Administration confirms the return of nearly $3 billion to taxpayers"
+      ],
+      "web_sources": [
+        "https://thesomervillenewsweekly.blog/2022/09/19/2-9-billion-in-tax-relief-is-on-its-way/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/dab8261c68c93f24c0bfc1876518b3f6"
+      ]
+    }
+  ]
+}

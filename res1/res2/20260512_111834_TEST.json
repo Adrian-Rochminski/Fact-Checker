@@ -1,0 +1,23 @@
+{
+  "url": "Since I was elected, crime rates have been at their lowest in over a decade.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T11:18:34.064703",
+  "statements": [
+    {
+      "statement": "Since I was elected, crime rates have been at their lowest in over a decade.",
+      "verdict": "MOSTLY_TRUE",
+      "confidence": 0.85,
+      "explanation": "The statement is accurate in that crime rates have indeed been at their lowest since at least 2000, as evidenced by the data from the St. Petersburg Police Department and Florida Department of Law Enforcement. However, it is difficult to attribute this decline solely to Mayor Bill Foster's initiatives given the broader national trend towards decreasing crime rates.",
+      "key_evidence": [
+        "The crime rate in St. Petersburg has been at its lowest since at least 2000.",
+        "Mayor Bill Foster implemented several anti-crime initiatives during his tenure."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2013/jul/19/bill-foster/bill-foster-says-st-petersburg-crime-rates-have-be/",
+        "https://www.pewresearch.org/short-reads/2024/04/24/what-the-data-says-about-crime-in-the-us/",
+        "https://www.bbc.com/news/articles/c75e4l4796vo"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

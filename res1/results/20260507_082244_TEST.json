@@ -1,0 +1,26 @@
+{
+  "url": "\"First, he (Obama) opposed the surge. Then he confidently predicted that it would fail. Then he tried to prevent funding for the troops who carried out the surge.\"",
+  "title": "TEST",
+  "timestamp": "2026-05-07T08:22:44.830111",
+  "statements": [
+    {
+      "statement": "Obama opposed the troop surge",
+      "verdict": "FALSE",
+      "confidence": 0.9,
+      "explanation": "The statement 'Obama opposed the troop surge' is false based on the evidence provided. The content clearly indicates that Obama ordered a surge of 30,000 additional troops to Afghanistan in December 2009.",
+      "key_evidence": [
+        "In December 2009, President Barack Obama ordered a surge force of 30,000 additional troops to Afghanistan",
+        "Obama announced his decision at West Point and implied that, given the stakes, he had appropriately matched means to ends"
+      ],
+      "web_sources": [
+        "https://www.militarystrategymagazine.com/article/was-obamas-2009-afghanistan-surge-based-on-sound-strategy/",
+        "https://www.britannica.com/event/Afghanistan-War/Obama-and-the-U-S-troop-surge",
+        "https://www.politifact.com/factchecks/2008/aug/12/john-mccain/obama-tried-to-defund-troops-not-exactly/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/d429e3433da740b39a87c801a15b8ee9",
+        "https://apnews.com/article/a368769c4ccc4a38a90aed4c9642f51f"
+      ]
+    }
+  ]
+}

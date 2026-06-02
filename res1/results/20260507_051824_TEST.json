@@ -1,0 +1,38 @@
+{
+  "url": "Last year, ExxonMobil made $19 billion in profit. Guess what. They paid zero in taxes. They got a $156 million refund from the IRS.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T05:18:24.230250",
+  "statements": [
+    {
+      "statement": "ExxonMobil's profit was $19 billion last year",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is partially true because while ExxonMobil's profit was indeed very high, it was $19.66 billion in the third quarter alone, not for the entire last year.",
+      "key_evidence": [
+        "ExxonMobil broke records with its profits in the third quarter, raking in $19.66 billion in net income.",
+        "The Irving, Texas company said Friday that it booked $112.07 billion in quarterly revenue, more than double the revenue it received last year during the same period."
+      ],
+      "web_sources": [],
+      "trusted_sources": [
+        "https://apnews.com/article/business-darren-woods-84bdc36bfb48b8e23b5365ad83428d26"
+      ]
+    },
+    {
+      "statement": "ExxonMobil paid no taxes last year",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The provided evidence indicates that ExxonMobil did not pay federal income tax in a specific year (2009), but it does not provide information about 'last year' as stated in the claim, which is ambiguous without specifying the timeframe. Additionally, while ExxonMobil paid no federal income tax, they still paid other types of taxes.",
+      "key_evidence": [
+        "The company paid no taxes to the U.S. federal government in 2009",
+        "It paid $15 billion in taxes, but none in federal income tax."
+      ],
+      "web_sources": [
+        "https://climateandcapitalism.com/2012/01/31/exxonmobil-pays-no-federal-tax-on-41-billion-profit-still-refuses-to-pay-for-exxon-valdez-cleanup/",
+        "https://surftweeters.com/commentary-editoriala/exxonmobil-pays-no-federal-tax-refuses-to-pay-for-alaska-oil-spill/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/b60bbabb13e5e6cde80ffe45d9f70219"
+      ]
+    }
+  ]
+}

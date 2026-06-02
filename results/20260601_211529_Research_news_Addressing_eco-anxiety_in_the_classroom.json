@@ -1,0 +1,24 @@
+{
+  "url": "https://www.teachermagazine.com/au_en/articles/research-news-addressing-eco-anxiety-in-the-classroom",
+  "title": "Research news: Addressing eco-anxiety in the classroom",
+  "timestamp": "2026-06-01T21:15:29.813690",
+  "statements": [
+    {
+      "statement": "Secondary school geography teachers are unsure of how to handle students experiencing eco-anxiety.",
+      "source_text": "'I know how to teach about greenhouse gases and melting ice caps,' one secondary school geography teacher explains, 'but I have no idea how to calm a student who’s really upset because they think the world is ending.'",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is supported by the evidence provided, which includes a direct quote from a secondary school geography teacher expressing uncertainty about how to handle students experiencing eco-anxiety. Additionally, the research highlights several themes indicating that teachers feel unprepared and lack resources to address student eco-anxiety effectively.",
+      "key_evidence": [
+        "'I know how to teach about greenhouse gases and melting ice caps,' one secondary school geography teacher explains, ‘but I have no idea how to calm a student who’s really upset because they think the world is ending.’",
+        "Many teachers felt they weren’t prepared enough to handle the emotional complexity of climate education. They talked about being confident and competent in teaching the content but their training hadn’t included how to respond to student worries and anxieties, leaving them feeling like they’d been ‘thrown in at the deep end’."
+      ],
+      "web_sources": [
+        "https://www.teachermagazine.com/au_en/articles/research-news-addressing-eco-anxiety-in-the-classroom",
+        "https://www.bbc.com/future/article/20220315-how-eco-anxiety-affects-childrens-minds",
+        "https://www.theguardian.com/world/2020/jan/13/new-zealand-schools-to-teach-students-about-climate-crisis-activism-and-eco-anxiety"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

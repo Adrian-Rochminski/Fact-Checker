@@ -1,0 +1,22 @@
+{
+  "url": "For the past eight years, Gov. Carcieri and Mrs. Carcieri would host the lighting of the State House Christmas tree.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T05:46:28.102629",
+  "statements": [
+    {
+      "statement": "Gov. Carcieri and Mrs. Carcieri hosted the lighting of the State House Christmas tree for eight consecutive years.",
+      "verdict": "FALSE",
+      "confidence": 0.9,
+      "explanation": "The evidence shows that while Gov. Carcieri and Mrs. Carcieri did host the lighting of the State House tree for eight years, it was not always referred to as a 'Christmas tree.' There were instances where it was called a 'holiday tree,' contradicting the specific claim about it being a Christmas tree.",
+      "key_evidence": [
+        "The Carcieris' 2009 invitation used the term 'Holiday Tree Lighting'",
+        "Archived news releases from previous years referred to it as an 'annual tree-lighting ceremony' without mentioning Christmas"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/nov/30/john-depetro/talk-show-host-john-depetro-says-eight-years-gover/",
+        "https://api.politifact.com/factchecks/2011/nov/30/john-depetro/talk-show-host-john-depetro-says-eight-years-gover/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

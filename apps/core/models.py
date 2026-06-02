@@ -8,7 +8,7 @@ class VerdictEnum(str, Enum):
     TRUE = "True"
     FALSE = "false"
     PARTIALLY_TRUE = "partially_true"
-    UNVERIFIABLE = "unverifiable"
+    #UNVERIFIABLE = "unverifiable"
     MISLEADING = "misleading"
 
 class StatusEnum(str, Enum):
@@ -92,6 +92,10 @@ class ErrorEnum(str, Enum):
 class ArticleCheckInput(BaseModel):
     url: str =  Field(..., example="https://example.com")
 
+##For tests
+class ArticleCheckSingleClaim(BaseModel):
+    claim: str =  Field(..., example="Earth is flat")
+
 
 ##Information structures
 class ArticleStructure(BaseModel):
@@ -129,8 +133,8 @@ class Statements(BaseModel):
 
 ##Endpoints outputs
 class ArticleCheckOutput(BaseModel):
-    content: str = Field(..., description="Full article content")
-    statements: List[Statements] = Field([], description="Statements")
+    content: Optional[str] = Field(None, description="Full article content")
+    statements: List[Any] = Field([], description="Statements")
     errors: Optional[List[ErrorEnum]] = Field(None)
 
 ##For twitter

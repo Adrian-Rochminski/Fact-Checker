@@ -1,0 +1,24 @@
+{
+  "url": "Part of the increase in the cost (of higher education) has been because state support has dropped. We now spend, under Governor Walker, more on corrections than we do on higher education.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T04:08:31.979719",
+  "statements": [
+    {
+      "statement": "Under Governor Walker, spending on corrections exceeds spending on higher education.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.85,
+      "explanation": "The statement is partially true because under Governor Walker, the state budget for corrections exceeded that of higher education for the first time in Wisconsin's history. However, this trend was developing over several years before Walker took office.",
+      "key_evidence": [
+        "In 2011, under Governor Scott Walker’s first budget (2011-’13), more state taxpayer dollars were directed to the Department of Corrections than to the UW System for the first time in Wisconsin's history.",
+        "The shift towards spending more on corrections was a trend that had been developing over years before Walker took office."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2018/jan/12/kelda-helen-roys/ahead-2018-election-gov-scott-walker-attacked-spen/",
+        "https://archive.jsonline.com/news/statepolitics/wisconsin-corrections-spending-passes-that-of-uw-system-ua62t4k-166039926.html",
+        "https://www.politifact.com/factchecks/2014/jun/27/mary-burke/citing-scott-walker-mary-burke-says-wisconsin-spen/",
+        "https://www.politifact.com/factchecks/2020/jan/24/jill-karofsky/wisconsin-supreme-court-candidate-muddles-claim-ed/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

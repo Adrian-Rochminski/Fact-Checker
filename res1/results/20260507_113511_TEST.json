@@ -1,0 +1,16 @@
+{
+  "url": "Abortionists have reduced our black population by more than 25 percent since 1973.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T11:35:11.216248",
+  "statements": [
+    {
+      "statement": "The black population has been reduced by more than 25 percent due to abortions since 1973.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.3,
+      "explanation": "There is no provided evidence or data to support or refute the claim about the reduction of the black population due to abortions since 1973.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

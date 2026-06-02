@@ -1,0 +1,67 @@
+{
+  "url": "Says Rick Scott cut education by over a billion dollars, meaning thousands of teachers lost their jobs and class sizes went up.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T10:33:36.335937",
+  "statements": [
+    {
+      "statement": "Rick Scott reduced education funding by more than one billion dollars",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The statement that Rick Scott reduced education funding by more than one billion dollars is supported by the evidence provided, which indicates a cut of over $1.3 billion in his first year as governor.",
+      "key_evidence": [
+        "FLASHBACK: Rick Scott's $1.3 Billion Cut to Public Education",
+        "A narrator in the attached video makes the timeframe a little more clear, saying \"when Rick Scott became governor he subtracted more than $1 billion from local public schools.\""
+      ],
+      "web_sources": [
+        "https://floridawatch.org/flashback-rick-scotts-1-3-billion-cut-to-public-education/",
+        "https://www.politifact.com/factchecks/2018/sep/28/bill-nelson/bill-nelson-cherry-picks-rick-scotts-education-fun/",
+        "https://www.jacksonville.com/story/news/politics/2011/02/07/rick-scotts-budget-plan-calls-deep-cuts/15915454007/",
+        "https://www.politifact.com/factchecks/2013/nov/11/charlie-crist/charlie-crist-says-rick-scott-cut-k-12-13-billion-/"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "thousands of teachers were laid off as a result of the budget cuts",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true because while thousands of school employees were issued preliminary layoff notices due to budget cuts, not all of these layoffs targeted teachers specifically. The evidence indicates that many of the pink slips went to classified staff and administrative personnel.",
+      "key_evidence": [
+        "At least 5,000 school employees received preliminary layoff notices as school districts try to close large budget deficits",
+        "Most pink slips went to classified employees, not teachers"
+      ],
+      "web_sources": [
+        "https://edsource.org/2026/california-school-layoffs-budget-pink-slips/753606",
+        "https://abcnews.com/Politics/department-education-cuts-expected-huge-impacts-teachers/story?id=119801563",
+        "https://www.k12dive.com/news/over-1200-california-k-12-staff-laid-off-so-far-before-the-new-school-year/750190/",
+        "https://www.bbc.com/news/articles/c79zxzj90nno"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/11cb881994bf49fa8e19196395ce1942",
+        "https://apnews.com/21398e03f933404a9ddc292b0b7a6a1c"
+      ]
+    },
+    {
+      "statement": "class sizes increased due to the education funding cuts",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The evidence from 'Failed referendums trigger school cuts, closures and new funding...' shows that due to the failure of referendums (which can be seen as a form of education funding cuts), districts are cutting staff and programs which leads to larger class sizes.",
+      "key_evidence": [
+        "district leaders said they’ll close two schools and cut 30 more employees. Lindsey worries the resulting larger class sizes will leave teachers even less equipped to help struggling students",
+        "Without much more to whittle from their budgets, some school districts are considering closing altogether."
+      ],
+      "web_sources": [
+        "https://themonroetimes.com/local-news/failed-referendums-trigger-school-cuts-closures-and-new-funding-pushes-across-state/",
+        "https://globalnews.ca/news/5127008/ontario-education-class-sizes-arts-trades/",
+        "https://www.standard.co.uk/news/london/four-london-secondary-schools-shut-as-teachers-strike-over-class-size-b1214108.html",
+        "https://www.bbc.com/news/articles/cdjpywvy7j9o",
+        "https://www.bbc.com/news/articles/c5yr4glqrkgo"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/business-education-spokane-6b82e9f8aba64c39bd0629b9eb3a781c",
+        "https://apnews.com/article/4d76a61def264bdbb8d29c204ba31cf8",
+        "https://apnews.com/article/00611d3a963d46208c5821501babcc92",
+        "https://apnews.com/funding-cuts-hit-iowa-agencies-as-new-budget-takes-effect-defac0ab1a1e4226b514b664bfaafc7e"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "url": "Donald Trump Protester Speaks Out: I Was Paid $3,500 To Protest Trumps Rally.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T13:30:43.008060",
+  "statements": [
+    {
+      "statement": "A protester was paid $3,500 to protest at Donald Trump's rally",
+      "verdict": "FALSE",
+      "confidence": 1.0,
+      "explanation": "The statement is false as it was fabricated by Paul Horner, who admitted to creating the fake news story for financial gain and to mock the belief that protesters were being paid.",
+      "key_evidence": [
+        "Paul Horner's admission of fabricating the story",
+        "Debunking from Snopes and PolitiFact"
+      ],
+      "web_sources": [
+        "https://www.snopes.com/fact-check/donald-trump-protester-speaks-out/",
+        "https://www.politifact.com/factchecks/2016/nov/17/blog-posting/no-someone-wasnt-paid-3500-protest-donald-trump-it/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

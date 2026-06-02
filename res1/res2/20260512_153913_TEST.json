@@ -1,0 +1,21 @@
+{
+  "url": "Last year it was discovered that Rhode Islands public employees ranked 4th in average pay, while the private sector ranked 23rd.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T15:39:13.223341",
+  "statements": [
+    {
+      "statement": "Last year it was discovered that Rhode Islands public employees ranked 4th in average pay, while the private sector ranked 23rd.",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because it uses outdated data from a source that could not verify the information, and the latest available data from federal databases shows different rankings. The BLS data indicates that Rhode Island's state and municipal workers ranked 7th in wages and salaries, while private-sector workers rank 15th.",
+      "key_evidence": [
+        "The statement cites statistics from a report with an unverifiable source.",
+        "Latest BLS data shows Rhode Island's state and municipal workers ranked 7th, not 4th, and private sector workers rank 15th, not 23rd."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/mar/07/travis-rowley/young-republican-chairman-says-rhode-islands-publi/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

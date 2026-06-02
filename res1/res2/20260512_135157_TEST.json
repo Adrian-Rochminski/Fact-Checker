@@ -1,0 +1,25 @@
+{
+  "url": "Dan Gelbers employment by BPs law firm could disqualify him from representing Florida against BP as Attorney General.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T13:51:57.304713",
+  "statements": [
+    {
+      "statement": "Dan Gelbers employment by BPs law firm could disqualify him from representing Florida against BP as Attorney General.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true because it correctly identifies a potential conflict of interest based on Dan Gelber's employment by Akerman Senterfitt, which represented BP in oil spill matters. However, the final determination would depend on specific facts such as whether Gelber was involved in any confidential or privileged communications related to BP during his time at Akerman Senterfitt.",
+      "key_evidence": [
+        "Gelber worked for a firm representing BP for about a month before resigning.",
+        "There is no clear evidence that Gelber participated personally and substantially in matters involving BP while at Akerman Senterfitt."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2010/jul/15/dave-aronberg/dan-gelber-and-his-ties-bp-questioned-opponent/",
+        "https://saintpetersblog.com/its-just-business-nothing-personal-aronberg-fires-again-at-gelber-over-connection-to-bp-but-says-hes-not-angry-2/",
+        "https://www.politifact.com/personalities/dan-gelber/",
+        "https://saintpetersblog.com/dan-gelber-says-he-quit-law-firm-last-thursday-so-why-is-resignation-letter-effective-in-early-july/",
+        "https://staging.politifact.com/personalities/dan-gelber/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

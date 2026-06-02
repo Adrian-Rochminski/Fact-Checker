@@ -1,0 +1,16 @@
+{
+  "url": "A test last month at the MAX station at 162nd Avenue and East Burnside saw crime down 41 percent compared with December 2009",
+  "title": "TEST",
+  "timestamp": "2026-05-07T11:31:15.047186",
+  "statements": [
+    {
+      "statement": "Crime decreased by 41 percent at the MAX station at 162nd Avenue and East Burnside in the most recent test month compared to December 2009",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to support or refute the statement about crime decrease at the specified MAX station.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

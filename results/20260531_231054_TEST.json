@@ -1,0 +1,19 @@
+{
+  "url": "The Giver is a bill.",
+  "title": "TEST",
+  "timestamp": "2026-05-31T23:10:54.552269",
+  "statements": [
+    {
+      "statement": "The Giver is a bill.",
+      "source_text": "The Giver is a bill.",
+      "verdict": "MISLEADING",
+      "confidence": 0.9,
+      "explanation": "The statement 'The Giver is a bill' is misleading because it confuses the title of a book with its classification. The Giver refers to a novel, not a legal document or legislation.",
+      "key_evidence": [
+        "The Giver is the title of a dystopian young adult novel by Lois Lowry"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

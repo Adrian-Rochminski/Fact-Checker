@@ -1,0 +1,21 @@
+{
+  "url": "At the beginning of World War II, we had a relatively small army, smaller than Portugals.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T07:54:26.488678",
+  "statements": [
+    {
+      "statement": "At the beginning of World War II, the army was smaller than Portugal's",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The evidence from PolitiFact and other historical sources confirms that at the beginning of World War II, the U.S. Army was indeed smaller than Portugal's army.",
+      "key_evidence": [
+        "David Woolner wrote in a July 22, 2010 article that in June 1939, 'the roughly 180,000-man U.S. Army ranked 19th in the world--smaller than Portugal’s!'",
+        "The U.S. Army Center of Military History confirmed there were 187,893 active-duty Army soldiers as of June 30, 1939."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2014/jun/13/ken-paxton/us-army-was-smaller-army-portugal-world-war-ii/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

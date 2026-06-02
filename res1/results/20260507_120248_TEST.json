@@ -1,0 +1,22 @@
+{
+  "url": "U.S. military uniforms are manufactured in China.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T12:02:48.293925",
+  "statements": [
+    {
+      "statement": "Some U.S. military uniforms are manufactured in China.",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The provided evidence strongly indicates that federal law (Berry Amendment) prohibits the Department of Defense from buying foreign-made uniforms without special authorization, and there is no current evidence suggesting any U.S. military uniforms are being made in China under normal circumstances.",
+      "key_evidence": [
+        "Federal law mandates 100% domestic manufacturing for U.S. military uniforms.",
+        "Exceptions exist only under specific urgent conditions where U.S. manufacturers cannot meet the demand."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/sep/02/anthony-gemma/anthony-gemma-asks-why-us-military-uniforms-are-ma/",
+        "https://www.themadeinamericamovement.com/news/team-usa-to-be-decked-out-in-uniforms-made-in-china/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

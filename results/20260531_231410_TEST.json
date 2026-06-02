@@ -1,0 +1,19 @@
+{
+  "url": "Chris Benoit's name is Michael.",
+  "title": "TEST",
+  "timestamp": "2026-05-31T23:14:10.277035",
+  "statements": [
+    {
+      "statement": "Chris Benoit's name is Michael.",
+      "source_text": "Chris Benoit's name is Michael.",
+      "verdict": "FALSE",
+      "confidence": 1.0,
+      "explanation": "Chris Benoit's legal name is Christopher Scott Benoit, not Michael.",
+      "key_evidence": [
+        "Chris Benoit's legal name is Christopher Scott Benoit"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

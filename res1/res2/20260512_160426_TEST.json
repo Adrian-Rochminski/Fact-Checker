@@ -1,0 +1,21 @@
+{
+  "url": "U.S. Reps. Hank Johnson, John Lewis and other members of the Congressional Progressive Caucus are socialists who are openly serving in the U.S. Congress.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T16:04:26.590686",
+  "statements": [
+    {
+      "statement": "U.S. Reps. Hank Johnson, John Lewis and other members of the Congressional Progressive Caucus are socialists who are openly serving in the U.S. Congress.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement is partially true because U.S. Reps. Hank Johnson and John Lewis, along with other members of the Congressional Progressive Caucus, have been associated with socialist ideologies and movements. However, it is important to note that being a member of the Congressional Progressive Caucus does not necessarily mean one is a socialist, as the caucus includes a range of progressive policies and beliefs.",
+      "key_evidence": [
+        "Hank Johnson and John Lewis are listed among those who have worked closely with or are associated with socialist organizations such as the Democratic Socialists of America (DSA) and the Communist Party USA.",
+        "The Congressional Progressive Caucus is known for its progressive policies, some of which align with socialist ideals."
+      ],
+      "web_sources": [
+        "https://religiopoliticaltalk.com/list-of-socialists-and-communists-in-congress/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

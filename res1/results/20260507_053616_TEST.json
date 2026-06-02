@@ -1,0 +1,33 @@
+{
+  "url": "The U.S. has 47 million people on food stamps. Thats 14 million more than when the current occupant of the White House took over.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T05:36:16.547724",
+  "statements": [
+    {
+      "statement": "There are 47 million people on food stamps in the U.S.",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.8,
+      "explanation": "The statement claims there are 47 million people on food stamps in the U.S., but the evidence indicates that as of FY2016, an average of 44.2 million people used SNAP, which is slightly below the peak figure of 47.6 million in 2013.",
+      "key_evidence": [
+        "A summary statistical report indicated that an average of 44.2 million people used the program in FY 2016, down from 45.8 million in 2015 and below the 2013 peak of 47.6 million."
+      ],
+      "web_sources": [
+        "https://en.wikipedia.org/wiki/Supplemental_Nutrition_Assistance_Program",
+        "https://www.pewresearch.org/short-reads/2025/11/14/what-the-data-says-about-food-stamps-in-the-us/",
+        "https://www.traceone.com/resources/plm-compliance-blog/states-that-depend-most-on-food-assistance",
+        "https://www.bbc.com/news/articles/cglg632n719o",
+        "https://www.theguardian.com/us-news/2025/aug/12/trump-cut-food-stamps"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "The number of people on food stamps increased by 14 million since the current president took office",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.3,
+      "explanation": "There is no specific evidence provided to verify the statement about the increase in food stamp recipients since the current president took office.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

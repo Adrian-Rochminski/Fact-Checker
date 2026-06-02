@@ -1,0 +1,16 @@
+{
+  "url": "PolitiFact Wisconsin concluded that the charge that Justice Prosser prejudges matters that come before the court is True.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T08:10:47.065969",
+  "statements": [
+    {
+      "statement": "PolitiFact Wisconsin rated as true the claim that Justice Prosser prejudges cases",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.3,
+      "explanation": "There is no evidence provided to support or refute the statement about PolitiFact Wisconsin's rating of Justice Prosser.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

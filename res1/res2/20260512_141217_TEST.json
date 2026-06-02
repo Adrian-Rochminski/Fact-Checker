@@ -1,0 +1,21 @@
+{
+  "url": "Gov. Bill Haslam is making our Economic Development department Sharia compliant by hiring a woman who specializes in Sharia compliance. Thats what her job is.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T14:12:17.238282",
+  "statements": [
+    {
+      "statement": "Gov. Bill Haslam is making our Economic Development department Sharia compliant by hiring a woman who specializes in Sharia compliance. Thats what her job is.",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because it implies that Governor Bill Haslam's hiring of Samar Ali, who specializes in Sharia compliance, is aimed at making the Economic Development department Sharia compliant. However, PolitiFact reported that both the governor and the Tennessee Department of Economic and Community Development rejected any claims that Ali or the department was involved in promoting Sharia law. The evidence shows that such claims are based on unfounded allegations and inflammatory rhetoric.",
+      "key_evidence": [
+        "The governor and the Tennessee Department of Economic and Community Development (ECD) rejected the contention that Ali or the department was doing anything relating to Sharia.",
+        "PolitiFact gave the claim a Pants On Fire ruling as not just false, but ridiculous."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/aug/27/billhislamcom/anti-muslim-website-says-bill-haslam-promotes-inte/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

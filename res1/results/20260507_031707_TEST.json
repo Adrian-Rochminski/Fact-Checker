@@ -1,0 +1,38 @@
+{
+  "url": "The economic impact of new Atlanta Braves stadium includes 9,241 new jobs and $295 million in wages.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T03:17:07.030870",
+  "statements": [
+    {
+      "statement": "The construction of the new Atlanta Braves stadium created 9,241 new jobs",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.7,
+      "explanation": "The economic impact study commissioned by the Cobb Chamber of Commerce does estimate that the construction and operation of the new Atlanta Braves stadium would create a total of 9,241 jobs over three years of construction and one year of operations. However, this number includes 'nonprofit' positions which are not traditional paid jobs but rather volunteer work for nonprofits. Additionally, only about 15% to 30% of these jobs will go to Cobb residents, suggesting that the majority of job creation is not new from a regional perspective.",
+      "key_evidence": [
+        "The economic impact study estimates 9,241 jobs",
+        "Only 784 construction and around 27-30% operational jobs are expected for Cobb residents"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2013/dec/20/revitalize-cobb/braves-stadium-jobs-and-wages-numbers-fall-short/"
+      ],
+      "trusted_sources": []
+    },
+    {
+      "statement": "The economic impact from the new Atlanta Braves stadium includes $295 million in wages",
+      "verdict": "PARTIALLY_TRUE",
+      "confidence": 0.7,
+      "explanation": "The statement that the economic impact from the new Atlanta Braves stadium includes $295 million in wages is based on an economic impact study, but it overstates the benefit to Cobb residents specifically as most jobs and wages are not expected to go to local residents.",
+      "key_evidence": [
+        "The economic impact of the new Atlanta Braves stadium does include $295 million in wages according to a commissioned study.",
+        "Only about 15% of construction jobs and less than 30% of full-time operational jobs are projected to go to Cobb County residents."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2013/dec/20/revitalize-cobb/braves-stadium-jobs-and-wages-numbers-fall-short/",
+        "https://www.ajc.com/news/local-govt--politics/politifact-mailer-braves-stadium-overstates-jobs/RlJgjQpneLHIV4wsDsvgvM/",
+        "https://api.politifact.com/factchecks/2013/dec/20/revitalize-cobb/braves-stadium-jobs-and-wages-numbers-fall-short/",
+        "https://api.politifact.com/article/2013/dec/26/our-scorecard-stadium-fact-checks/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "url": "Clackamas County Commissioners approved a re-negotiated agreement to lower the countys contribution to TriMets Portland-Milwaukie Light Rail project to $19.9 million from $25 million.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T06:24:16.735593",
+  "statements": [
+    {
+      "statement": "Clackamas County's contribution to the Portland-Milwaukie Light Rail project was reduced to $19.9 million",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.0,
+      "explanation": "There is no evidence provided to support or refute the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    },
+    {
+      "statement": "The original contribution of Clackamas County for the Portland-Milwaukie Light Rail project was $25 million",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.5,
+      "explanation": "There is no evidence provided to either confirm or deny the statement.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

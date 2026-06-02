@@ -1,0 +1,28 @@
+{
+  "url": "Rather than work to secure the border, (Marco Rubio) supported Obamas amnesty plan for illegal immigrants.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T11:48:18.283602",
+  "statements": [
+    {
+      "statement": "Rather than work to secure the border, (Marco Rubio) supported Obamas amnesty plan for illegal immigrants.",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because it oversimplifies Marco Rubio's stance on immigration and border security. While Rubio did support the 2013 immigration bill, which included provisions for amnesty, he also played a significant role in negotiating enhanced border security measures within that legislation. The bill set out extensive requirements for border security before any path to legalization could be pursued, and it was not simply an 'amnesty' plan as suggested by Beruff's campaign.",
+      "key_evidence": [
+        "The 2013 immigration bill included significant border security provisions such as more border patrol agents and fencing.",
+        "Rubio co-authored the bill that had multiple hurdles for undocumented immigrants to apply for legal status, including fines, background checks, and waiting periods."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2016/jul/08/carlos-beruff/carlos-beruff-wrongly-attacks-marco-rubios-record-/",
+        "https://www.theguardian.com/us-news/2015/nov/13/marco-rubio-supports-migrant-amnesty-because-he-is-hispanic-says-trump",
+        "https://www.theguardian.com/us-news/2015/oct/18/marco-rubio-immigration-reform-2016-elections"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/563648cea20243d784a7b6dd28594503",
+        "https://apnews.com/article/98e5acf7acd647f59ba1807be594f48f",
+        "https://apnews.com/events-united-states-presidential-election-d836466084c241f5bbecc131a4ffad2d",
+        "https://apnews.com/article/acd8319b7f674576abc24e53bbcbf8ae"
+      ]
+    }
+  ]
+}

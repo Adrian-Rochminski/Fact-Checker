@@ -1,0 +1,24 @@
+{
+  "url": "There are 100 members of the U.S. Senate. Fifty-seven of them, including Russ Feingold, are lawyers. There are zero manufacturers and one accountant.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T04:57:42.520527",
+  "statements": [
+    {
+      "statement": "The U.S. Senate has 100 members.",
+      "verdict": "TRUE",
+      "confidence": 1.0,
+      "explanation": "The provided Wikipedia excerpt clearly states that the U.S. Senate has had 100 members since 1959, which aligns with the statement to verify.",
+      "key_evidence": [
+        "Each of the 50 states is represented by two senators who serve staggered six-year terms, for a total of 100 members.",
+        "The United States has had 50 states since 1959, thus the Senate has had 100 senators since 1959."
+      ],
+      "web_sources": [
+        "https://en.wikipedia.org/wiki/United_States_Senate",
+        "https://www.britannica.com/topic/United-States-senators-2236815",
+        "https://www.bbc.com/news/articles/cwygr9wzxy2o",
+        "https://www.theguardian.com/us-news/ng-interactive/2022/nov/15/house-election-results-2022-live-senate-us-midterm-state-map-latest-winners-congress"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

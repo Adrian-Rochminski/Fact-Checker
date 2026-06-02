@@ -1,0 +1,21 @@
+{
+  "url": "The Democrats in the Senate last year introduced a constitutional amendment to repeal the free speech protections of the First Amendment.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T01:14:13.783852",
+  "statements": [
+    {
+      "statement": "Democrats in the Senate introduced a constitutional amendment to repeal First Amendment protections last year",
+      "verdict": "MISLEADING",
+      "confidence": 0.8,
+      "explanation": "The provided evidence suggests that Democratic Senators re-introduced a constitutional amendment related to campaign finance regulations, not an amendment to repeal the First Amendment protections broadly. The language of the proposed amendment pertains specifically to regulating money in elections and does not explicitly aim to repeal the entirety of First Amendment protections.",
+      "key_evidence": [
+        "A group of Democratic Senators today re-introduced their 2014 constitutional amendment that would repeal the first amendment of the Bill of Rights.",
+        "Essentially, this amendment eliminates the ban set by the first amendment that states that “Congress shall make no law … abridging the freedom of speech.”"
+      ],
+      "web_sources": [
+        "https://behindtheblack.com/behind-the-black/points-of-information/democrats-once-again-push-to-repeal-1st-amendment/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

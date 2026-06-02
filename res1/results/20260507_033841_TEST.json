@@ -1,0 +1,22 @@
+{
+  "url": "Greece is not a big economy. Its about the size of metropolitan Miami.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T03:38:41.390261",
+  "statements": [
+    {
+      "statement": "The economy of Greece is approximately the same size as that of metropolitan Miami",
+      "verdict": "TRUE",
+      "confidence": 0.95,
+      "explanation": "The provided evidence from Politifact and other sources confirms that the GDP of Greece was approximately $282 billion in 2013, while the GDP of the Miami metropolitan area was around $281 billion for the same year.",
+      "key_evidence": [
+        "Greece's GDP was about $282.6 billion in 2013 (CIA estimate)",
+        "Miami metro area had a GDP of $281 billion in 2013"
+      ],
+      "web_sources": [
+        "https://api.politifact.com/factchecks/2015/jul/06/paul-krugman/yep-greece-and-miami-metro-have-about-same-gdp/",
+        "https://www.ajc.com/news/state--regional-govt--politics/economist-compares-greece-faltering-economy-metropolitan-miami/GE8bKC1K8bb1suWIuq2I3I/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

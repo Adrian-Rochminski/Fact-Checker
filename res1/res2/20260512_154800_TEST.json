@@ -1,0 +1,30 @@
+{
+  "url": "Says Paul Ryans budget would turn Medicare into a voucher.",
+  "title": "TEST",
+  "timestamp": "2026-05-12T15:48:00.387320",
+  "statements": [
+    {
+      "statement": "Says Paul Ryans budget would turn Medicare into a voucher.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The statement is accurate based on the evidence provided, as both PolitiFact and the context of Paul Ryan's Medicare plan proposals indicate that his budget would transform Medicare into a system where beneficiaries receive vouchers or premium support to purchase private insurance, which aligns with Obama's claim.",
+      "key_evidence": [
+        "Obama stated, 'They want to turn Medicare into a voucher system. That means seniors would no longer have the guarantee of Medicare -- they’d get a voucher to buy private insurance.'",
+        "Ryan’s most recent plan allows beneficiaries under 55 a choice -- they can use their payment to buy private insurance or for a plan that acts like traditional Medicare."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/aug/16/barack-obama/does-paul-ryan-want-turn-medicare-voucher-program/",
+        "https://quinnscommentary.com/2011/06/17/vouchers-for-medicare-a-different-point-of-view/",
+        "https://quinnscommentary.net/2011/06/17/vouchers-for-medicare-a-different-point-of-view/",
+        "https://baselinescenario.com/2011/04/12/who-wants-a-voucher/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/politics-business-north-america-paul-ryan-ap-top-news-399d089ce9df4dcdb48988bb67cf582d",
+        "https://apnews.com/united-states-government-united-states-congress-d5af08a8f7d543198c15bb0973c7c91d",
+        "https://apnews.com/united-states-congress-united-states-government-a3c7687146bd43d7b66e5fcc7d5a07e7",
+        "https://apnews.com/united-states-congress-72e95a9e246d4b298a8dfa13c259cb33",
+        "https://apnews.com/united-states-government-united-states-congress-3c9aa6bba2394ab3ad6bbc22d9202f6e"
+      ]
+    }
+  ]
+}

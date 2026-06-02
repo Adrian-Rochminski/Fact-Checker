@@ -1,0 +1,21 @@
+{
+  "url": "Six out of 10 of the highest unemployment rates are also in so-called right to work states.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T07:36:12.077531",
+  "statements": [
+    {
+      "statement": "60% of the highest unemployment rates are in right to work states",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.3,
+      "explanation": "The provided evidence does not contain specific information about the unemployment rates in right-to-work states or a comparison to non-right-to-work states that would allow for verification of the statement.",
+      "key_evidence": [
+        "The article discusses general employment trends and unemployment rates but lacks detailed data on right-to-work states specifically."
+      ],
+      "web_sources": [
+        "https://finance.yahoo.com/news/20-states-highest-unemployment-rates-162730701.html",
+        "https://www.insidermonkey.com/blog/20-states-with-the-highest-unemployment-rates-1206824/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

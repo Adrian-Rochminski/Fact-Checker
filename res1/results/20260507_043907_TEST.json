@@ -1,0 +1,21 @@
+{
+  "url": "Weve now gained private sector jobs 12 months in a row.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T04:39:07.023974",
+  "statements": [
+    {
+      "statement": "The private sector has added jobs for 12 consecutive months.",
+      "verdict": "TRUE",
+      "confidence": 0.9,
+      "explanation": "The ADP report indicates that the private sector added jobs in December, continuing a trend of job growth over the past year.",
+      "key_evidence": [
+        "Private-sector employment in the U.S. increased by 122,000 jobs in December",
+        "Health care stood out in the second half of the year, creating more jobs than any other sector."
+      ],
+      "web_sources": [
+        "https://smallbiztrends.com/adp-jobs-report-december-2024/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "url": "Gov. Bill Haslam is making our Economic Development department Sharia compliant by hiring a woman who specializes in Sharia compliance. Thats what her job is.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T02:06:32.718725",
+  "statements": [
+    {
+      "statement": "Gov. Bill Haslam is making the Economic Development department Sharia compliant",
+      "verdict": "FALSE",
+      "confidence": 0.95,
+      "explanation": "The statement is false according to the evidence provided, which includes fact-checking from PolitiFact that disputes claims of Sharia compliance in Tennessee's Economic Development department under Gov. Bill Haslam.",
+      "key_evidence": [
+        "PolitiFact gave a 'Pants On Fire' ruling to similar claims about Governor Haslam and Sharia compliance.",
+        "The governor and the Tennessee Department of Economic and Community Development rejected the contention that any actions were related to Sharia compliance."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/personalities/bill-haslam/",
+        "https://www.politifact.com/tennessee/statements/2012/aug/27/billhislamcom/anti-muslim-website-says-bill-haslam-promotes-inte/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/events-united-states-presidential-election-1e8b5d1eaaab43cda0d150dd71e7999d"
+      ]
+    }
+  ]
+}

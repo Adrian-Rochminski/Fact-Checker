@@ -1,0 +1,19 @@
+{
+  "url": "Heath Ledger died before I'm Not There was cast.",
+  "title": "TEST",
+  "timestamp": "2026-06-01T08:06:57.537518",
+  "statements": [
+    {
+      "statement": "Heath Ledger died before I'm Not There was cast.",
+      "source_text": "Heath Ledger died before I'm Not There was cast.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": 0.0,
+      "explanation": "Error parsing result: Invalid \\escape: line 4 column 103 (char 147)",
+      "key_evidence": [],
+      "web_sources": [
+        "https://allthatsinteresting.com/heath-ledger-death"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

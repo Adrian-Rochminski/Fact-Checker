@@ -1,0 +1,22 @@
+{
+  "url": "Warren Buffett recently said Scrap Obamacare and Start All Over.",
+  "title": "TEST",
+  "timestamp": "2026-05-07T00:52:16.400313",
+  "statements": [
+    {
+      "statement": "Warren Buffett called for the abolition of Obamacare",
+      "verdict": "FALSE",
+      "confidence": 1.0,
+      "explanation": "The statement that Warren Buffett called for the abolition of Obamacare is false based on recent clarifications and statements from his assistant. The comments attributed to him were from an interview in 2010, before the bill was signed into law, and do not reflect his current views as confirmed by his assistant.",
+      "key_evidence": [
+        "Buffett's assistant stated that he has never said or thought that Obamacare should be scrapped.",
+        "The recent quotes used to claim Buffett opposes Obamacare are from an interview in March 2010."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2013/sep/17/blog-posting/bloggers-say-warren-buffett-recently-turned-agains/",
+        "https://www.factcheck.org/2013/09/warren-buffett-on-obamacare/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

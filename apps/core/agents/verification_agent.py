@@ -1,10 +1,11 @@
 from typing import List, Dict, Any
-from langchain.tools import Tool
+from langchain_core.tools import Tool
 from .agent import BaseAgent
 import json
 import logging
+import re
 
-from ..services import calculate_tokens
+#from ..services import calculate_tokens
 
 logger = logging.getLogger(__name__)
 
@@ -152,50 +153,52 @@ class VerificationAgent(BaseAgent):
         all_evidence = {
             "statement": statement,
             "web_sources": web_evidence,
+            "factcheck_sources": factcheck_evidence or [],
         }
 
-        input_text = f"""Verify this statement using the provided evidence:
-        
-        Statement: {statement}
-        
-        
-        Evidence:
-        {json.dumps(all_evidence, indent=2)}
-        
-        
-        Provide verdict with explanation."""
-        logger.info(f"Verifying statement length : {calculate_tokens(input_text)}")
-        result = self.run(input_text)
+        prompt = f"""You are a fact-checking verification specialist. Analyze the evidence and return a verdict.
 
-        if result['success']:
-            try:
-                output = result['output']
-                if isinstance(output, str):
-                    verdict_data = json.loads(output)
-                else:
-                    verdict_data = output
+Statement to verify:
+{statement}
 
-                return {
-                    "verdict": verdict_data.get("verdict", "UNVERIFIABLE"),
-                    "confidence": verdict_data.get("confidence", 0.5),
-                    "explanation": verdict_data.get("explanation", ""),
-                    "key_evidence": verdict_data.get("key_evidence", []),
-                    "caveats": verdict_data.get("caveats", [])
-                }
-            except Exception as e:
-                logger.error(f"Failed to parse verification result: {str(e)}")
-                return {
-                    "verdict": "UNVERIFIABLE",
-                    "confidence": 0.0,
-                    "explanation": f"Error parsing result: {str(e)}",
-                    "key_evidence": [],
-                    "caveats": []
-                }
+Evidence:
+{json.dumps(all_evidence, indent=2, ensure_ascii=False)[:8000]}
 
-        return {
-            "verdict": "UNVERIFIABLE",
-            "confidence": 0.0,
-            "explanation": result.get('error', 'Verification failed'),
-            "key_evidence": [],
-            "caveats": []
-        }
+Return ONLY a JSON object (no markdown, no explanation outside JSON):
+{{
+  "verdict": "TRUE|FALSE|PARTIALLY_TRUE|MISLEADING|UNVERIFIABLE",
+  "confidence": 0.0-1.0,
+  "explanation": "reasoning based on the evidence",
+  "key_evidence": ["key point 1", "key point 2"],
+  "caveats": ["any qualifications"]
+}}"""
+
+        try:
+            result = self.llm.invoke(prompt)
+            output = result.content.strip()
+
+            if output.startswith('```'):
+                output = re.sub(r'^```[a-z]*\n?', '', output)
+                output = re.sub(r'\n?```$', '', output).strip()
+
+            json_match = re.search(r'\{[\s\S]*\}', output)
+            if json_match:
+                output = json_match.group(0)
+
+            verdict_data = json.loads(output)
+            return {
+                "verdict": verdict_data.get("verdict", "UNVERIFIABLE"),
+                "confidence": verdict_data.get("confidence", 0.5),
+                "explanation": verdict_data.get("explanation", ""),
+                "key_evidence": verdict_data.get("key_evidence", []),
+                "caveats": verdict_data.get("caveats", [])
+            }
+        except Exception as e:
+            logger.error(f"Failed to parse verification result: {str(e)}")
+            return {
+                "verdict": "UNVERIFIABLE",
+                "confidence": 0.0,
+                "explanation": f"Error parsing result: {str(e)}",
+                "key_evidence": [],
+                "caveats": []
+            }
