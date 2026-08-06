@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: July 10, 2020] Wayfair CEO steps down.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T07:41:51.539928",
+  "statements": [
+    {
+      "statement": "[Claim date: July 10, 2020] Wayfair CEO steps down.",
+      "source_text": "[Claim date: July 10, 2020] Wayfair CEO steps down.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence from AP News clearly states that Niraj Shah, the CEO of Wayfair, has not stepped down. The claims circulating on social media are false and part of an unfounded conspiracy theory.",
+      "key_evidence": [
+        "Wayfair set the record straight in an email to The Associated Press: Shah has not stepped down.",
+        "Claims about Wayfair's involvement in child trafficking are part of an unfounded conspiracy theory."
+      ],
+      "web_sources": [],
+      "trusted_sources": [
+        "https://apnews.com/article/archive-fact-checking-9131820162"
+      ]
+    }
+  ]
+}

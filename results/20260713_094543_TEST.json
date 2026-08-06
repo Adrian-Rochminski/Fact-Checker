@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: April 3, 2014] Many\" of the founding fathers were \"very actively involved\" in cockfighting.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T09:45:43.689092",
+  "statements": [
+    {
+      "statement": "[Claim date: April 3, 2014] Many\" of the founding fathers were \"very actively involved\" in cockfighting.",
+      "source_text": "[Claim date: April 3, 2014] Many\" of the founding fathers were \"very actively involved\" in cockfighting.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The evidence from PolitiFact and the Humane Society of the United States indicates that there is little to no concrete evidence supporting the claim that 'many' of the founding fathers were 'very actively involved' in cockfighting. The sources provide only a few vague references or single instances, while most of the founders are described as having either minimal involvement or none at all.",
+      "key_evidence": [
+        "George Washington's diaries mention attending one cockfight but do not indicate frequent participation.",
+        "Thomas Jefferson’s former slave stated that he never participated in cockfighting.",
+        "John Adams and Benjamin Franklin had only vague or single mentions of interest, if any."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2014/may/01/matt-bevin/were-founding-fathers-active-cockfighters/",
+        "https://api.politifact.com/factchecks/2014/may/01/matt-bevin/were-founding-fathers-active-cockfighters/",
+        "https://www.salon.com/2014/04/04/tea_party_candidate_matt_bevin_the_founding_fathers_were_very_involved_in_cockfighting_and_dogfighting/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

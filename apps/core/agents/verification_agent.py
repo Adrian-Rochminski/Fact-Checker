@@ -18,14 +18,16 @@ class VerificationAgent(BaseAgent):
     def get_default_instructions(self) -> str:
         return """You are a Verification Specialist.
 
-        Your role is to analyze all gathered evidence and determine the truthfulness of statements.
+        Your role is to analyze all gathered evidence and determine the truthfulness of statements
+        using the 6-point LIAR2 scale.
         
-        VERDICTS:
-        - TRUE: Statement is accurate and well-supported
-        - FALSE: Statement is demonstrably incorrect
-        - PARTIALLY_TRUE: Contains both accurate and inaccurate elements
-        - MISLEADING: Technically true but presented deceptively
-        - UNVERIFIABLE: Insufficient evidence to determine
+        VERDICTS (choose exactly one):
+        - true: Statement is fully accurate and well-supported by credible sources
+        - mostly-true: Statement is largely accurate but missing minor details or context
+        - half-true: Statement is partially accurate but leaves out important context; mixed evidence
+        - mostly-false: Statement contains a kernel of truth but ignores critical facts
+        - false: Statement is demonstrably incorrect or cannot be verified
+        - pants-fire: Statement is not only false but absurd or wildly exaggerated with no factual basis
         
         ANALYSIS PROCESS:
         1. Review all evidence from web search and fact-check databases
@@ -74,7 +76,7 @@ class VerificationAgent(BaseAgent):
             
             Provide response as JSON:
             {{
-              "verdict": "TRUE|FALSE|PARTIALLY_TRUE|MISLEADING|UNVERIFIABLE",
+              "verdict": "true|mostly-true|half-true|mostly-false|false|pants-fire",
               "confidence": 0.85,
               "explanation": "Detailed reasoning...",
               "key_evidence": ["Point 1", "Point 2"],
@@ -166,12 +168,14 @@ Evidence:
 
 Return ONLY a JSON object (no markdown, no explanation outside JSON):
 {{
-  "verdict": "TRUE|FALSE|PARTIALLY_TRUE|MISLEADING|UNVERIFIABLE",
+  "verdict": "true|mostly-true|half-true|mostly-false|false|pants-fire",
   "confidence": 0.0-1.0,
   "explanation": "reasoning based on the evidence",
   "key_evidence": ["key point 1", "key point 2"],
   "caveats": ["any qualifications"]
-}}"""
+}}
+
+IMPORTANT: verdict MUST be exactly one of: true, mostly-true, half-true, mostly-false, false, pants-fire (lowercase with hyphens, no other values)."""
 
         try:
             result = self.llm.invoke(prompt)

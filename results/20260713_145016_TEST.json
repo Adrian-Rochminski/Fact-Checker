@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: February 4, 2012] President Obama is shrinking our military.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T14:50:16.546700",
+  "statements": [
+    {
+      "statement": "[Claim date: February 4, 2012] President Obama is shrinking our military.",
+      "source_text": "[Claim date: February 4, 2012] President Obama is shrinking our military.",
+      "verdict": "half-true",
+      "confidence": 0.8,
+      "explanation": "President Obama's proposed budget for fiscal year 2013 did include some reductions in military spending, partly due to the winding down of overseas wars and partly due to congressionally enacted budget limits. However, these actions were not solely or primarily driven by Obama but also involved Republican votes on the Budget Control Act and the supercommittee's failure.",
+      "key_evidence": [
+        "The administration’s hands are essentially tied",
+        "Plenty of Republicans voted for this bill, so they are equally culpable."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/feb/08/mitt-romney/mitt-romney-says-barack-obama-shrinking-our-milita/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

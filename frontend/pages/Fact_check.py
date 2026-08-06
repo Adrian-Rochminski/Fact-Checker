@@ -62,103 +62,103 @@ if st.session_state.check_mode == 'single':
             key="post_url_input"
         )
 
-        col1, col2, col3 = st.columns([2, 1, 2])
-        with col2:
-            submit_button = st.button("🔍 Check Post", use_container_width=True, type="primary")
+        # col1, col2, col3 = st.columns([2, 1, 2])
+        # with col2:
+            #submit_button = st.button("🔍 Check Post", use_container_width=True, type="primary")
+            
+#         if submit_button:
+#             if not post_url:
+#                 st.error("❌ Please enter a post URL!")
+#             elif not post_url.startswith(('http://', 'https://')):
+#                 st.error("❌ URL must start with http:// or https://")
+#             else:
+#                 st.session_state.is_loading = True
+#                 with st.spinner("🔄 Fetching and analyzing post..."):
+#                     result = client.check_post(post_url, platform)
+#                     st.session_state.check_result = result
+#                     st.session_state.is_loading = False
 
-        if submit_button:
-            if not post_url:
-                st.error("❌ Please enter a post URL!")
-            elif not post_url.startswith(('http://', 'https://')):
-                st.error("❌ URL must start with http:// or https://")
-            else:
-                st.session_state.is_loading = True
-                with st.spinner("🔄 Fetching and analyzing post..."):
-                    result = client.check_post(post_url, platform)
-                    st.session_state.check_result = result
-                    st.session_state.is_loading = False
+#     else:
+#         post_text = st.text_area(
+#             "Post Text",
+#             placeholder="Paste the post content here...",
+#             height=150,
+#             help="Enter the text content of the post",
+#             key="post_text_input"
+#         )
 
-    else:
-        post_text = st.text_area(
-            "Post Text",
-            placeholder="Paste the post content here...",
-            height=150,
-            help="Enter the text content of the post",
-            key="post_text_input"
-        )
+#         col1, col2 = st.columns(2)
+#         with col1:
+#             post_author = st.text_input("Author (optional)", placeholder="@username")
+#         with col2:
+#             post_date = st.date_input("Post Date (optional)")
 
-        col1, col2 = st.columns(2)
-        with col1:
-            post_author = st.text_input("Author (optional)", placeholder="@username")
-        with col2:
-            post_date = st.date_input("Post Date (optional)")
+#         col1, col2, col3 = st.columns([2, 1, 2])
+#         with col2:
+#             submit_button = st.button("🔍 Check Post", use_container_width=True, type="primary")
 
-        col1, col2, col3 = st.columns([2, 1, 2])
-        with col2:
-            submit_button = st.button("🔍 Check Post", use_container_width=True, type="primary")
+#         if submit_button:
+#             if not post_text or len(post_text.strip()) < 10:
+#                 st.error("❌ Please enter post text (minimum 10 characters)!")
+#             else:
+#                 st.session_state.is_loading = True
+#                 with st.spinner("🔄 Analyzing post..."):
+#                     result = client.check_post_text(
+#                         text=post_text,
+#                         platform=platform,
+#                         author=post_author if post_author else None,
+#                         date=str(post_date) if post_date else None
+#                     )
+#                     st.session_state.check_result = result
+#                     st.session_state.is_loading = False
 
-        if submit_button:
-            if not post_text or len(post_text.strip()) < 10:
-                st.error("❌ Please enter post text (minimum 10 characters)!")
-            else:
-                st.session_state.is_loading = True
-                with st.spinner("🔄 Analyzing post..."):
-                    result = client.check_post_text(
-                        text=post_text,
-                        platform=platform,
-                        author=post_author if post_author else None,
-                        date=str(post_date) if post_date else None
-                    )
-                    st.session_state.check_result = result
-                    st.session_state.is_loading = False
+# else:
+#     st.markdown("### 👤 User Post History Check")
 
-else:
-    st.markdown("### 👤 User Post History Check")
+#     username = st.text_input(
+#         "Username",
+#         placeholder="@username or username",
+#         help="Enter the username (with or without @)",
+#         key="username_input"
+#     )
 
-    username = st.text_input(
-        "Username",
-        placeholder="@username or username",
-        help="Enter the username (with or without @)",
-        key="username_input"
-    )
+#     col1, col2 = st.columns(2)
+#     with col1:
+#         post_limit = st.number_input(
+#             "Number of posts to check",
+#             min_value=1,
+#             max_value=50,
+#             value=10,
+#             help="Maximum number of recent posts to analyze"
+#         )
 
-    col1, col2 = st.columns(2)
-    with col1:
-        post_limit = st.number_input(
-            "Number of posts to check",
-            min_value=1,
-            max_value=50,
-            value=10,
-            help="Maximum number of recent posts to analyze"
-        )
+#     with col2:
+#         analysis_mode = st.selectbox(
+#             "Analysis Mode",
+#             options=['detailed', 'summary'],
+#             format_func=lambda x: "Detailed (each post)" if x == 'detailed' else "Summary (overall pattern)",
+#             help="Choose how to analyze the posts"
+#         )
 
-    with col2:
-        analysis_mode = st.selectbox(
-            "Analysis Mode",
-            options=['detailed', 'summary'],
-            format_func=lambda x: "Detailed (each post)" if x == 'detailed' else "Summary (overall pattern)",
-            help="Choose how to analyze the posts"
-        )
+#     col1, col2, col3 = st.columns([2, 1, 2])
+#     with col2:
+#         submit_button = st.button("🔍 Check User History", use_container_width=True, type="primary")
 
-    col1, col2, col3 = st.columns([2, 1, 2])
-    with col2:
-        submit_button = st.button("🔍 Check User History", use_container_width=True, type="primary")
-
-    if submit_button:
-        if not username:
-            st.error("❌ Please enter a username!")
-        else:
-            clean_username = username.strip().lstrip('@')
-            st.session_state.is_loading = True
-            with st.spinner(f"🔄 Fetching posts from @{clean_username}..."):
-                result = client.check_user_posts(
-                    username=clean_username,
-                    platform=platform,
-                    limit=post_limit,
-                    mode=analysis_mode
-                )
-                st.session_state.check_result = result
-                st.session_state.is_loading = False
+#     if submit_button:
+#         if not username:
+#             st.error("❌ Please enter a username!")
+#         else:
+#             clean_username = username.strip().lstrip('@')
+#             st.session_state.is_loading = True
+#             with st.spinner(f"🔄 Fetching posts from @{clean_username}..."):
+#                 result = client.check_user_posts(
+#                     username=clean_username,
+#                     platform=platform,
+#                     limit=post_limit,
+#                     mode=analysis_mode
+#                 )
+#                 st.session_state.check_result = result
+#                 st.session_state.is_loading = False
 
 st.markdown("---")
 

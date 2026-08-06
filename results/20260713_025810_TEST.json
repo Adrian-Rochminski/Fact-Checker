@@ -1,0 +1,26 @@
+{
+  "url": "[Claim date: September 19, 2014] Says Rick Scott \"pled the Fifth 75 times to avoid jail for Medicare fraud.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T02:58:10.433049",
+  "statements": [
+    {
+      "statement": "[Claim date: September 19, 2014] Says Rick Scott \"pled the Fifth 75 times to avoid jail for Medicare fraud.",
+      "source_text": "[Claim date: September 19, 2014] Says Rick Scott \"pled the Fifth 75 times to avoid jail for Medicare fraud.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The statement claims Rick Scott 'pled the Fifth 75 times to avoid jail for Medicare fraud.' However, the evidence shows that Scott pleaded the Fifth in a civil case related to Columbia/HCA, not Medicare fraud. The context of the deposition was a civil lawsuit by Nevada Communications Corp., and Scott's legal team advised him to assert his constitutional privilege against self-incrimination due to ongoing criminal investigations. There is no evidence suggesting Scott faced jail time or that he used the Fifth Amendment to avoid such consequences for Medicare fraud.",
+      "key_evidence": [
+        "Scott pleaded the Fifth in a civil case related to Columbia/HCA, not Medicare fraud.",
+        "The deposition was part of a civil lawsuit by Nevada Communications Corp., alleging breach of contract."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2014/sep/25/charlie-crist/crist-says-scott-pleaded-fifth-75-times-avoid-jail/",
+        "https://www.politifact.com/factchecks/2014/jun/17/florida-democratic-party/rick-scott-took-5th-75-times-democratic-party-ad-s/",
+        "https://www.tampabay.com/archive/2014/09/25/crist-says-scott-pleaded-fifth-75-times-to-avoid-jail/",
+        "https://www.factcheck.org/2014/06/floridas-medicare-fraud-flashback/",
+        "https://www.tampabay.com/news/politics/national/politifact-did-rick-scott-invoke-the-fifth-amendment-75-times/2185493/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

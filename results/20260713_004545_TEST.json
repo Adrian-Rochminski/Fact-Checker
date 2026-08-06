@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: July 21, 2016] Says Hillary Clinton \"has called for a radical 550 percent increase in Syrian  ... refugees . . .  despite the fact that there's no way to screen these refugees in order to find out who they are or where they come from.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T00:45:45.947772",
+  "statements": [
+    {
+      "statement": "[Claim date: July 21, 2016] Says Hillary Clinton \"has called for a radical 550 percent increase in Syrian  ... refugees . . .  despite the fact that there's no way to screen these refugees in order to find out who they are or where they come from.",
+      "source_text": "[Claim date: July 21, 2016] Says Hillary Clinton \"has called for a radical 550 percent increase in Syrian  ... refugees . . .  despite the fact that there's no way to screen these refugees in order to find out who they are or where they come from.",
+      "verdict": "mostly-false",
+      "confidence": 0.7,
+      "explanation": "The statement exaggerates Clinton's proposal for Syrian refugees by claiming a 'radical 550 percent increase,' which is not accurate based on the evidence provided. Clinton suggested increasing the number of Syrian refugees from Obama’s plan of 10,000 to around 65,000, which would be an increase of about 550%, but this was a general statement and not specifically tied to a radical or emergency situation. Additionally, the claim that there is no way to screen these refugees is inaccurate; while screening processes are complex, they do exist and involve multiple agencies.",
+      "key_evidence": [
+        "Clinton has said she’d like the country to move from 10,000 Syrian refugees under Obama’s plan to 65,000, an increase that could be as high as 550 percent.",
+        "The screening process for refugees involves the FBI as well as the State Department, the Department of Homeland Security, the Department of Defense and other agencies."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2016/jul/21/newt-gingrich/gingrich-says-clinton-wants-increase-number-syrian/",
+        "https://www.houstonchronicle.com/news/houston-texas/houston/article/Fact-checking-Trump-on-immigration-8403995.php",
+        "https://www.ajc.com/news/national-govt--politics/trump-claim-clinton-refugee-stance-sort-true/0u3Xf3kSpiiqteipsPu3LI/",
+        "https://blavity.com/cheeto-lies"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

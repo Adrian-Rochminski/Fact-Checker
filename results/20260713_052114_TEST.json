@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: October 8, 2018] Says a photo shows Bill Clinton and Christine Blasey Ford posing for a camera and smiling together.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T05:21:14.631732",
+  "statements": [
+    {
+      "statement": "[Claim date: October 8, 2018] Says a photo shows Bill Clinton and Christine Blasey Ford posing for a camera and smiling together.",
+      "source_text": "[Claim date: October 8, 2018] Says a photo shows Bill Clinton and Christine Blasey Ford posing for a camera and smiling together.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence clearly states that the photo does not show Bill Clinton and Christine Blasey Ford posing together. Instead, it shows former President Bill Clinton with Sen. Kirsten Gillibrand.",
+      "key_evidence": [
+        "The image is a photo of Clinton and Sen. Kirsten Gillibrand, D-N.Y.",
+        "The person posing in that picture is Sen. Kirsten Gillibrand."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2018/oct/08/viral-image/no-image-doesnt-show-bill-clinton-and-christine-bl/",
+        "https://www.factcheck.org/2018/10/viral-photo-shows-bill-clinton-with-senator-not-ford/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

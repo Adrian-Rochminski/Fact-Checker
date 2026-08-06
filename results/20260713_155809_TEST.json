@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: November 6, 2014] There would be tens of thousands of jobs created\" if President Barack Obama approved the Keystone XL pipeline.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T15:58:09.982531",
+  "statements": [
+    {
+      "statement": "[Claim date: November 6, 2014] There would be tens of thousands of jobs created\" if President Barack Obama approved the Keystone XL pipeline.",
+      "source_text": "[Claim date: November 6, 2014] There would be tens of thousands of jobs created\" if President Barack Obama approved the Keystone XL pipeline.",
+      "verdict": "mostly-false",
+      "confidence": 0.8,
+      "explanation": "The claim that the Keystone XL pipeline would create tens of thousands of jobs is largely inaccurate. According to the State Department's review, only about 42,100 jobs would be supported during construction, with most being temporary. The number does not amount to tens of thousands of full-time permanent jobs as suggested by the statement.",
+      "key_evidence": [
+        "The State Department estimates the operation of the pipeline will only create 35 permanent, full-time jobs and 15 temporary contractors.",
+        "A total of 42,100 jobs would be supported by construction of the proposed project, but most are temporary."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2014/nov/11/anna-kooiman/fox-news-host-keystone-pipeline-would-create-tens-/",
+        "https://api.politifact.com/factchecks/2014/nov/11/anna-kooiman/fox-news-host-keystone-pipeline-would-create-tens-/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

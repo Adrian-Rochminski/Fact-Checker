@@ -1,0 +1,27 @@
+{
+  "url": "[Claim date: February 19, 2013] Says if Congress doesn't avoid the sequester, \"tens of thousands of parents will have to scramble to find child care for their kids.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T17:59:21.158629",
+  "statements": [
+    {
+      "statement": "[Claim date: February 19, 2013] Says if Congress doesn't avoid the sequester, \"tens of thousands of parents will have to scramble to find child care for their kids.",
+      "source_text": "[Claim date: February 19, 2013] Says if Congress doesn't avoid the sequester, \"tens of thousands of parents will have to scramble to find child care for their kids.",
+      "verdict": "half-true",
+      "confidence": 0.8,
+      "explanation": "The statement is plausible given the potential impacts of sequester on child care subsidies and Head Start programs. While the exact number of affected parents could not be definitively proven, the government estimates up to 100,000 children would be impacted, which aligns with the claim of 'tens of thousands.' However, it is uncertain whether all these parents will indeed need to scramble for child care due to possible adjustments in subsidy amounts or other mitigating factors.",
+      "key_evidence": [
+        "The government estimates up to 100,000 kids would be affected.",
+        "Parents might be able to keep their subsidized child care with lower subsidies or higher co-pays."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2013/feb/22/barack-obama/barack-obama-says-sequester-would-leave-tens-thous/",
+        "https://www.nationalmemo.com/obama-warns-congress-on-sequester-people-will-lose-their-jobs",
+        "https://www.npr.org/sections/itsallpolitics/2013/02/22/172724248/whats-the-sequester-and-how-did-we-get-here",
+        "https://www.theguardian.com/world/2013/feb/19/obama-spending-cuts-congress-warning"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/daycare-child-care-democrats-congress-2919cf689423f62d90e28f7f40de2f39"
+      ]
+    }
+  ]
+}

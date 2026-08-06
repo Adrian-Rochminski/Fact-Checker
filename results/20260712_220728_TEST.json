@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: February 22, 2011] The president's proposed budget \"will help reduce the deficit by $400 billion over the next decade to the lowest level since Dwight Eisenhower was president.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T22:07:28.153684",
+  "statements": [
+    {
+      "statement": "[Claim date: February 22, 2011] The president's proposed budget \"will help reduce the deficit by $400 billion over the next decade to the lowest level since Dwight Eisenhower was president.",
+      "source_text": "[Claim date: February 22, 2011] The president's proposed budget \"will help reduce the deficit by $400 billion over the next decade to the lowest level since Dwight Eisenhower was president.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement claims that the proposed budget would reduce the deficit by $400 billion over the next decade to the lowest level since Dwight Eisenhower was president. However, FactCheck.org found that this claim is not accurate. The projected deficit for 2021 is actually set to fall by $871 billion over the 10-year period rather than by $400 billion. Additionally, using deficits as a percentage of GDP, Obama's budget projects a deficit in 2021 that represents 3.1 percent of GDP, which is higher than the average for most years since Eisenhower’s presidency.",
+      "key_evidence": [
+        "The projected deficit for 2021 is $774 billion, falling by $871 billion over the decade rather than $400 billion.",
+        "Using deficits as a percentage of GDP, Obama's budget projects 3.1 percent in 2021, higher than most years since Eisenhower’s presidency."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/feb/22/barack-obama/barack-obama-says-his-budget-will-bring-deficit-lo/",
+        "https://www.factcheck.org/2011/02/obama-bungles-budget-line/",
+        "https://obamawhitehouse.archives.gov/blog/2011/02/14/president-unveils-budget-win-future-our-kids"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

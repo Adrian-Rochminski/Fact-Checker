@@ -1,0 +1,26 @@
+{
+  "url": "[Claim date: September 16, 2020] Says Susan Collins \"pushed for policies that benefited her husband's lobbying business.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T05:02:19.105427",
+  "statements": [
+    {
+      "statement": "[Claim date: September 16, 2020] Says Susan Collins \"pushed for policies that benefited her husband's lobbying business.",
+      "source_text": "[Claim date: September 16, 2020] Says Susan Collins \"pushed for policies that benefited her husband's lobbying business.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The evidence from the AP FACT CHECK article clearly states that there is no proof that Susan Collins voted to help her husband's lobbying business. The ad by Democrat Sara Gideon was found to be unsupported and misleading, as the vote in question (repealing a 3% withholding tax) was actually supported by Democratic President Obama and had nothing specific to do with lobbyists. Additionally, at the time of the vote, Collins was not married to her husband.",
+      "key_evidence": [
+        "Gideon’s ad leaves out important details to lob a groundless accusation that Collins voted to line her husband's pockets.",
+        "The vote referred to in the ad — a repeal of a 3% withholding tax on government contractors— was backed by Democratic President Barack Obama and unanimously approved by the Senate in 2011."
+      ],
+      "web_sources": [
+        "https://apnews.com/article/election-2020-senate-elections-susan-collins-legislation-maine-77a829c1e21a87107eb61322b215ec05",
+        "https://www.salon.com/2020/09/09/exclusive-susan-collins-plight-gets-worse-with-new-corruption-allegation-possible-ethics-probe/",
+        "https://www.sandiegouniontribune.com/2020/09/21/ap-fact-check-no-proof-sen-collins-voted-to-help-husband/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/election-2020-senate-elections-susan-collins-legislation-maine-77a829c1e21a87107eb61322b215ec05"
+      ]
+    }
+  ]
+}

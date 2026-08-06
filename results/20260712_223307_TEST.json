@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: August 15, 2011] The proposed transportation bill \"could be the largest tax increase in Georgia history.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T22:33:07.711818",
+  "statements": [
+    {
+      "statement": "[Claim date: August 15, 2011] The proposed transportation bill \"could be the largest tax increase in Georgia history.",
+      "source_text": "[Claim date: August 15, 2011] The proposed transportation bill \"could be the largest tax increase in Georgia history.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The statement 'could be the largest tax increase in Georgia history' is supported by evidence from PolitiFact's investigation. While there were previous significant tax increases, such as the state sales tax hike from 3% to 4% in 1989, which was expected to raise at least $507 million a year, the proposed transportation bill could potentially generate an annual total of up to $1.6 billion. This makes it one of the largest potential tax increases in Georgia's history, though not necessarily the largest.",
+      "key_evidence": [
+        "The proposed transportation bill could generate up to $1.6 billion annually.",
+        "A previous significant tax increase was from 3% to 4% state sales tax in 1989, expected to raise at least $507 million a year."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/aug/22/david-pennington/transportation-sales-tax-could-be-historic-wrong-r/",
+        "https://gradynewsource.uga.edu/transportation-bill-could-increase-taxes/",
+        "https://georgiademocrat.org/new-kemp-ad-accidentally-praises-abrams-for-stopping-tax-increase-on-82-of-georgia-families/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: October 11, 2022] Mark Kelly \"voted to allow prison inmates to receive stimulus checks five separate times.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T09:10:07.876228",
+  "statements": [
+    {
+      "statement": "[Claim date: October 11, 2022] Mark Kelly \"voted to allow prison inmates to receive stimulus checks five separate times.",
+      "source_text": "[Claim date: October 11, 2022] Mark Kelly \"voted to allow prison inmates to receive stimulus checks five separate times.",
+      "verdict": "mostly-false",
+      "confidence": 0.8,
+      "explanation": "The claim that Mark Kelly voted to allow prison inmates to receive stimulus checks five separate times is mostly false. While Kelly did vote in favor of two stimulus packages, one signed by Trump and another by Biden, which included payments to incarcerated individuals, he only had one specific vote related to this issue. Additionally, the ad from Saving Arizona PAC exaggerates the number of votes by not clarifying that it refers to five separate instances of support for stimulus checks rather than distinct votes.",
+      "key_evidence": [
+        "Kelly voted in favor of two stimulus packages, one signed by Trump and another by Biden.",
+        "The only specific vote about inmates receiving stimulus checks was against a failed amendment to exclude them from the Biden stimulus package."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2022/oct/20/saving-arizona-pac/mark-kelly-voted-trump-and-biden-laws-let-prison-i/",
+        "https://www.azfamily.com/2022/11/04/fact-checking-mark-kelly-blake-masters-arizona-senate-race/",
+        "https://mediabiasfactcheck.com/2022/10/22/the-latest-fact-checks-curated-by-media-bias-fact-check-10-22-2022/",
+        "https://www.breitbart.com/midterm-election/2022/10/12/two-million-dollar-ad-buy-slams-democrat-mark-kelly-over-record-on-illegal-immigration-criminal-justice/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: March 31, 2017] El Paso is the \"safest city in the state of Texas, safest city in the United States.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T16:34:23.495944",
+  "statements": [
+    {
+      "statement": "[Claim date: March 31, 2017] El Paso is the \"safest city in the state of Texas, safest city in the United States.",
+      "source_text": "[Claim date: March 31, 2017] El Paso is the \"safest city in the state of Texas, safest city in the United States.",
+      "verdict": "mostly-false",
+      "confidence": 0.8,
+      "explanation": "The claim that El Paso is the 'safest city in the state of Texas, safest city in the United States' is mostly false due to the reliance on disputed rankings by CQ Press. While El Paso may have had a low crime rate ranking according to certain analyses, these rankings are not considered reliable for comparing the safety of different cities due to factors such as population density and unique local conditions. The FBI also discourages using UCR statistics for such comparisons.",
+      "key_evidence": [
+        "CQ Press rankings are disputed",
+        "FBI cautions against using UCR data for city safety comparisons"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2017/apr/14/beto-orourke/beto-orourke-relies-disputed-rankings-calling-el-p/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

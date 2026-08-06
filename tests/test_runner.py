@@ -143,39 +143,58 @@ def run_single_test(claim_data: Dict[str, str]) -> Dict[str, Any]:
 
 
 def normalize_verdict(verdict: str) -> str:
-    """Normalize verdict strings for comparison"""
-    verdict_upper = verdict.upper().replace("-", "_").replace(" ", "_")
-    
+    """Normalize verdict strings for comparison — 6-label LIAR2 mode"""
+    verdict_clean = verdict.lower().strip().replace("_", "-").replace(" ", "-")
+
     mappings = {
-        "TRUE": "TRUE",
-        "VERIFIED": "TRUE",
-        "CORRECT": "TRUE",
-        "ACCURATE": "TRUE",
-        
-        "FALSE": "FALSE",
-        "INCORRECT": "FALSE",
-        "WRONG": "FALSE",
-        "UNVERIFIED": "FALSE",
-        "MISLEADING": "FALSE",
-        "MOSTLY_FALSE": "FALSE",
-        "PANTS_FIRE": "FALSE",
-        "PANTS_ON_FIRE": "FALSE",
-        
-        "PARTIALLY_TRUE": "PARTIALLY_TRUE",
-        "PARTIALLY": "PARTIALLY_TRUE",
-        "PARTLY_TRUE": "PARTIALLY_TRUE",
-        "MIXED": "PARTIALLY_TRUE",
-        
-        "UNVERIFIABLE": "UNVERIFIABLE",
-        "OPINION": "UNVERIFIABLE",
-        "INSUFFICIENT": "UNVERIFIABLE",
-        "NOT_VERIFIABLE": "UNVERIFIABLE",
-        
-        "ERROR": "ERROR",
-        "NO_STATEMENTS": "ERROR",
+        # true
+        "true": "true",
+        "verified": "true",
+        "correct": "true",
+        "accurate": "true",
+        "confirmed": "true",
+
+        # mostly-true
+        "mostly-true": "mostly-true",
+        "mostly-correct": "mostly-true",
+        "largely-true": "mostly-true",
+
+        # half-true
+        "half-true": "half-true",
+        "partially-true": "half-true",
+        "partially-true": "half-true",
+        "partly-true": "half-true",
+        "mixed": "half-true",
+        "partially-confirmed": "half-true",
+        "partial": "half-true",
+
+        # mostly-false
+        "mostly-false": "mostly-false",
+        "largely-false": "mostly-false",
+        "mostly-incorrect": "mostly-false",
+
+        # false
+        "false": "false",
+        "incorrect": "false",
+        "wrong": "false",
+        "misleading": "false",
+        "debunked": "false",
+        "unverifiable": "false",
+        "unverified": "false",
+        "opinion": "false",
+        "insufficient": "false",
+        "not-verifiable": "false",
+
+        # pants-fire
+        "pants-fire": "pants-fire",
+        "pants-on-fire": "pants-fire",
+
+        # errors
+        "error": "ERROR",
+        "no-statements": "ERROR",
     }
-    
-    return mappings.get(verdict_upper, verdict_upper)
+
+    return mappings.get(verdict_clean, verdict_clean)
 
 
 def calculate_metrics(results: List[Dict[str, Any]]) -> Dict[str, Any]:

@@ -1,0 +1,17 @@
+{
+  "url": "[Claim date: July 9, 2022] A photo shows two men on the run who pretend to be homeless and then \"attack and rob you.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T07:51:57.248240",
+  "statements": [
+    {
+      "statement": "[Claim date: July 9, 2022] A photo shows two men on the run who pretend to be homeless and then \"attack and rob you.",
+      "source_text": "[Claim date: July 9, 2022] A photo shows two men on the run who pretend to be homeless and then \"attack and rob you.",
+      "verdict": "false",
+      "confidence": 0.8,
+      "explanation": "The statement lacks specific evidence or context to verify the claim of two men on the run pretending to be homeless and then attacking and robbing someone. Without a credible source, this claim cannot be substantiated.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

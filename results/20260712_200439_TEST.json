@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: August 12, 2012] Says Barack Obama \"robbed Medicare (of) $716 billion to pay for ... Obamacare.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T20:04:39.800068",
+  "statements": [
+    {
+      "statement": "[Claim date: August 12, 2012] Says Barack Obama \"robbed Medicare (of) $716 billion to pay for ... Obamacare.",
+      "source_text": "[Claim date: August 12, 2012] Says Barack Obama \"robbed Medicare (of) $716 billion to pay for ... Obamacare.",
+      "verdict": "mostly-false",
+      "confidence": 0.8,
+      "explanation": "The statement is misleading because it implies that Obama 'robbed' Medicare of $716 billion to fund Obamacare. In reality, the Affordable Care Act (Obamacare) includes provisions aimed at reducing future Medicare spending by $716 billion over ten years, but this was part of a broader effort to control health care costs and improve efficiency in the system. The reductions were not literal cuts from the current budget but rather changes designed to reduce projected future expenditures.",
+      "key_evidence": [
+        "The reductions were aimed at insurance companies and hospitals, not beneficiaries.",
+        "The overall Medicare budget is projected to go up for the foreseeable future.",
+        "Several presidents have sought to rein in Medicare spending."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/aug/15/mitt-romney/mitt-romney-said-barack-obama-first-history-rob-me/",
+        "https://api.politifact.com/factchecks/2012/aug/15/mitt-romney/mitt-romney-said-barack-obama-first-history-rob-me/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

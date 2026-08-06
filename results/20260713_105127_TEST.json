@@ -1,0 +1,19 @@
+{
+  "url": "[Claim date: June 26, 2020] The Supreme Court ruled today NO VOTING BY MAIL !!!",
+  "title": "TEST",
+  "timestamp": "2026-07-13T10:51:27.985102",
+  "statements": [
+    {
+      "statement": "[Claim date: June 26, 2020] The Supreme Court ruled today NO VOTING BY MAIL !!!",
+      "source_text": "[Claim date: June 26, 2020] The Supreme Court ruled today NO VOTING BY MAIL !!!",
+      "verdict": "false",
+      "confidence": 1.0,
+      "explanation": "There is no record of the Supreme Court issuing a ruling on June 26, 2020, that prohibited voting by mail. Such a sweeping and immediate ruling would have been widely reported and documented.",
+      "key_evidence": [
+        "No such ruling was issued by the Supreme Court on the specified date"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

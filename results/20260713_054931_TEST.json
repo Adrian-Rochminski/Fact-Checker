@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: November 13, 2019] Says President Trump donated his \"second quarter salary to rebuild military cemeteries\" and that the media ignored it and every other story of him donating his salary as POTUS.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T05:49:31.409278",
+  "statements": [
+    {
+      "statement": "[Claim date: November 13, 2019] Says President Trump donated his \"second quarter salary to rebuild military cemeteries\" and that the media ignored it and every other story of him donating his salary as POTUS.",
+      "source_text": "[Claim date: November 13, 2019] Says President Trump donated his \"second quarter salary to rebuild military cemeteries\" and that the media ignored it and every other story of him donating his salary as POTUS.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The claim is false because there is no record of President Trump donating his second quarter salary to rebuild military cemeteries during his presidency. While he did make several donations, these were not specifically tied to the second quarter and were for various causes, including military-related ones but not exclusively or specifically for rebuilding military cemeteries.",
+      "key_evidence": [
+        "No record of Trump donating Q2 salary",
+        "Multiple documented donations by Trump"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

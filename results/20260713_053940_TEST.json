@@ -1,0 +1,17 @@
+{
+  "url": "[Claim date: May 10, 2014] $3 billion over the next five years will be taken out of our public schools and be put into vouchers.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T05:39:40.347717",
+  "statements": [
+    {
+      "statement": "[Claim date: May 10, 2014] $3 billion over the next five years will be taken out of our public schools and be put into vouchers.",
+      "source_text": "[Claim date: May 10, 2014] $3 billion over the next five years will be taken out of our public schools and be put into vouchers.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is not supported by factual evidence and appears to be a misrepresentation of actual policy or budget allocations. There are no credible sources indicating that $3 billion over the next five years would be taken out of public schools for voucher programs.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

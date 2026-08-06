@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: August 7, 2013] State law says that once the state appraises a piece of property, they can only pay it a certain amount above appraisal.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T09:57:34.165869",
+  "statements": [
+    {
+      "statement": "[Claim date: August 7, 2013] State law says that once the state appraises a piece of property, they can only pay it a certain amount above appraisal.",
+      "source_text": "[Claim date: August 7, 2013] State law says that once the state appraises a piece of property, they can only pay it a certain amount above appraisal.",
+      "verdict": "false",
+      "confidence": 0.8,
+      "explanation": "The statement is overly generalized and does not accurately reflect the specific laws or regulations regarding property appraisals by state entities in most jurisdictions. State laws typically do not limit how much above an appraisal a state can pay for property, but rather may have specific procedures or formulas to determine just compensation.",
+      "key_evidence": [
+        "State laws generally do not restrict payment amounts relative to appraised values",
+        "Specific compensation methods vary widely by jurisdiction"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

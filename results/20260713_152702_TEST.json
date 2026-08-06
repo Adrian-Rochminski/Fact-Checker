@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: February 19, 2013] Under Gov. John Kasich's budget proposal, \"the top one percent in Ohio will pay $10,000 less in income tax each year, but Ohio's working and middle class families will pay more.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T15:27:02.638650",
+  "statements": [
+    {
+      "statement": "[Claim date: February 19, 2013] Under Gov. John Kasich's budget proposal, \"the top one percent in Ohio will pay $10,000 less in income tax each year, but Ohio's working and middle class families will pay more.",
+      "source_text": "[Claim date: February 19, 2013] Under Gov. John Kasich's budget proposal, \"the top one percent in Ohio will pay $10,000 less in income tax each year, but Ohio's working and middle class families will pay more.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is misleading as it does not accurately represent the details of Governor John Kasich's budget proposal from February 19, 2013. The proposal aimed to reduce taxes for all Ohio residents, including the top one percent, but the specific amount and impact on different income groups were more nuanced than the claim suggests.",
+      "key_evidence": [
+        "The proposal was designed to provide tax relief across the board",
+        "Tax cuts were not limited to the top one percent"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

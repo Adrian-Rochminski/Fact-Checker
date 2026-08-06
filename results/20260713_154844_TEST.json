@@ -1,0 +1,28 @@
+{
+  "url": "[Claim date: April 3, 2020] Says fluid milk production limitations mean grocery stores are short on milk even as farmers are dumping it",
+  "title": "TEST",
+  "timestamp": "2026-07-13T15:48:44.540107",
+  "statements": [
+    {
+      "statement": "[Claim date: April 3, 2020] Says fluid milk production limitations mean grocery stores are short on milk even as farmers are dumping it",
+      "source_text": "[Claim date: April 3, 2020] Says fluid milk production limitations mean grocery stores are short on milk even as farmers are dumping it",
+      "verdict": "half-true",
+      "confidence": 0.8,
+      "explanation": "The statement is partially accurate but oversimplifies the complex situation. While there are indeed production limitations and bottling issues affecting milk supply chains, these factors are not the sole reason for both shortages in grocery stores and surpluses leading to dumping by farmers. Other significant factors include a sudden loss of markets for cheese, butter, and other dairy products due to restaurant closures, as well as changes in demand patterns shifting from schools to retail.",
+      "key_evidence": [
+        "Production lines are shuttering, and they’re scrambling to suddenly mass produce jugs when they are used to mass producing the little cardboard boxes handed out at schools.",
+        "Experts say that a massive and sudden loss of markets — more than half the nation’s restaurants are closed, sales of cheese are down 70 percent, and some 44 percent of the nation’s cheese is sold through foodservice channels."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2020/apr/10/facebook-posts/are-bottling-limitations-liquid-milk-blame-milk-du/",
+        "https://www.jsonline.com/story/news/factcheck/2020/04/10/fact-check-coronavirus-farmers-dump-milk-demand-shift-bottling-limits/5128191002/",
+        "https://edition.cnn.com/2020/06/08/perspectives/cabot-dairy-farmers-pandemic/index.html",
+        "https://fee.org/articles/dairies-are-dumping-millions-of-gallons-of-milk-while-stores-are-rationing-it-due-to-the-coronavirus-what-s-going-on/",
+        "https://gizmodo.com/the-coronavirus-outbreak-is-making-dairy-farmers-dump-m-1842685019"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/virus-sours-business-for-already-reeling-dairy-industry-a931accc8e4be9e9381daf228c103499"
+      ]
+    }
+  ]
+}

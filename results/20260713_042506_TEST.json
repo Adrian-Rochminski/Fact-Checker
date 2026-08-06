@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: May 19, 2021] Black Lives Matter says it stands with Hamas terrorists in Israeli conflict.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T04:25:06.285325",
+  "statements": [
+    {
+      "statement": "[Claim date: May 19, 2021] Black Lives Matter says it stands with Hamas terrorists in Israeli conflict.",
+      "source_text": "[Claim date: May 19, 2021] Black Lives Matter says it stands with Hamas terrorists in Israeli conflict.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence shows that Black Lives Matter tweeted support for Palestinians in the ongoing conflict between Palestinians and Israelis in Israel and Gaza, not Hamas. Fox News reported an incorrect headline which was later corrected.",
+      "key_evidence": [
+        "Black Lives Matter tweeted support for Palestinians",
+        "Fox News updated their headline to reflect the correct information"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2021/may/20/viral-image/no-black-lives-matter-didnt-say-it-stands-hamas-te/",
+        "https://www.usatoday.com/story/news/factcheck/2021/05/23/fact-check-black-lives-matter-supports-palestinians-not-hamas/5206977001/",
+        "https://www.forbes.com/sites/jemimamcevoy/2021/05/19/heres-how-fox-news-spread-a-false-narrative-black-lives-matter-is-standing-with-hamas/",
+        "https://www.foxnews.com/politics/black-lives-matter-hamas-terrorists-israeli"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "url": "[Claim date: October 2, 2017] 90 percent of Americans \"support universal background checks\" for gun purchases.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T19:14:42.835026",
+  "statements": [
+    {
+      "statement": "[Claim date: October 2, 2017] 90 percent of Americans \"support universal background checks\" for gun purchases.",
+      "source_text": "[Claim date: October 2, 2017] 90 percent of Americans \"support universal background checks\" for gun purchases.",
+      "verdict": "mostly-true",
+      "confidence": 0.9,
+      "explanation": "The statement claims that 90 percent of Americans support universal background checks for gun purchases on October 2, 2017. While the PolitiFact article does not provide a specific poll result from that exact date, it cites recent polls showing strong support for background checks, with some reaching or exceeding 90 percent. For example, a June 2017 Washington University American Panel Survey found 94% support, and other polls showed between 84% to 89% support. Experts also noted that such high levels of support have been consistent over time.",
+      "key_evidence": [
+        "94% support in the latest national poll",
+        "support ranging from 84% to 89% in four other recent polls"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2017/oct/03/chris-abele/do-90-americans-support-background-checks-all-gun-/",
+        "https://www.salon.com/2018/04/11/shooting-survivor-david-hogg-starts-pro-background-check-campaign-targeted-at-paul-ryan/",
+        "https://www.theguardian.com/us-news/2022/may/25/why-cant-america-stop-mass-shootings-gun-control",
+        "https://www.bbc.com/news/world-us-canada-64939930"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/regional-us-8a01696b5fc34df299881053dbf1288e",
+        "https://apnews.com/article/7de47cfe73e1dd31c655695b1161367f",
+        "https://apnews.com/article/firearms-dealers-biden-background-checks-gun-violence-d53441dc0242c515b6b1478ab27a5dac"
+      ]
+    }
+  ]
+}

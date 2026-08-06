@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: June 4, 2012] Says PolitiFact \"listed Governor Scott Walker of Wisconsin as the Governor who told the most lies\" and \"our own 'untruthful' Governor Chris Christie made it into Politifact's top five of 'Lie - en Governors'.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T21:33:30.703959",
+  "statements": [
+    {
+      "statement": "[Claim date: June 4, 2012] Says PolitiFact \"listed Governor Scott Walker of Wisconsin as the Governor who told the most lies\" and \"our own 'untruthful' Governor Chris Christie made it into Politifact's top five of 'Lie - en Governors'.",
+      "source_text": "[Claim date: June 4, 2012] Says PolitiFact \"listed Governor Scott Walker of Wisconsin as the Governor who told the most lies\" and \"our own 'untruthful' Governor Chris Christie made it into Politifact's top five of 'Lie - en Governors'.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The statement is incorrect because PolitiFact never ranked governors by the number of lies they told or compiled such a list. The ranking mentioned in the statement was based on a blog post from Uppity Wisconsin, not PolitiFact. PolitiFact's methodology involves checking statements for accuracy and does not provide quantitative rankings of governors based on their overall truthfulness.",
+      "key_evidence": [
+        "PolitiFact never ranked governors by falsehoods",
+        "The ranking was based on a blog post from Uppity Wisconsin, not PolitiFact"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/jun/07/loretta-weinberg/loretta-weinberg-claims-politifact-listed-chris-ch/",
+        "https://api.politifact.com/factchecks/2012/jun/07/loretta-weinberg/loretta-weinberg-claims-politifact-listed-chris-ch/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

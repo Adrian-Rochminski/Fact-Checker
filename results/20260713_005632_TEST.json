@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: March 6, 2012] Tonight in Ohio, more people came out to vote for Barack Obama in an unopposed race than voted for (Mitt) Romney and (Rick) Santorum combined.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T00:56:32.962801",
+  "statements": [
+    {
+      "statement": "[Claim date: March 6, 2012] Tonight in Ohio, more people came out to vote for Barack Obama in an unopposed race than voted for (Mitt) Romney and (Rick) Santorum combined.",
+      "source_text": "[Claim date: March 6, 2012] Tonight in Ohio, more people came out to vote for Barack Obama in an unopposed race than voted for (Mitt) Romney and (Rick) Santorum combined.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence shows that Barack Obama received 547,588 votes in the Ohio Democratic primary, while Mitt Romney and Rick Santorum combined received 901,902 votes in the Republican primary. Therefore, more people did not come out to vote for Obama than for Romney and Santorum combined.",
+      "key_evidence": [
+        "Obama: 547,588 votes",
+        "Romney: 456,205 votes",
+        "Santorum: 445,697 votes"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/mar/07/david-axelrod/david-axelrod-says-barack-obama-won-more-ohio-vote/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

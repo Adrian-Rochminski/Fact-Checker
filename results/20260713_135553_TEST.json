@@ -1,0 +1,28 @@
+{
+  "url": "[Claim date: April 2, 2020] Says Nancy Pelosi \"made millions in coronavirus insider trading.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T13:55:53.102377",
+  "statements": [
+    {
+      "statement": "[Claim date: April 2, 2020] Says Nancy Pelosi \"made millions in coronavirus insider trading.",
+      "source_text": "[Claim date: April 2, 2020] Says Nancy Pelosi \"made millions in coronavirus insider trading.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence shows that Nancy Pelosi's husband made a paper gain of approximately $1.1 million from Amazon stock purchases made before the House members were briefed about the coronavirus outbreak. However, this gain is not actual profit as it has not been realized by selling the stocks. Additionally, there is no evidence to suggest that Nancy Pelosi received insider information regarding the coronavirus prior to January 29, when she was briefed.",
+      "key_evidence": [
+        "Paul Pelosi's stock purchase two weeks before House members were briefed about the coronavirus",
+        "The gain on Amazon investment is a paper profit of $1.1 million not realized until the stocks are sold"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2020/jun/30/facebook-posts/no-evidence-nancy-pelosi-made-millions-insider-cor/?src=ilaw",
+        "https://independentcitizen.com/pelosi-made-millions-in-coronavirus-insider-trading/",
+        "https://www.misbar.com/en/factcheck/2020/07/07/nancy-pelosi-did-not-make-millions-through-insider-trading-during-covid-19",
+        "https://gellerreport.com/2020/04/pelosi-corona-profiteering.html/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/fact-checking-9967221361",
+        "https://apnews.com/data-congress-created-virus-aid-then-reaped-the-benefits-7a5386e4cbca3a872561ef39378aa109"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "url": "[Claim date: July 7, 2008] I have a perfect voting record from organizations like the Veterans of Foreign Wars, the American Legion and all the other veterans service organizations.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T01:14:32.406138",
+  "statements": [
+    {
+      "statement": "[Claim date: July 7, 2008] I have a perfect voting record from organizations like the Veterans of Foreign Wars, the American Legion and all the other veterans service organizations.",
+      "source_text": "[Claim date: July 7, 2008] I have a perfect voting record from organizations like the Veterans of Foreign Wars, the American Legion and all the other veterans service organizations.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement claims a perfect voting record from various veterans service organizations. However, without any supporting evidence or documentation to verify this claim, it cannot be substantiated. Additionally, such a perfect record is highly unlikely given the diverse positions and issues that veterans' organizations may take on.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "url": "[Claim date: July 11, 2023] Police say thousands of people witnessed a \"demonic portal opening above White House.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T15:19:37.971747",
+  "statements": [
+    {
+      "statement": "[Claim date: July 11, 2023] Police say thousands of people witnessed a \"demonic portal opening above White House.",
+      "source_text": "[Claim date: July 11, 2023] Police say thousands of people witnessed a \"demonic portal opening above White House.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The claim is false as the Arlington County Police Department confirmed they did not receive any reports of a demonic portal opening above the White House.",
+      "key_evidence": [
+        "Arlington County Police Department spokesperson Ashley Savage said, 'We have not received any reports of that nature.'"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2023/jul/13/facebook-posts/police-didnt-say-that-thousands-of-people-witnesse/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: August 15, 2010] Obama's approval numbers 'are in the low 40s.'",
+  "title": "TEST",
+  "timestamp": "2026-07-13T15:10:58.205349",
+  "statements": [
+    {
+      "statement": "[Claim date: August 15, 2010] Obama's approval numbers 'are in the low 40s.'",
+      "source_text": "[Claim date: August 15, 2010] Obama's approval numbers 'are in the low 40s.'",
+      "verdict": "mostly-true",
+      "confidence": 0.9,
+      "explanation": "The evidence from USA Today and Fox News suggests that Obama's approval ratings were indeed in the low 40s on August 15, 2010. The USA Today/Gallup Poll indicated an approval rating of 41%, while other sources noted a range between 44% to 49%. These numbers align with the claim that his approval was 'in the low 40s.'",
+      "key_evidence": [
+        "USA Today/Gallup Poll: Obama's approval at 41%",
+        "Fox News/Rasmussen Reports: Obama's approval rating close to 49%"
+      ],
+      "web_sources": [
+        "https://hotair.com/ed-morrissey/2010/08/03/usa-today-poll-puts-obama-approval-at-41-n170815",
+        "https://www.inquisitr.com/president-obama-approval-rating-drops-to-all-time-low/",
+        "https://www.mediamatters.org/fox-news/foxs-straight-news-spins-polling-suggest-obama-unpopular"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

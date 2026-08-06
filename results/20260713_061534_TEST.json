@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: December 28, 2011] Our income, our GDP per capita, is almost 50 percent higher than (it is for) the average European.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T06:15:34.685720",
+  "statements": [
+    {
+      "statement": "[Claim date: December 28, 2011] Our income, our GDP per capita, is almost 50 percent higher than (it is for) the average European.",
+      "source_text": "[Claim date: December 28, 2011] Our income, our GDP per capita, is almost 50 percent higher than (it is for) the average European.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The statement that 'Our income, our GDP per capita, is almost 50 percent higher than (it is for) the average European' holds true when comparing U.S. GDP per capita to the EU's in 2010. However, there are qualifications and caveats worth noting, such as differences between the Euro Zone and the broader European Union, the inclusion or exclusion of countries like Norway and Switzerland, and the comparison with median income rather than GDP per capita.",
+      "key_evidence": [
+        "GDP per capita in the U.S. in 2010 was $41,976, compared to $27,533 for the European Union nations.",
+        "Using Euro Zone data, the U.S. level is just under 44 percent higher than the European average."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/jan/06/mitt-romney/mitt-romney-says-us-income-almost-50-percent-highe/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

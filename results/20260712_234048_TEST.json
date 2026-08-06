@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: December 4, 2021] By declining the vax, I am 100% safe from adverse reactions and 99.8% safe from COVID.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T23:40:48.532157",
+  "statements": [
+    {
+      "statement": "[Claim date: December 4, 2021] By declining the vax, I am 100% safe from adverse reactions and 99.8% safe from COVID.",
+      "source_text": "[Claim date: December 4, 2021] By declining the vax, I am 100% safe from adverse reactions and 99.8% safe from COVID.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The claim is misleading and conflates the global survival rate of COVID-19 with an individual's chance of survival. The statement that declining the vaccine makes one '100% safe from adverse reactions' is accurate, but it ignores the fact that serious adverse reactions are rare. However, the claim that one is '99.8% safe from COVID' is false because unvaccinated individuals have a higher risk of contracting and severe outcomes from the virus.",
+      "key_evidence": [
+        "unvaccinated people in the U.S. are six times more likely to test positive for the virus and have at least a 14 times greater risk of dying from COVID-19 compared with vaccinated people",
+        "The overall survival and fatality rate of COVID-19 in a given population should not be confused with an individual's chance of survival from the virus."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2022/jan/03/instagram-posts/no-declining-covid-19-vaccine-wont-make-you-998-sa/",
+        "https://api.politifact.com/factchecks/2022/jan/03/instagram-posts/no-declining-covid-19-vaccine-wont-make-you-998-sa/",
+        "https://www.tampabay.com/news/health/2022/01/04/no-declining-the-covid-19-vaccine-wont-make-you-998-safe-from-the-virus/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

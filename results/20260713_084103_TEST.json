@@ -1,0 +1,26 @@
+{
+  "url": "[Claim date: July 20, 2023] Florida \"decided middle school students will be taught that enslaved people benefited from slavery.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T08:41:03.910799",
+  "statements": [
+    {
+      "statement": "[Claim date: July 20, 2023] Florida \"decided middle school students will be taught that enslaved people benefited from slavery.",
+      "source_text": "[Claim date: July 20, 2023] Florida \"decided middle school students will be taught that enslaved people benefited from slavery.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The evidence shows that Florida's new middle school social studies standards include a requirement for students to learn about the skills developed by enslaved people which could be applied for their personal benefit. However, this does not mean that enslaved people benefited from slavery overall. The language is factually misleading and has been criticized by historians as offensive and inaccurate.",
+      "key_evidence": [
+        "Florida’s new middle school standards include a requirement that students learn 'how slaves developed skills which, in some instances, could be applied for their personal benefit.'",
+        "Historians have cast doubt on the lesson's educational value and called it factually misleading."
+      ],
+      "web_sources": [
+        "https://www.nbcnews.com/news/us-news/new-florida-standards-teach-black-people-benefited-slavery-taught-usef-rcna95418",
+        "https://www.politifact.com/factchecks/2023/jul/24/kamala-harris/do-Florida-school-standards-say-enslaved-people/",
+        "https://www.wusf.org/education/2023-07-27/politifact-fl-do-school-standards-say-enslaved-people-benefited-from-slavery-harris-said",
+        "https://www.wral.com/archive/20971401/",
+        "https://www.bbc.com/news/world-us-canada-66261072"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

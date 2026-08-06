@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: June 2, 2015] Most polls show foreign nations have lower regard for the U.S. now than they did before Obama's time.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T01:05:19.868636",
+  "statements": [
+    {
+      "statement": "[Claim date: June 2, 2015] Most polls show foreign nations have lower regard for the U.S. now than they did before Obama's time.",
+      "source_text": "[Claim date: June 2, 2015] Most polls show foreign nations have lower regard for the U.S. now than they did before Obama's time.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The evidence from multiple polls shows that the United States generally has a higher regard in foreign nations than it did at the end of George W. Bush's presidency. The BBC polling showed an improvement in U.S. influence, and Pew Research Center indicated that favorable ratings improved in 13 out of 19 countries surveyed. Gallup data also showed a median approval rating for the United States being higher than any other world power.",
+      "key_evidence": [
+        "BBC polling showed improvements from 2008 to 2014",
+        "Pew Research Center found that favorable ratings improved in 13 out of 19 countries surveyed",
+        "Gallup data indicated a median approval rating of 45% for the United States, higher than any other world power"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/jun/04/gretchen-carlson/gretchen-carlson-most-polls-show-world-has-lower-r/",
+        "https://www.foxnews.com/opinion/gretchens-take-president-obamas-take-on-his-legacy-does-it-all-add-up"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

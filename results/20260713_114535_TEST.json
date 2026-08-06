@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: June 19, 2018] Says he made \"a record investment in schools.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T11:45:35.815404",
+  "statements": [
+    {
+      "statement": "[Claim date: June 19, 2018] Says he made \"a record investment in schools.",
+      "source_text": "[Claim date: June 19, 2018] Says he made \"a record investment in schools.",
+      "verdict": "mostly-false",
+      "confidence": 0.8,
+      "explanation": "While McAuliffe did increase education funding significantly during his term, the claim that he made a 'record' investment in schools is misleading because it does not account for inflation and other factors. PolitiFact has fact-checked this claim multiple times and found it to be mostly false.",
+      "key_evidence": [
+        "McAuliffe's $6.5 billion and $6.8 billion budgets were the highest raw dollar amounts, but when adjusted for inflation, earlier years had higher investments.",
+        "PolitiFact reported that three state budgets between July 2006 and June 2009 spent more on education than McAuliffe did, when adjusted for inflation."
+      ],
+      "web_sources": [
+        "https://www.foxnews.com/politics/mcauliffe-record-education-investment-claim"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/24bc96d194b44deb984c82fa399632dc"
+      ]
+    }
+  ]
+}

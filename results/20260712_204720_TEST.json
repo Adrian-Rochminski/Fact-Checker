@@ -1,0 +1,27 @@
+{
+  "url": "[Claim date: January 19, 2019] One in three women is sexually assaulted on the dangerous journey north.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T20:47:20.954828",
+  "statements": [
+    {
+      "statement": "[Claim date: January 19, 2019] One in three women is sexually assaulted on the dangerous journey north.",
+      "source_text": "[Claim date: January 19, 2019] One in three women is sexually assaulted on the dangerous journey north.",
+      "verdict": "half-true",
+      "confidence": 0.8,
+      "explanation": "The statement 'One in three women is sexually assaulted on the dangerous journey north' is partially accurate but leaves out important details or takes things out of context, as indicated by PolitiFact's analysis of a 2017 Doctors Without Borders report which found that 31.4 percent of women had been sexually abused during their transit through Mexico. This figure is close to the 'one in three' claim, but it does not necessarily represent all women traveling north.",
+      "key_evidence": [
+        "A 2017 report from Doctors Without Borders said 31.4 percent of women had been sexually abused during their transit through Mexico.",
+        "Doctors Without Borders said its report provided a snapshot in time and was not necessarily representative of the entire migrant population traveling through Mexico."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2019/jan/25/donald-trump/trump-said-1-3-migrant-women-sexually-assaulted-jo/",
+        "https://www.breitbart.com/politics/2019/01/09/trump-one-in-three-women-sexually-assaulted-on-dangerous-trek-to-border/",
+        "https://twitter.com/washingtonpost/status/1092976682955390980"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/pandemics-violence-coronavirus-pandemic-covid-19-pandemic-united-nations-099cbc54689e2e127adf16aa04363b34",
+        "https://apnews.com/general-news-59aa506fe1ee470d914efd98ec35fc35"
+      ]
+    }
+  ]
+}

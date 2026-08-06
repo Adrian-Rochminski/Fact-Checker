@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: August 21, 2017] Says Aaron Rodgers \"is not the highest tax rate payer\" in Wisconsin, it's \"the single mom getting 24 grand in benefits with two kids who will lose 80 cents on the dollar if she goes and takes a job.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T04:02:00.814795",
+  "statements": [
+    {
+      "statement": "[Claim date: August 21, 2017] Says Aaron Rodgers \"is not the highest tax rate payer\" in Wisconsin, it's \"the single mom getting 24 grand in benefits with two kids who will lose 80 cents on the dollar if she goes and takes a job.",
+      "source_text": "[Claim date: August 21, 2017] Says Aaron Rodgers \"is not the highest tax rate payer\" in Wisconsin, it's \"the single mom getting 24 grand in benefits with two kids who will lose 80 cents on the dollar if she goes and takes a job.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is misleading because it incorrectly suggests that a single mother receiving benefits faces an 80% marginal tax rate when taking a job. While it's possible for such a person to face an 80% effective marginal tax rate due to the loss of benefits, this scenario is rare and not representative of most lower-income individuals. Aaron Rodgers' income places him in the highest tax brackets, meaning his actual tax rate is significantly higher than what the statement implies.",
+      "key_evidence": [
+        "Aaron Rodgers' base salary of $12.55 million puts him in the highest tax brackets",
+        "The scenario of a single mother facing an 80% marginal tax rate is rare and not common"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2017/sep/01/paul-ryan/paul-ryan-says-single-mom-who-takes-job-not-packer/",
+        "https://www.politifact.com/article/2017/oct/03/high-five-corporate-taxes-aaron-rodgers-taxes-and-/",
+        "https://www.yahoo.com/entertainment/catholic-nun-schooled-paul-ryan-154206570.html",
+        "https://itep.org/inaccuracies-pile-up-during-speaker-ryans-town-hall-meeting/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

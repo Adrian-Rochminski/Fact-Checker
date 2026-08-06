@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: December 27, 2015] Guantanamo has \"never been a key component of ISIS or al-Qaida propaganda.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T21:45:36.570078",
+  "statements": [
+    {
+      "statement": "[Claim date: December 27, 2015] Guantanamo has \"never been a key component of ISIS or al-Qaida propaganda.",
+      "source_text": "[Claim date: December 27, 2015] Guantanamo has \"never been a key component of ISIS or al-Qaida propaganda.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The statement is accurate in the sense that Guantanamo has not been a key component of ISIS or al-Qaida propaganda. However, it does not fully capture the complexity of the issue. While Guantanamo is rarely mentioned as a primary grievance, it can still be used by recruiters as a wedge issue to approach less radicalized individuals.",
+      "key_evidence": [
+        "Experts found that Guantanamo is rarely mentioned in terrorist propaganda compared to other grievances against the United States.",
+        "ISIS' monthly magazine Dabiq had only four mentions of Guantanamo out of over 700 pages, and none were in a recruitment context."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/dec/30/stephen-hayes/guantanamo-key-component-terrorist-propaganda/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: March 27, 2023] Abortion pills are dangerous and \"1 in 5 women will suffer a complication.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T13:44:28.515559",
+  "statements": [
+    {
+      "statement": "[Claim date: March 27, 2023] Abortion pills are dangerous and \"1 in 5 women will suffer a complication.",
+      "source_text": "[Claim date: March 27, 2023] Abortion pills are dangerous and \"1 in 5 women will suffer a complication.",
+      "verdict": "false",
+      "confidence": 0.8,
+      "explanation": "The claim that '1 in 5 women will suffer a complication' is an overgeneralization and not supported by evidence. Studies have shown that the risk of serious complications from using abortion pills is much lower, with estimates ranging from less than 1% to about 2-3% depending on the study and circumstances.",
+      "key_evidence": [
+        "Studies show the risk of serious complications ranges from <1% to ~2-3%",
+        "The '1 in 5' statistic is not supported by any credible research or data"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

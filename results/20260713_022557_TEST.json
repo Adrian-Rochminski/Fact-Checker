@@ -1,0 +1,26 @@
+{
+  "url": "[Claim date: May 16, 2011] On taxes, President Barack Obama wants to raise \"the top rate to 44.8 percent.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T02:25:57.059409",
+  "statements": [
+    {
+      "statement": "[Claim date: May 16, 2011] On taxes, President Barack Obama wants to raise \"the top rate to 44.8 percent.",
+      "source_text": "[Claim date: May 16, 2011] On taxes, President Barack Obama wants to raise \"the top rate to 44.8 percent.",
+      "verdict": "mostly-false",
+      "confidence": 0.8,
+      "explanation": "The claim that President Barack Obama wants to raise the top tax rate to 44.8 percent is mostly false. While it's true that various factors, including the reinstatement of certain provisions like PEP/Pease and the Medicare tax increase, would push the effective marginal tax rate for high-income earners higher than the current 35%, Obama’s primary proposal was to reinstate the pre-2001 tax rates, which would have raised the top marginal income tax rate from 35% to 39.6%. The figure of 44.8% is a combination of various tax components and not solely due to any single policy proposed by Obama.",
+      "key_evidence": [
+        "The most widely discussed Obama tax proposal is to reinstate marginal income tax rates that were in effect for the wealthiest taxpayers before approval of the 2001 and 2003 tax cuts, raising the top rate from 35% to 39.6%",
+        "Paul Ryan’s calculations include various factors such as PEP/Pease provisions and Medicare taxes which contribute to the final figure but are not solely due to Obama's proposals"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/may/18/paul-ryan/paul-ryan-says-barack-obama-wants-top-tax-rate-448/",
+        "https://www.voanews.com/a/obama-romney-widely-differ-on-domestic-issues/1537172.html",
+        "https://www.mediamatters.org/associated-press/without-refuting-it-ap-bloomberg-report-palin-accusation-obama-wants-raise-taxes",
+        "https://apnews.com/united-states-government-general-news-08c333c19d53431d9a19c5059023ee7a",
+        "https://apnews.com/general-news-united-states-government-cb6517cd1b9b41a5967d987ad037a769"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

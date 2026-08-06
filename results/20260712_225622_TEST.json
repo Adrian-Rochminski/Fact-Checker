@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: November 6, 2013] A million people … could get health insurance right away\" if Texas expanded Medicaid under Obamacare.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T22:56:22.579480",
+  "statements": [
+    {
+      "statement": "[Claim date: November 6, 2013] A million people … could get health insurance right away\" if Texas expanded Medicaid under Obamacare.",
+      "source_text": "[Claim date: November 6, 2013] A million people … could get health insurance right away\" if Texas expanded Medicaid under Obamacare.",
+      "verdict": "mostly-true",
+      "confidence": 0.9,
+      "explanation": "President Obama's statement that 'a million people… could get health insurance right away' if Texas expanded Medicaid under Obamacare is mostly true based on the evidence provided. While the exact number of people who would become eligible for Medicaid immediately was estimated to be around 1.4 million, which slightly exceeds one million, this figure aligns closely with Obama's claim and supports his argument that many Texans could benefit from Medicaid expansion.",
+      "key_evidence": [
+        "More than a million Texans would become Medicaid-eligible under Obamacare expansion",
+        "Across this state, you've got a million people -- because this is a big state -- a million people, citizens, who don’t have health insurance that could get health insurance right away if the state of Texas decided to take advantage of it"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2013/nov/08/barack-obama/more-million-texans-would-become-medicaid-eligible/",
+        "https://www.dallasnews.com/news/politics/2013/11/06/obama-arrives-in-dallas-to-make-the-case-for-obamacare/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

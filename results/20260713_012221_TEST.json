@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: December 2, 2014] Fluoride in the water, that was originally done by the Nazis!",
+  "title": "TEST",
+  "timestamp": "2026-07-13T01:22:21.969599",
+  "statements": [
+    {
+      "statement": "[Claim date: December 2, 2014] Fluoride in the water, that was originally done by the Nazis!",
+      "source_text": "[Claim date: December 2, 2014] Fluoride in the water, that was originally done by the Nazis!",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "There is no historical evidence to support the claim that the Nazis introduced fluoride into water supplies as a means of population control or any other purpose. Fluoridation of drinking water for dental health benefits was first implemented in the United States in the 1940s, long after World War II and the Nazi regime.",
+      "key_evidence": [
+        "Fluoridation of drinking water began in the U.S. in the 1940s",
+        "The Nazi regime ended in 1945"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

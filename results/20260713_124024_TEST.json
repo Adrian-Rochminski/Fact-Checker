@@ -1,0 +1,21 @@
+{
+  "url": "[Claim date: May 10, 2007] New Mexico moved \"up to\" sixth in the nation in job growth.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T12:40:24.981902",
+  "statements": [
+    {
+      "statement": "[Claim date: May 10, 2007] New Mexico moved \"up to\" sixth in the nation in job growth.",
+      "source_text": "[Claim date: May 10, 2007] New Mexico moved \"up to\" sixth in the nation in job growth.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is misleading because New Mexico was already ranked 6th in job growth before Bill Richardson took office as governor. The claim that the state 'moved up to' sixth in job growth is not accurate.",
+      "key_evidence": [
+        "In fact, the state already ranked 6th for the 12-month period before he took office."
+      ],
+      "web_sources": [
+        "https://www.factcheck.org/2007/08/richardsons-job-boast/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

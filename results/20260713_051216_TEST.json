@@ -1,0 +1,27 @@
+{
+  "url": "[Claim date: January 25, 2013] Says since Australia passed tough gun laws, \"homicides by firearm have declined almost 60 percent.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T05:12:16.338083",
+  "statements": [
+    {
+      "statement": "[Claim date: January 25, 2013] Says since Australia passed tough gun laws, \"homicides by firearm have declined almost 60 percent.",
+      "source_text": "[Claim date: January 25, 2013] Says since Australia passed tough gun laws, \"homicides by firearm have declined almost 60 percent.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The evidence shows that firearm homicides in Australia did decline significantly after the implementation of tough gun laws in 1996, with a decrease of approximately 56.5% by 2012 according to statistics compiled by Philip Alpers. However, the exact cause and effect relationship is debated among scholars, as some studies suggest that other factors might have contributed to this decline.",
+      "key_evidence": [
+        "The number of gun homicides fell from 69 in 1996 (excluding the 35 victims of the mass shooting prompting the laws) to 30 in 2012.",
+        "A study by Andrew Leigh and Christine Neill found that firearm homicides dropped 59% in the decade after the gun laws."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2013/jan/31/stephen-king/stephen-king-says-australia-cracked-down-guns-homi/",
+        "https://www.ibtimes.co.uk/how-many-have-die-before-america-will-give-these-deadly-toys-1572334",
+        "https://www.theguardian.com/books/2013/feb/01/stephen-king-pulled-book-gun-controls",
+        "https://web.archive.org/web/20170226055118/https://www.theguardian.com/books/2013/feb/01/stephen-king-pulled-book-gun-controls"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/australia-mass-shootings-timeline-ec4e4bc618d587caec42741fbd93fdde"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: April 29, 2008] Every family health insurance policy has \"a $900 hidden tax\" to subsidize health care costs of the uninsured.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T17:45:20.091819",
+  "statements": [
+    {
+      "statement": "[Claim date: April 29, 2008] Every family health insurance policy has \"a $900 hidden tax\" to subsidize health care costs of the uninsured.",
+      "source_text": "[Claim date: April 29, 2008] Every family health insurance policy has \"a $900 hidden tax\" to subsidize health care costs of the uninsured.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is an exaggeration and not accurate. While there are mechanisms in the U.S. healthcare system that involve subsidies for the uninsured, such as through taxes like the individual mandate penalty under the Affordable Care Act (ACA), no specific $900 'hidden tax' per family health insurance policy exists. The ACA did introduce a fee on individuals who did not have health insurance, but it was not a hidden tax of this magnitude and applied to individuals rather than being directly tied to family health insurance policies.",
+      "key_evidence": [
+        "No specific $900 'hidden tax' for family health insurance policies",
+        "ACA individual mandate penalty"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

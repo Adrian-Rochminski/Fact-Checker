@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: December 14, 2017] On taxes, \"if you go back and look 50 years ago, individuals paid about 7 percent of the total and corporations paid 5 percent. Fast forward 50 years: individuals still 7 percent, corporations (are) down to 2 percent.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T08:51:58.086915",
+  "statements": [
+    {
+      "statement": "[Claim date: December 14, 2017] On taxes, \"if you go back and look 50 years ago, individuals paid about 7 percent of the total and corporations paid 5 percent. Fast forward 50 years: individuals still 7 percent, corporations (are) down to 2 percent.",
+      "source_text": "[Claim date: December 14, 2017] On taxes, \"if you go back and look 50 years ago, individuals paid about 7 percent of the total and corporations paid 5 percent. Fast forward 50 years: individuals still 7 percent, corporations (are) down to 2 percent.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is incorrect because the data does not support the claim that corporations paid 5% in taxes 50 years ago and are now down to 2%. According to historical tax data, individual income tax rates have fluctuated significantly over time, but there is no consistent evidence supporting these specific percentages. Corporate tax rates have also varied widely, with different countries having different rates at different times.",
+      "key_evidence": [
+        "Tax Foundation data shows that the top marginal corporate tax rate was around 52% in 1960s and has since decreased to about 35% by 2017",
+        "U.S. Census Bureau reports indicate that individual income taxes as a percentage of GDP have varied but do not support the claim of consistent 7% for individuals over the past 50 years"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

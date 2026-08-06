@@ -1,0 +1,29 @@
+{
+  "url": "[Claim date: May 19, 2017] Last year was one of the deadliest years ever for law enforcement officers.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T19:30:25.224864",
+  "statements": [
+    {
+      "statement": "[Claim date: May 19, 2017] Last year was one of the deadliest years ever for law enforcement officers.",
+      "source_text": "[Claim date: May 19, 2017] Last year was one of the deadliest years ever for law enforcement officers.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The claim that 'Last year was one of the deadliest years ever for law enforcement officers' is false based on evidence from PolitiFact which states that in fact, 2016 saw a below-average number and rate of officer deaths compared to the last half-century. The statement made by Sen. Thom Tillis about 2016 being one of the deadliest years was also rated as False.",
+      "key_evidence": [
+        "2016 saw a below-average number and rate of officer deaths",
+        "Sen. Thom Tillis's claim was rated False"
+      ],
+      "web_sources": [
+        "https://www.concordmonitor.com/2017/05/26/tillis-claim-about-deadliest-year-for-police-is-false-10308969/",
+        "https://www.police1.com/police-heroes/articles/2021-was-deadliest-year-ever-for-law-enforcement-report-says-wr5dvlfEfKdITiJS/",
+        "https://www.theguardian.com/us-news/2024/jan/08/2023-us-police-violence-increase-record-deadliest-year-decade",
+        "https://www.theguardian.com/us-news/2023/jan/06/us-police-killings-record-number-2022",
+        "https://apnews.com/1ecd96c6125474acf6ee551bf71075d0"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/5cb57f9f55a14136a28456775b0c2855",
+        "https://apnews.com/1ecd96c6125474acf6ee551bf71075d0"
+      ]
+    }
+  ]
+}

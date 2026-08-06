@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: September 12, 2012] Says he \"will protect your guaranteed benefits\" in Medicare while \"Mitt Romney would take away Medicare as guaranteed benefits.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T15:37:24.911575",
+  "statements": [
+    {
+      "statement": "[Claim date: September 12, 2012] Says he \"will protect your guaranteed benefits\" in Medicare while \"Mitt Romney would take away Medicare as guaranteed benefits.",
+      "source_text": "[Claim date: September 12, 2012] Says he \"will protect your guaranteed benefits\" in Medicare while \"Mitt Romney would take away Medicare as guaranteed benefits.",
+      "verdict": "half-true",
+      "confidence": 0.8,
+      "explanation": "The statement accurately reflects the Obama campaign's position that he would protect Medicare benefits while suggesting Romney would alter them. However, it oversimplifies the complexity of Medicare guarantees and potential changes.",
+      "key_evidence": [
+        "Obama argues that 'guaranteed benefits' refers to all the benefits that Medicare is required to cover.",
+        "Romney’s plan involves a shift towards a defined-contribution model with voucher-like credits."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/sep/17/barack-obama/barack-obama-right-guaranteed-benefits-under-medic/",
+        "https://www.cbsnews.com/news/obama-romney-run-misleading-medicare-ads/",
+        "https://github.com/nishitpatel01/Fake_News_Detection/blob/master/liar_dataset/valid.tsv",
+        "https://in-the-name-of-the-law.blogspot.com/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

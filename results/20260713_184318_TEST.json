@@ -1,0 +1,26 @@
+{
+  "url": "[Claim date: June 29, 2015] Muslims \"attempted to establish the first Islamic Sharia court inside the United States in the town of Irving, Texas.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T18:43:18.656714",
+  "statements": [
+    {
+      "statement": "[Claim date: June 29, 2015] Muslims \"attempted to establish the first Islamic Sharia court inside the United States in the town of Irving, Texas.",
+      "source_text": "[Claim date: June 29, 2015] Muslims \"attempted to establish the first Islamic Sharia court inside the United States in the town of Irving, Texas.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The statement is accurate in that Muslims attempted to establish a Sharia court-like entity in Irving, Texas. However, it's important to note that the court was not a formal, legally recognized court with all the powers implied by the term 'Sharia court.' The court operated as an arbitration service for non-binding decisions on matters such as business disputes and religious divorces.",
+      "key_evidence": [
+        "The Islamic Tribunal operates in the Dallas-Fort Worth Metroplex, independent of the mosques.",
+        "Its rulings are nonbinding. Moujahed Bakhach, described as one of the tribunal judges, said generally that state and federal laws would always take precedent."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/jul/16/chain-email/chain-email-muslims-tried-open-nations-first-shari/",
+        "https://www.politifact.com/article/2015/jul/17/sharia-court-irving-texas-negative/",
+        "https://www.statesman.com/story/news/2016/09/23/politifact-shariah-court-in-north-texas-thats-not-so/10033425007/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/9e324b996d734dd3826e6b1380493d17"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: October 7, 2008] Senator McCain has been talking tough about earmarks, and that's good, but earmarks account for about $18-billion of our budget.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T11:57:49.737956",
+  "statements": [
+    {
+      "statement": "[Claim date: October 7, 2008] Senator McCain has been talking tough about earmarks, and that's good, but earmarks account for about $18-billion of our budget.",
+      "source_text": "[Claim date: October 7, 2008] Senator McCain has been talking tough about earmarks, and that's good, but earmarks account for about $18-billion of our budget.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement claims that earmarks account for about $18 billion of the budget, but the evidence shows that earmarks are a small percentage of discretionary spending and only accounted for around $16 billion at the time. Additionally, the claim does not accurately reflect the overall federal budget which is much larger.",
+      "key_evidence": [
+        "earmarks are a small percentage of what's called the discretionary budget",
+        "earmark totals have gone down dramatically the past two years"
+      ],
+      "web_sources": [
+        "https://www.cnn.com/2008/POLITICS/09/10/earmark.check/index.html",
+        "https://www.salon.com/2008/10/08/earmarks_2/",
+        "https://www.npr.org/sections/vox-politics/2008/10/earmarks.html"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

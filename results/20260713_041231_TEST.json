@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: October 21, 2021] Indiana State Police offers to hire Chicago officers who REFUSE TO COMPLY with vax mandate.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T04:12:31.975454",
+  "statements": [
+    {
+      "statement": "[Claim date: October 21, 2021] Indiana State Police offers to hire Chicago officers who REFUSE TO COMPLY with vax mandate.",
+      "source_text": "[Claim date: October 21, 2021] Indiana State Police offers to hire Chicago officers who REFUSE TO COMPLY with vax mandate.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The Indiana State Police has not offered to hire Chicago officers who refuse to comply with the vaccination mandate. According to the Indiana State Police, they are taking applications from anyone interested in joining the force but are not 'outright hiring' any Chicago officers directly. The claim is based on a misleading social media post and tweet by Chuck Callesto.",
+      "key_evidence": [
+        "Indiana State Police spokesman stated that they are not outright hiring any Chicago officers",
+        "Capt. Ronald Galaviz, chief public information officer for the Indiana State Police, confirmed there was no blanket hiring offer to unvaccinated Chicago officers"
+      ],
+      "web_sources": [
+        "https://www.yahoo.com/news/fact-check-false-claim-indiana-151605494.html",
+        "https://www.politifact.com/factchecks/2021/oct/28/viral-image/chicago-police-invited-apply-indiana-state-police-/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

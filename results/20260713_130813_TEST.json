@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: February 22, 2011] We have over 25 million people who live in Texas and less than 2 percent of them have\" concealed handgun licenses.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T13:08:13.589837",
+  "statements": [
+    {
+      "statement": "[Claim date: February 22, 2011] We have over 25 million people who live in Texas and less than 2 percent of them have\" concealed handgun licenses.",
+      "source_text": "[Claim date: February 22, 2011] We have over 25 million people who live in Texas and less than 2 percent of them have\" concealed handgun licenses.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "According to the latest available data from the Texas Department of Public Safety, as of February 2011, there were approximately 3.6 million concealed handgun licenses (CHL) issued in Texas. Given a population estimate of around 24.87 million people in Texas at that time, less than 15% of the population held a CHL, which contradicts the claim that only less than 2 percent had them.",
+      "key_evidence": [
+        "Population of Texas (2011) - approximately 24.87 million",
+        "Concealed Handgun Licenses issued in Texas (2011) - approximately 3.6 million"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

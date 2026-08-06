@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: October 23, 2008] The McCain campaign is roughly in the position where Vice President Gore was running against President Bush one week before the election of 2000.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T22:22:37.785143",
+  "statements": [
+    {
+      "statement": "[Claim date: October 23, 2008] The McCain campaign is roughly in the position where Vice President Gore was running against President Bush one week before the election of 2000.",
+      "source_text": "[Claim date: October 23, 2008] The McCain campaign is roughly in the position where Vice President Gore was running against President Bush one week before the election of 2000.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence from PolitiFact shows that McCain's campaign was further behind in the polls compared to where Vice President Gore was running against President Bush one week before the election of 2000. Specifically, McCain was down by about twice the deficit that Gore faced.",
+      "key_evidence": [
+        "McCain's deficit is more than double Gore's",
+        "averages from multiple polling sites show McCain trailing significantly more than Gore"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2008/dec/03/john-mccain/mccain-is-further-back-than-gore-was/",
+        "https://api.politifact.com/factchecks/2008/dec/03/john-mccain/mccain-is-further-back-than-gore-was/",
+        "https://observer.com/2008/10/memo-to-steve-schmidt-mccain-is-not-where-gore-was/",
+        "https://apnews.com/general-news-united-states-congress-2cc8578874f140f9a55a564126bab09f"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

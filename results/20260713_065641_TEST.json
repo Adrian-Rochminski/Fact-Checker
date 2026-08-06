@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: January 31, 2008] George Bush sent people to war without body armor.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T06:56:41.744410",
+  "statements": [
+    {
+      "statement": "[Claim date: January 31, 2008] George Bush sent people to war without body armor.",
+      "source_text": "[Claim date: January 31, 2008] George Bush sent people to war without body armor.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The statement is accurate in that the Bush administration faced criticism for not providing body armor to all soldiers at the beginning of the Iraq War. However, it's important to note that by and large, everyone eventually got body armor, and the issue became more about whether the military was using the right kind of body armor rather than a complete failure to provide any protection.",
+      "key_evidence": [
+        "Army Gen. Richard A. Cody decided to stop buying bulletproof vests after determining some soldiers could do without them.",
+        "It took 167 days to start getting those vests to soldiers due to production and paperwork delays.",
+        "Many soldiers bought their own body armor despite assurances from the military."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2008/feb/04/hillary-clinton/50000-started-war-without-body-armor/",
+        "https://api.politifact.com/factchecks/2008/feb/04/hillary-clinton/50000-started-war-without-body-armor/",
+        "https://apnews.com/article/iraq-invasion-war-timeline-saddam-hussein-50828061c98e410063753045179bdcfb"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

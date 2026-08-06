@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: January 31, 2013] When the Affordable Care Act was signed, 17 million American children\" had a pre-existing condition and were \"uninsurable.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T02:36:13.708814",
+  "statements": [
+    {
+      "statement": "[Claim date: January 31, 2013] When the Affordable Care Act was signed, 17 million American children\" had a pre-existing condition and were \"uninsurable.",
+      "source_text": "[Claim date: January 31, 2013] When the Affordable Care Act was signed, 17 million American children\" had a pre-existing condition and were \"uninsurable.",
+      "verdict": "mostly-false",
+      "confidence": 0.7,
+      "explanation": "The statement exaggerates the number of uninsured children with pre-existing conditions at the time the Affordable Care Act was signed. According to PolitiFact, while it's possible that up to 17 million children have a pre-existing condition, only a fraction of them were actually uninsured due to their condition. The analysis suggests that between 4 million and 17 million children have some type of pre-existing condition, but the number of children who could not be insured because of these conditions is significantly lower.",
+      "key_evidence": [
+        "up to 17 million children have a pre-existing health condition",
+        "only a fraction of children with a pre-existing condition didn’t have insurance because of that condition"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2013/feb/11/tammy-baldwin/sen-tammy-baldwin-says-obamacare-17-million-kids-h/",
+        "https://www.politifact.com/article/2013/sep/30/testing-obamacare-truth-o-meter/",
+        "https://www.politifact.com/factchecks/list/?category=&ruling=false&speaker=tammy-baldwin"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

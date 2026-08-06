@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: September 25, 2012] Says \"Portland has higher standards than feds on allowed police use of force.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T16:44:04.808210",
+  "statements": [
+    {
+      "statement": "[Claim date: September 25, 2012] Says \"Portland has higher standards than feds on allowed police use of force.",
+      "source_text": "[Claim date: September 25, 2012] Says \"Portland has higher standards than feds on allowed police use of force.",
+      "verdict": "mostly-true",
+      "confidence": 0.85,
+      "explanation": "The statement is accurate in the context that Portland's policy on use of force includes additional aspirational goals that go beyond the federal standard. However, it may not always be interpreted as strictly applied in practice.",
+      "key_evidence": [
+        "Portland Police Policy 1010.20",
+        "Mayor Sam Adams' Twitter statement"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/oct/05/sam-adams/are-portlands-use-force-standards-stricter-federal/",
+        "https://api.politifact.com/factchecks/2012/oct/05/sam-adams/are-portlands-use-force-standards-stricter-federal/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: January 20, 2021] Says a video shows Joe Biden boasted in 2006 \"about voting for '700 miles of fence'\" and \"talking about immigration in some entirely different ways than he does today.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T16:23:08.285007",
+  "statements": [
+    {
+      "statement": "[Claim date: January 20, 2021] Says a video shows Joe Biden boasted in 2006 \"about voting for '700 miles of fence'\" and \"talking about immigration in some entirely different ways than he does today.",
+      "source_text": "[Claim date: January 20, 2021] Says a video shows Joe Biden boasted in 2006 \"about voting for '700 miles of fence'\" and \"talking about immigration in some entirely different ways than he does today.",
+      "verdict": "half-true",
+      "confidence": 0.8,
+      "explanation": "The statement is partially accurate but leaves out important details. Biden did vote for the Secure Fence Act of 2006 and did mention building a fence to address drug trafficking, which was aimed at reducing illegal immigration. However, he also supported other measures to combat illegal immigration that align with his current stance.",
+      "key_evidence": [
+        "Biden voted for the Secure Fence Act of 2006",
+        "Biden mentioned voting for 700 miles of fence mainly to fight drug trafficking"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2021/jan/26/facebook-posts/biden-did-back-long-border-fence-2006-comparison-2/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

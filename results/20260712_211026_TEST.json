@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: October 24, 2018] We know dangerous criminals can slip through immigration at airports just like ours. Yet Joe Donnelly stood right here with the radical left against all efforts to secure our most vulnerable entry points.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T21:10:26.480738",
+  "statements": [
+    {
+      "statement": "[Claim date: October 24, 2018] We know dangerous criminals can slip through immigration at airports just like ours. Yet Joe Donnelly stood right here with the radical left against all efforts to secure our most vulnerable entry points.",
+      "source_text": "[Claim date: October 24, 2018] We know dangerous criminals can slip through immigration at airports just like ours. Yet Joe Donnelly stood right here with the radical left against all efforts to secure our most vulnerable entry points.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is misleading as it implies that Joe Donnelly voted to grant amnesty to dangerous criminals, which is not accurate. The evidence shows that while Donnelly did vote for the 2013 Border Security, Economic Opportunity, and Immigration Modernization Act, he opposed granting amnesty to criminals. Specifically, he supported the bill because it increased border security and focused on identifying and deporting hardened criminals, including those with misdemeanor offenses like drunk driving and domestic violence.",
+      "key_evidence": [
+        "Donnelly voted in favor of the 2013 Border Security, Economic Opportunity, and Immigration Modernization Act.",
+        "Donnelly stated he opposed amnesty for criminals and supported the bill because it increased border security."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2018/sep/12/one-nation-pac/immigration-joe-donnelly-amnesty-criminals-indiana/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

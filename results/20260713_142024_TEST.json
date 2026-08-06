@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: October 20, 2022] They were \"never my comments\" that a woman can't get pregnant from rape.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T14:20:24.605300",
+  "statements": [
+    {
+      "statement": "[Claim date: October 20, 2022] They were \"never my comments\" that a woman can't get pregnant from rape.",
+      "source_text": "[Claim date: October 20, 2022] They were \"never my comments\" that a woman can't get pregnant from rape.",
+      "verdict": "half-true",
+      "confidence": 0.8,
+      "explanation": "Congressional candidate Yesli Vega denied making the specific statement that a woman can't get pregnant from rape, but she did suggest that women might be less likely to get pregnant from being raped due to the circumstances involved. This claim has been disproven by research and medical experts.",
+      "key_evidence": [
+        "Vega denied making the specific statement",
+        "Vega suggested women might be less likely to get pregnant from rape"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2022/nov/04/yesli-vega/vega-downplays-her-comments-disassociating-rape-an/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

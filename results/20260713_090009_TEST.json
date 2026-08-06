@@ -1,0 +1,19 @@
+{
+  "url": "[Claim date: February 17, 2011] The American people have endured 21 consecutive months of 9% or higher unemployment [and] 2.6 million jobs have been lost,\" since the stimulus bill was signed.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T09:00:09.079026",
+  "statements": [
+    {
+      "statement": "[Claim date: February 17, 2011] The American people have endured 21 consecutive months of 9% or higher unemployment [and] 2.6 million jobs have been lost,\" since the stimulus bill was signed.",
+      "source_text": "[Claim date: February 17, 2011] The American people have endured 21 consecutive months of 9% or higher unemployment [and] 2.6 million jobs have been lost,\" since the stimulus bill was signed.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is false because the unemployment rate did not remain at 9% or higher for 21 consecutive months after the stimulus bill was signed on February 17, 2009. According to data from the Bureau of Labor Statistics (BLS), while the unemployment rate was indeed above 9% in several months following the signing of the stimulus bill, it dropped below 9% by April 2010 and continued to fluctuate below that level for most of the period mentioned.",
+      "key_evidence": [
+        "Unemployment rate data from Bureau of Labor Statistics (BLS)"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: April 14, 2011] Hackers broke into Virginia's prescription-drug database (and) ... obtained more than 8.2 million patient records and a total of nearly 36 million prescriptions.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T11:26:16.182763",
+  "statements": [
+    {
+      "statement": "[Claim date: April 14, 2011] Hackers broke into Virginia's prescription-drug database (and) ... obtained more than 8.2 million patient records and a total of nearly 36 million prescriptions.",
+      "source_text": "[Claim date: April 14, 2011] Hackers broke into Virginia's prescription-drug database (and) ... obtained more than 8.2 million patient records and a total of nearly 36 million prescriptions.",
+      "verdict": "mostly-true",
+      "confidence": 0.9,
+      "explanation": "The statement is accurate in that hackers did break into Virginia's prescription-drug database and claimed to have obtained more than 8.2 million patient records and nearly 36 million prescriptions. However, it is unclear whether the hackers actually accessed these records or if they fabricated this information.",
+      "key_evidence": [
+        "Hackers broke into Virginia’s prescription-drug database.",
+        "They obtained more than 8.2 million patient records and a total of nearly 36 million prescriptions."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/apr/18/rick-scott/rick-scott-cites-virginia-drug-database-failure-co/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: May 12, 2011] Because Gov. Chris Christie vetoed a 30-bill job creation package, \"New Jersey ranks 50th in the nation in job creation.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T10:34:17.485412",
+  "statements": [
+    {
+      "statement": "[Claim date: May 12, 2011] Because Gov. Chris Christie vetoed a 30-bill job creation package, \"New Jersey ranks 50th in the nation in job creation.",
+      "source_text": "[Claim date: May 12, 2011] Because Gov. Chris Christie vetoed a 30-bill job creation package, \"New Jersey ranks 50th in the nation in job creation.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The claim is false because the job growth rankings cited by Assemblyman Lou Greenwald are based on data from December 2009 to December 2010, which does not reflect the impact of Governor Chris Christie's vetoes in February and March 2011. Additionally, more recent data shows New Jersey ranking 49th for job growth from March 2010 to March 2011.",
+      "key_evidence": [
+        "Christie vetoed a total of 18 bills out of 31 by the time Greenwald made his statement in May 2011, and signed one of them after his statement.",
+        "The job growth rankings cited are based on data from December 2009 to December 2010, which predates Christie's vetoes.",
+        "More recent data shows New Jersey ranking 49th for job growth from March 2010 to March 2011."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/jun/12/lou-greenwald/assemblyman-lou-greenwald-says-gov-chris-christies/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

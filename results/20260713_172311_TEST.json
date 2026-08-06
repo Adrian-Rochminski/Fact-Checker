@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: July 28, 2010] Exporters are using a federal loophole to \"deceptively sell products made from cat and dog fur\" to U.S. consumers.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T17:23:11.344210",
+  "statements": [
+    {
+      "statement": "[Claim date: July 28, 2010] Exporters are using a federal loophole to \"deceptively sell products made from cat and dog fur\" to U.S. consumers.",
+      "source_text": "[Claim date: July 28, 2010] Exporters are using a federal loophole to \"deceptively sell products made from cat and dog fur\" to U.S. consumers.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The statement is partially accurate as it mentions that some cat and dog fur does enter the U.S., particularly from China, but it oversimplifies the issue by suggesting a widespread federal loophole for deceptive sales. The evidence shows that there are indeed concerns about undeclared cat and dog fur in the market, and legislation has been proposed to address this issue.",
+      "key_evidence": [
+        "some dog and cat fur still comes undetected into the U.S., particularly from China",
+        "about one in eight fur garments falls below the labeling standard"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2010/aug/11/hank-johnson/congressman-jumps-fur-flap/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

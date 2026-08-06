@@ -1,0 +1,27 @@
+{
+  "url": "[Claim date: November 7, 2018] This election marks the largest Senate gains for a president's party in a first midterm election since at least President Kennedy's in 1962.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T09:26:27.825450",
+  "statements": [
+    {
+      "statement": "[Claim date: November 7, 2018] This election marks the largest Senate gains for a president's party in a first midterm election since at least President Kennedy's in 1962.",
+      "source_text": "[Claim date: November 7, 2018] This election marks the largest Senate gains for a president's party in a first midterm election since at least President Kennedy's in 1962.",
+      "verdict": "half-true",
+      "confidence": 0.8,
+      "explanation": "The statement is partially accurate as it correctly identifies that the Republican gains in the Senate during the 2018 midterm election were significant and larger than those seen in previous first midterms since President Kennedy's in 1962. However, this claim depends on the outcomes of several races that were still undecided at the time of Trump's statement, which ultimately affected the accuracy of his assertion.",
+      "key_evidence": [
+        "This election marks the largest Senate gains for a president's party in a first midterm election since at least President Kennedy's in 1962",
+        "If the results hold and Republicans win in Mississippi, Florida and Arizona, Trump would be correct that Republicans’ Senate gains in the 2018 midterms (+3) represent the largest first midterm Senate pickup since President John F. Kennedy’s Democratic party gained four seats in 1962."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2018/nov/08/donald-trump/donald-trump-right-history-behind-republicans-sena/",
+        "https://www.studentnewsdaily.com/daily-news-article/trump-third-president-in-100-years-to-gain-senate-seats-in-midterm-election-while-losing-house-seats/",
+        "https://www.bbc.com/news/world-us-canada-46120373"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/2022-midterm-elections-results-nov-9-198d61bcafe31d96c0a966eae7492756?utm_medi",
+        "https://apnews.com/article/f2fa853a75594a02bfc586999b7fd23f"
+      ]
+    }
+  ]
+}

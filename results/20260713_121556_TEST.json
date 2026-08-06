@@ -1,0 +1,17 @@
+{
+  "url": "[Claim date: June 22, 2021] Sen. Raphael Warnock \"voted for welfare for politicians plan. Up to $25 million of government money for Warnock's own political campaign.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T12:15:56.601456",
+  "statements": [
+    {
+      "statement": "[Claim date: June 22, 2021] Sen. Raphael Warnock \"voted for welfare for politicians plan. Up to $25 million of government money for Warnock's own political campaign.",
+      "source_text": "[Claim date: June 22, 2021] Sen. Raphael Warnock \"voted for welfare for politicians plan. Up to $25 million of government money for Warnock's own political campaign.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "There is no evidence to support the claim that Sen. Raphael Warnock voted for a 'welfare for politicians plan' or received up to $25 million of government money for his own political campaign. The statement appears to be a false and misleading claim.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

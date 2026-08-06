@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: May 26, 2010] Ninety-four percent of the bills that pass the Senate have no debate, no vote, no amendments, no reading of the bill, no online disclosure.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T08:25:07.792110",
+  "statements": [
+    {
+      "statement": "[Claim date: May 26, 2010] Ninety-four percent of the bills that pass the Senate have no debate, no vote, no amendments, no reading of the bill, no online disclosure.",
+      "source_text": "[Claim date: May 26, 2010] Ninety-four percent of the bills that pass the Senate have no debate, no vote, no amendments, no reading of the bill, no online disclosure.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The claim overstates the percentage of bills passed in the Senate without debate and other procedural steps. According to PolitiFact's analysis, only about 27.9% of binding bills (excluding non-binding resolutions) were passed by unanimous consent with no debate or amendments, significantly lower than the claimed 94%. The discrepancy arises from including all measures, regardless of their nature, in the calculation.",
+      "key_evidence": [
+        "855 out of 911 total measures passed via unanimous consent",
+        "376 legally binding bills and joint resolutions were passed by unanimous consent"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2010/jun/17/jim-demint/demint-says-94-percent-bills-are-passed-unanimousl/",
+        "https://api.politifact.com/factchecks/2010/jun/17/jim-demint/demint-says-94-percent-bills-are-passed-unanimousl/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

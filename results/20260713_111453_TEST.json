@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: January 4, 2010] A recent Obama executive order could \"lead to a number of investigations by Interpol in the United States, potentially aimed at American officials.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T11:14:53.664819",
+  "statements": [
+    {
+      "statement": "[Claim date: January 4, 2010] A recent Obama executive order could \"lead to a number of investigations by Interpol in the United States, potentially aimed at American officials.",
+      "source_text": "[Claim date: January 4, 2010] A recent Obama executive order could \"lead to a number of investigations by Interpol in the United States, potentially aimed at American officials.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The claim is misleading and inaccurate. Newt Gingrich's statement was based on a misunderstanding of Interpol's role and the nature of the executive order signed by President Obama. The order did not give Interpol investigative powers in the United States or remove any legal restraints against it. Interpol does not have its own officers, arrest authority, or investigative capabilities. Its primary function is to facilitate cooperation among national police forces. The claim that this executive order could lead to investigations of American officials by Interpol is false and unsupported by factual evidence.",
+      "key_evidence": [
+        "Interpol does not conduct investigations or arrests.",
+        "The executive order granted Interpol certain immunities but did not give it investigative powers in the United States."
+      ],
+      "web_sources": [
+        "https://www.tampabay.com/archive/2010/01/13/gingrich-claims-obama-s-order-will-let-interpol-investigate-american-officials/",
+        "https://www.mediamatters.org/rush-limbaugh/conservatives-fevered-claims-about-extending-certain-privileges-interpol-ridiculed"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

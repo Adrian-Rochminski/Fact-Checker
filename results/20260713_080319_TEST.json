@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: May 10, 2013] Boston Marathon bombing suspect Tamerlan Tsarnaev is buried \"not far\" from President Kennedy's grave.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T08:03:19.507008",
+  "statements": [
+    {
+      "statement": "[Claim date: May 10, 2013] Boston Marathon bombing suspect Tamerlan Tsarnaev is buried \"not far\" from President Kennedy's grave.",
+      "source_text": "[Claim date: May 10, 2013] Boston Marathon bombing suspect Tamerlan Tsarnaev is buried \"not far\" from President Kennedy's grave.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence clearly states that Tamerlan Tsarnaev was buried in a Muslim cemetery in central Virginia. There is no information suggesting that his grave is 'not far' from President Kennedy's grave, which is located in Arlington National Cemetery, approximately 300 miles away in Washington D.C.",
+      "key_evidence": [
+        "Tamerlan Tsarnaev was buried at a Muslim cemetery in central Virginia",
+        "President Kennedy's grave is located in Arlington National Cemetery, Washington D.C."
+      ],
+      "web_sources": [
+        "https://www.npr.org/sections/thetwo-way/2013/05/10/182898876/boston-bombing-suspect-buried-in-secret-at-virginia-cemetary",
+        "https://apnews.com/general-news-513d20e788c546468b532b8f1d7fa6b6",
+        "https://www.theguardian.com/world/2013/may/09/boston-bombing-tamerlan-tsarnaev-buried-worcester"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

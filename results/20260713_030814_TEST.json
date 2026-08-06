@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: January 25, 2012] Says \"as of November, we were ranked 45th in the nation in terms of job creation, according to the U.S. Bureau of Labor Statistics.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T03:08:14.390248",
+  "statements": [
+    {
+      "statement": "[Claim date: January 25, 2012] Says \"as of November, we were ranked 45th in the nation in terms of job creation, according to the U.S. Bureau of Labor Statistics.",
+      "source_text": "[Claim date: January 25, 2012] Says \"as of November, we were ranked 45th in the nation in terms of job creation, according to the U.S. Bureau of Labor Statistics.",
+      "verdict": "mostly-false",
+      "confidence": 0.8,
+      "explanation": "The claim states that as of November, New Jersey was ranked 45th in the nation in terms of job creation according to the U.S. Bureau of Labor Statistics (BLS). However, PolitiFact's analysis found that when comparing New Jersey to other states for job growth during recent time periods, the state is performing better than what Buono claimed. Specifically, a year-over-year comparison between November 2010 and November 2011 ranked New Jersey 32nd in terms of job creation. While the ranking of 43rd for the two-year period (November 2009 to November 2011) comes close to the claim, it still does not fully support the statement.",
+      "key_evidence": [
+        "New Jersey ranked 45th according to Buono's claim",
+        "Actual ranking of 43rd from BLS data for two-year period",
+        "Ranking of 32nd for year-over-year comparison between November 2010 and November 2011"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/feb/10/barbara-buono/barbara-buono-claims-new-jersey-ranked-45th-nation/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

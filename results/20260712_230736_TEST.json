@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: June 26, 2021] 'LOL' stands for 'Lucifer our Lord.' Satanists end their prayers by saying 'Lucifer our Lord'.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T23:07:36.033053",
+  "statements": [
+    {
+      "statement": "[Claim date: June 26, 2021] 'LOL' stands for 'Lucifer our Lord.' Satanists end their prayers by saying 'Lucifer our Lord'.",
+      "source_text": "[Claim date: June 26, 2021] 'LOL' stands for 'Lucifer our Lord.' Satanists end their prayers by saying 'Lucifer our Lord'.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence from PolitiFact and Snopes.com clearly states that 'LOL' stands for 'laughing out loud' and not 'Lucifer our Lord'. The claim is debunked by credible sources, including the Satanic Temple co-founder who explicitly stated it is a hoax.",
+      "key_evidence": [
+        "'LOL' commonly means 'laughing out loud.'",
+        "The claim that 'LOL' stands for 'Lucifer our Lord' is a hoax and has no basis in fact."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2021/jul/06/viral-image/no-texting-lol-doesnt-make-you-satanist/",
+        "https://www.snopes.com/fact-check/lolspeak-of-the-devil/",
+        "https://africacheck.org/fact-checks/meta-programme-fact-checks/lol-stands-lucifer-our-lord-hoax-meme-has-us-laughing-out"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

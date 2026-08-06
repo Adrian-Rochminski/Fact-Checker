@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: September 24, 2016] Says Hillary Clinton's energy agenda \"will cost the U.S. economy over $5 trillion",
+  "title": "TEST",
+  "timestamp": "2026-07-13T00:31:20.957236",
+  "statements": [
+    {
+      "statement": "[Claim date: September 24, 2016] Says Hillary Clinton's energy agenda \"will cost the U.S. economy over $5 trillion",
+      "source_text": "[Claim date: September 24, 2016] Says Hillary Clinton's energy agenda \"will cost the U.S. economy over $5 trillion",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The claim that Hillary Clinton's energy agenda 'will cost the U.S. economy over $5 trillion' is misleading and not supported by the evidence provided. The $5 trillion figure refers to the cost of implementing climate change policies, not a loss in GDP or economic output. Additionally, various analyses show that the actual costs associated with her proposed policies are much lower than this figure, ranging from $1.3 trillion to $5.3 trillion over 30 years, which is significantly less than the claimed $5 trillion and does not represent an overall economic cost.",
+      "key_evidence": [
+        "The $5 trillion figure refers to implementation costs, not GDP loss.",
+        "Columbia Business School professor Geoffrey Heal estimated a cost of $1.3 trillion to $5.3 trillion over three decades.",
+        "Other analyses suggest the actual cost is much lower, ranging from $28 billion annually to $562 billion by 2030."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2016/sep/27/donald-trump/donald-trumps-false-clinton-energy-plan/",
+        "https://www.breitbart.com/politics/2016/09/24/trump-trolls-kaine-in-virginia-to-6500-supporters-she-made-the-wrong-pick/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

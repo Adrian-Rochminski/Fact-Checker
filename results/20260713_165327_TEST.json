@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: September 19, 2018] Says Sen. Bill Nelson is a socialist.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T16:53:27.754807",
+  "statements": [
+    {
+      "statement": "[Claim date: September 19, 2018] Says Sen. Bill Nelson is a socialist.",
+      "source_text": "[Claim date: September 19, 2018] Says Sen. Bill Nelson is a socialist.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The evidence shows that Sen. Bill Nelson's policies and stances do not align with the definition of socialism as a government takeover of production. Experts stated that his support for Medicaid expansion and criticism of the Republican tax bill are mainstream Democratic positions, not socialist. Additionally, Scott’s campaign provided misleading information to label Nelson as a socialist.",
+      "key_evidence": [
+        "Nelson hasn’t called for a government takeover of businesses.",
+        "Experts said the socialist label doesn’t apply to Nelson."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2018/sep/27/rick-scott/gov-rick-scotts-ridiculous-statement-sen-bill-nels/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

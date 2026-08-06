@@ -1,0 +1,26 @@
+{
+  "url": "[Claim date: March 14, 2022] Make no mistake: The current spike in gas prices is largely the fault of Vladimir Putin.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T03:51:59.776854",
+  "statements": [
+    {
+      "statement": "[Claim date: March 14, 2022] Make no mistake: The current spike in gas prices is largely the fault of Vladimir Putin.",
+      "source_text": "[Claim date: March 14, 2022] Make no mistake: The current spike in gas prices is largely the fault of Vladimir Putin.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "While the statement acknowledges that Putin's invasion of Ukraine contributed to a significant spike in gas prices, it does not account for all factors contributing to the overall rise in prices. The evidence shows that pre-existing economic recovery from the pandemic and other global supply chain issues also played substantial roles.",
+      "key_evidence": [
+        "The most recent spike in gas prices has stemmed largely from Putin’s invasion of Ukraine.",
+        "Gasoline prices have risen most aggressively since Putin began preparing his invasion of Ukraine."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2022/mar/16/joe-biden/joe-biden-blame-putin-high-gasoline-prices/",
+        "https://reason.com/2022/03/15/bidens-dishonest-attempt-to-pin-inflation-on-putin/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/gas-prices-record-high-russia-ukraine-ac7fcc350ad1f1c71db4185b99fef112",
+        "https://apnews.com/article/why-are-gas-prices-rising-541819ca1aa4d3dc0a0206271f9f8589"
+      ]
+    }
+  ]
+}

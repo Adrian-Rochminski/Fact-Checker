@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: September 22, 2019] For the first time in history, most new hires of prime working age are minorities and women.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T04:51:27.296869",
+  "statements": [
+    {
+      "statement": "[Claim date: September 22, 2019] For the first time in history, most new hires of prime working age are minorities and women.",
+      "source_text": "[Claim date: September 22, 2019] For the first time in history, most new hires of prime working age are minorities and women.",
+      "verdict": "half-true",
+      "confidence": 0.8,
+      "explanation": "The statement is partially accurate but leaves out important details or takes things out of context. According to the Washington Post analysis, most new hires of prime working age (25 to 54) were people of color, and minority women were predominantly driving this trend. However, it's not entirely true that minorities and women represent most of the new hires across all races and ethnicities.",
+      "key_evidence": [
+        "most new hires of prime working age are people of color",
+        "minority women are predominantly driving the trend"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2019/sep/27/donald-trump/fact-checking-trump-hiring-minorities-women/",
+        "https://www.cnbc.com/2019/09/11/minorities-ages-25-to-54-make-up-most-new-hires-in-workforce.html",
+        "https://www.foxbusiness.com/markets/trump-prime-age-minority-women-hires-white-working-class",
+        "https://www.seattletimes.com/business/for-the-first-time-ever-most-new-working-age-hires-in-the-u-s-are-people-of-color/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

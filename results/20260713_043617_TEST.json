@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: March 14, 2020] Italy has decided not to treat their elderly for this virus.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T04:36:17.711819",
+  "statements": [
+    {
+      "statement": "[Claim date: March 14, 2020] Italy has decided not to treat their elderly for this virus.",
+      "source_text": "[Claim date: March 14, 2020] Italy has decided not to treat their elderly for this virus.",
+      "verdict": "mostly-false",
+      "confidence": 0.8,
+      "explanation": "The claim that Italy has decided not to treat their elderly for the virus is an exaggeration. While Italian hospitals faced severe overcrowding and had to prioritize treatment, they did not stop treating elderly patients altogether. The evidence shows that doctors were forced to make difficult triage decisions based on survival chances rather than age.",
+      "key_evidence": [
+        "Italy had recorded 17,660 cases of coronavirus and 1,268 deaths by the day of the post",
+        "Special guidelines for Italian health care professionals dealing with COVID-19 suggested prioritizing patients with higher chances of therapeutic success"
+      ],
+      "web_sources": [
+        "https://www.voanews.com/a/science-health_coronavirus-outbreak_infodemic-italy-really-denying-care-elderly/6186266.html",
+        "https://www.wral.com/fact-check-is-italy-ignoring-elderly-coronavirus-patients/19022421/",
+        "https://www.snopes.com/fact-check/italy-elderly-coronavirus/",
+        "https://leadstories.com/hoax-alert/2020/03/Fact-Check-Italy-IS-Considering-NOT-Treating-All-Elderly-With-Coronavirus.html"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

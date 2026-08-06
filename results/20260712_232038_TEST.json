@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: April 16, 2014] David Dewhurst currently owes more than $1 million to vendors for services provided to his 2012 U.S. Senate campaign.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T23:20:38.417745",
+  "statements": [
+    {
+      "statement": "[Claim date: April 16, 2014] David Dewhurst currently owes more than $1 million to vendors for services provided to his 2012 U.S. Senate campaign.",
+      "source_text": "[Claim date: April 16, 2014] David Dewhurst currently owes more than $1 million to vendors for services provided to his 2012 U.S. Senate campaign.",
+      "verdict": "mostly-true",
+      "confidence": 0.9,
+      "explanation": "The statement is accurate that David Dewhurst's 2012 U.S. Senate campaign owed more than $1 million to vendors as of the end of 2013, according to multiple sources including the Texas Tribune and Dallas Morning News. However, it does not specify whether these debts are current or if efforts were being made to recover funds, which is a key point that was noted in the original fact-check.",
+      "key_evidence": [
+        "Dewhurst’s campaign finance reports indicated that it still owed $909,875.90 to consultants and vendors involved in his Senate bid as of June 2013",
+        "The Federal Election Commission website indicates outstanding debts of $1,406,808 for Dewhurst's campaign as of the end of 2013"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2014/apr/18/dan-patrick/david-dewhursts-us-senate-campaign-2012-owed-more-/",
+        "https://www.dallasnews.com/news/politics/2014/04/16/updated-dewhurst-tv-ad-hits-patrick-for-walking-away-from-old-business-debts/",
+        "https://www.texasobserver.org/david-dewhurst-whimper-not-bang/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: October 29, 2019] Says President Obama used government funds to pay for his personal vacations for the next 20 years and Trump sent him a bill.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T02:45:49.357213",
+  "statements": [
+    {
+      "statement": "[Claim date: October 29, 2019] Says President Obama used government funds to pay for his personal vacations for the next 20 years and Trump sent him a bill.",
+      "source_text": "[Claim date: October 29, 2019] Says President Obama used government funds to pay for his personal vacations for the next 20 years and Trump sent him a bill.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The claim is entirely fabricated and originates from a satirical website. PolitiFact rated it Pants on Fire, indicating it is false.",
+      "key_evidence": [
+        "No evidence of Obama using government funds for personal vacations spanning 20 years",
+        "Trump did not send Obama a bill for such vacations"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2019/nov/25/facebook-posts/trump-obama-story-vacation-scam-was-fabricated-sat/",
+        "https://mediabiasfactcheck.com/2019/11/26/the-latest-fact-checks-from-the-international-fact-checking-network-ifcn-11-26-2019/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

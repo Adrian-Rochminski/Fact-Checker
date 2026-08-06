@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: March 13, 2020] It's actually the safest time to fly.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T20:58:15.865250",
+  "statements": [
+    {
+      "statement": "[Claim date: March 13, 2020] It's actually the safest time to fly.",
+      "source_text": "[Claim date: March 13, 2020] It's actually the safest time to fly.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement 'It's actually the safest time to fly' is misleading given the context of the COVID-19 pandemic on March 13, 2020. While it may be true that airports and airplanes are less crowded due to travel advisories and restrictions, public health officials advise against nonessential travel for older adults and those with chronic conditions who are at higher risk of severe illness from COVID-19.",
+      "key_evidence": [
+        "Official guidance on COVID-19 contradicts what she said on Fox News.",
+        "CDC recommends that older adults and people of any age with serious chronic medical conditions should consider postponing nonessential travel because they are at increased risk for severe disease."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2020/mar/13/ainsley-earhardt/fox-friends-host-says-now-safest-time-fly-its-not/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

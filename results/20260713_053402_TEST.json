@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: February 24, 2018] The Koch brothers have given\" Paul Ryan \"$500,000 in campaign contributions.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T05:34:02.505918",
+  "statements": [
+    {
+      "statement": "[Claim date: February 24, 2018] The Koch brothers have given\" Paul Ryan \"$500,000 in campaign contributions.",
+      "source_text": "[Claim date: February 24, 2018] The Koch brothers have given\" Paul Ryan \"$500,000 in campaign contributions.",
+      "verdict": "half-true",
+      "confidence": 0.8,
+      "explanation": "The statement is partially accurate but misleading. The Koch brothers and their wife contributed $495,400 to Team Ryan, a joint fundraising committee. However, the majority of this money ($474,600) was transferred to the National Republican Congressional Committee (NRCC), which funds other Republicans' campaigns rather than directly supporting Paul Ryan's own campaign.",
+      "key_evidence": [
+        "Team Ryan received $247,700 each from Charles Koch and his wife, Elizabeth Koch",
+        "The money primarily funds campaigns of other Republicans because, by law, only $10,800 could go to Ryan’s own campaign fund"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2018/mar/09/bernie-sanders/bernie-sanders-stumping-paul-ryan-opponent-randy-b/",
+        "https://www.huffpost.com/entry/koch-paysout-to-ryan-after-taxlaw_n_5a63ce41e4b0dc592a09697c"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

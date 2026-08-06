@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: November 11, 2016] Donald Trump Protester Speaks Out: 'I Was Paid $3,500 To Protest Trump's Rally.'",
+  "title": "TEST",
+  "timestamp": "2026-07-13T00:12:49.877610",
+  "statements": [
+    {
+      "statement": "[Claim date: November 11, 2016] Donald Trump Protester Speaks Out: 'I Was Paid $3,500 To Protest Trump's Rally.'",
+      "source_text": "[Claim date: November 11, 2016] Donald Trump Protester Speaks Out: 'I Was Paid $3,500 To Protest Trump's Rally.'",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The statement is a fabricated news article created by Paul Horner to generate traffic and advertising revenue. It was not based on any real event or individual who was paid to protest Donald Trump's rally.",
+      "key_evidence": [
+        "The story is 100 percent fabricated, as its author acknowledges.",
+        "It was created by Paul Horner, who posts fake news on a variety of websites."
+      ],
+      "web_sources": [
+        "https://www.snopes.com/fact-check/donald-trump-protester-speaks-out/",
+        "https://www.politifact.com/factchecks/2016/nov/17/blog-posting/no-someone-wasnt-paid-3500-protest-donald-trump-it/",
+        "https://www.freedomsphoenix.com/News/194145-2016-03-30-donald-trump-protester-speaks-out-i-was-paid-3-500.htm"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

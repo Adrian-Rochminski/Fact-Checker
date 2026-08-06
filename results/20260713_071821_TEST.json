@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: March 28, 2022] Pfizer staged the Will Smith and Chris Rock confrontation at the Academy Awards because it \"has a new alopecia medication coming out.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T07:18:21.982574",
+  "statements": [
+    {
+      "statement": "[Claim date: March 28, 2022] Pfizer staged the Will Smith and Chris Rock confrontation at the Academy Awards because it \"has a new alopecia medication coming out.",
+      "source_text": "[Claim date: March 28, 2022] Pfizer staged the Will Smith and Chris Rock confrontation at the Academy Awards because it \"has a new alopecia medication coming out.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence shows that Pfizer does not have any drugs for alopecia areata ready for imminent release and the earliest anticipated date for federal regulatory approval of either drug is 2023. Additionally, there is no evidence to support the claim that Will Smith's slap was staged.",
+      "key_evidence": [
+        "Pfizer does not anticipate federal regulatory approval of ritlecitinib until at least 2023",
+        "Media reports have said there is no evidence to support the claim that Will Smith’s slap was staged."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2022/mar/31/facebook-posts/evidence-does-not-support-claim-pfizer-staged-osca/",
+        "https://www.misbar.com/en/factcheck/2022/04/03/no-evidence-pfizer-staged-oscars-slap-to-promote-a-new-drug"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

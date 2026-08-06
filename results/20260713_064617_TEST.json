@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: April 23, 2013] Despite having their budget increased by over 40 percent since 2009 … pending claims for benefits with the (Department of Veterans Affairs) have increased from 391,000 to 890,000 under the Obama Administration.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T06:46:17.889464",
+  "statements": [
+    {
+      "statement": "[Claim date: April 23, 2013] Despite having their budget increased by over 40 percent since 2009 … pending claims for benefits with the (Department of Veterans Affairs) have increased from 391,000 to 890,000 under the Obama Administration.",
+      "source_text": "[Claim date: April 23, 2013] Despite having their budget increased by over 40 percent since 2009 … pending claims for benefits with the (Department of Veterans Affairs) have increased from 391,000 to 890,000 under the Obama Administration.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The statement is incorrect because the budget increase and the number of pending claims do not align as described. According to data from the Department of Veterans Affairs (VA), the budget for VA benefits did indeed see significant increases during the Obama administration, but the number of pending claims increased by more than double the 40 percent budget increase, reaching approximately 1.6 million in 2013, not 890,000.",
+      "key_evidence": [
+        "VA budget data for 2009 and 2013",
+        "VA statistics on pending claims as of April 2013"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

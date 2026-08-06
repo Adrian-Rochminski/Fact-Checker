@@ -1,0 +1,27 @@
+{
+  "url": "[Claim date: May 9, 2012] 20 million people could lose their current coverage\" … \"including our senior citizens who are on Medicare.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T06:25:42.064615",
+  "statements": [
+    {
+      "statement": "[Claim date: May 9, 2012] 20 million people could lose their current coverage\" … \"including our senior citizens who are on Medicare.",
+      "source_text": "[Claim date: May 9, 2012] 20 million people could lose their current coverage\" … \"including our senior citizens who are on Medicare.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The claim that '20 million people could lose their current coverage, including our senior citizens who are on Medicare' is misleading and inaccurate. The U.S. Chamber of Commerce ad cited a report from the Congressional Budget Office (CBO) which estimated that 20 million people might lose employer-provided insurance due to the Affordable Care Act. However, this number does not apply to Medicare beneficiaries as most seniors do not receive their health insurance through work but rather through Medicare. Additionally, the CBO and other sources have stated that the Affordable Care Act strengthens Medicare coverage, contradicting the claim.",
+      "key_evidence": [
+        "The estimate of 20 million people losing coverage applies to employer-provided insurance, not Medicare.",
+        "Medicare beneficiaries will not lose their coverage under the health care law according to the Center for Medicare Advocacy."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/may/15/us-chamber-commerce/us-chamber-seniors-20-million-health-care-law-lose/",
+        "https://www.tampabay.com/news/politics/stateroundup/politifact-chamber-medicare-claims-twist-the-truth/1231133/",
+        "https://wlockett.medium.com/there-will-be-20-million-luigi-mangiones-830a1f39e15b"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/gop-bill-trump-medicaid-cuts-coverage-health-bb4f090d2706ffb3d5652e70f246a10e",
+        "https://apnews.com/6b63f35cd8f2023264d5229cda052925"
+      ]
+    }
+  ]
+}

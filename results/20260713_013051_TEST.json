@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: September 12, 2012] Says U.S. Senate candidate Tommy Thompson \"admitted\" that Washington, D.C., \"changed\" him into an insider selling his influence to make millions from powerful special interests.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T01:30:51.780393",
+  "statements": [
+    {
+      "statement": "[Claim date: September 12, 2012] Says U.S. Senate candidate Tommy Thompson \"admitted\" that Washington, D.C., \"changed\" him into an insider selling his influence to make millions from powerful special interests.",
+      "source_text": "[Claim date: September 12, 2012] Says U.S. Senate candidate Tommy Thompson \"admitted\" that Washington, D.C., \"changed\" him into an insider selling his influence to make millions from powerful special interests.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement misrepresents Tommy Thompson's quote 'Washington changed us' from the 2007 presidential debate. The ad uses this snippet to imply that Thompson admitted to being 'changed' into an insider selling his influence for profit, which is not what he was admitting to. His admission focused on policy and budget matters during his time in the Bush cabinet.",
+      "key_evidence": [
+        "The quote 'Washington changed us' referred to policy and budget failures.",
+        "Thompson did not admit to selling his influence or making millions from special interests at the time of the debate."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/sep/21/democratic-senatorial-campaign-committee/democratic-group-says-thompson-admitted-washington/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

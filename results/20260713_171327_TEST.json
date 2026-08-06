@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: July 30, 2012] In 2010, Betty Sutton \"voted to destroy Medicare.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T17:13:27.243212",
+  "statements": [
+    {
+      "statement": "[Claim date: July 30, 2012] In 2010, Betty Sutton \"voted to destroy Medicare.",
+      "source_text": "[Claim date: July 30, 2012] In 2010, Betty Sutton \"voted to destroy Medicare.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is factually incorrect. The Affordable Care Act, which Betty Sutton voted for in 2010, actually aimed to make health care more accessible and did not 'destroy' Medicare. Instead, it slowed the growth rate of Medicare spending over the next decade by $500 billion, according to Congressional Budget Office projections.",
+      "key_evidence": [
+        "The Affordable Care Act aims to make health care readily available to uninsured Americans.",
+        "Medicare spending will grow $7.1 trillion over a decade due to the Affordable Care Act.",
+        "Without the Affordable Care Act, Medicare spending would grow even more by an additional $500 billion."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/aug/03/national-republican-congressional-committee/nrcc-targets-betty-suttons-support-health-care-ref/",
+        "https://www.politifact.com/personalities/betty-sutton/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

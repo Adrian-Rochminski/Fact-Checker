@@ -1,0 +1,21 @@
+{
+  "url": "[Claim date: February 22, 2016] One would have to go back more than a century to find a scenario where a president's nominee for the Supreme Court was confirmed by the opposition party in the Senate when the vacancy occurred during an election year.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T17:03:50.433592",
+  "statements": [
+    {
+      "statement": "[Claim date: February 22, 2016] One would have to go back more than a century to find a scenario where a president's nominee for the Supreme Court was confirmed by the opposition party in the Senate when the vacancy occurred during an election year.",
+      "source_text": "[Claim date: February 22, 2016] One would have to go back more than a century to find a scenario where a president's nominee for the Supreme Court was confirmed by the opposition party in the Senate when the vacancy occurred during an election year.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The statement is false because there have been instances in the 20th century where a Supreme Court nominee was confirmed by the opposition party during an election year. For example, Justice Abe Fortas was nominated by President Lyndon B. Johnson and served as Chief Justice until his resignation in 1969, which occurred during an election year.",
+      "key_evidence": [
+        "Justice Abe Fortas's confirmation during an election year"
+      ],
+      "web_sources": [
+        "https://nebulousverbosity.com/2016/03/17/politicians-lie-carefully/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

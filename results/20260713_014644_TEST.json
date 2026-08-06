@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: May 22, 2022] Bill Gates planned a smallpox-type outbreak.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T01:46:44.076276",
+  "statements": [
+    {
+      "statement": "[Claim date: May 22, 2022] Bill Gates planned a smallpox-type outbreak.",
+      "source_text": "[Claim date: May 22, 2022] Bill Gates planned a smallpox-type outbreak.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence from PolitiFact clearly states that Bill Gates has spoken about preparing for future pandemics but not planning them. The February 19 post mentioned in the claim is part of a broader context of discussing pandemic preparedness, and there is no evidence to support the conspiracy theory that he planned virus outbreaks.",
+      "key_evidence": [
+        "Gates' comments are not evidence that clusters of monkeypox were planned.",
+        "There is no connection between Gates’ comments and the discovery of vials labeled 'smallpox'.",
+        "Gates has long been a target of misinformation by people who object to vaccines, but there is no evidence to support the conspiracy theory."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2022/may/31/facebook-posts/bill-gates-comments-about-preparing-pandemics-does/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

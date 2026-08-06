@@ -1,0 +1,26 @@
+{
+  "url": "[Claim date: May 21, 2009] President Obama's own director of national intelligence, Admiral Blair, put it this way: 'High-value information came from interrogations in which those methods were used and provided a deeper understanding of the al-Qaida organization that was attacking this country.'",
+  "title": "TEST",
+  "timestamp": "2026-07-13T03:41:32.699718",
+  "statements": [
+    {
+      "statement": "[Claim date: May 21, 2009] President Obama's own director of national intelligence, Admiral Blair, put it this way: 'High-value information came from interrogations in which those methods were used and provided a deeper understanding of the al-Qaida organization that was attacking this country.'",
+      "source_text": "[Claim date: May 21, 2009] President Obama's own director of national intelligence, Admiral Blair, put it this way: 'High-value information came from interrogations in which those methods were used and provided a deeper understanding of the al-Qaida organization that was attacking this country.'",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "Admiral Blair did indeed state that high-value information came from interrogations in which those methods were used and provided a deeper understanding of the al-Qaida organization, as reported by Politico. However, it is important to note that Blair later clarified his position, stating that while the techniques did provide valuable information, their costs far outweighed any benefits they offered.",
+      "key_evidence": [
+        "High-value information came from interrogations in which those methods were used and provided a deeper understanding of the al-Qaida organization",
+        "The bottom line is these techniques have hurt our image around the world, the damage they have done to our interests far outweighed whatever benefit they gave us and they are not essential to our national security."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2009/may/22/dick-cheney/dick-cheney-claims-blair-said-high-value-informati/",
+        "https://www.mediamatters.org/politico/politico-omits-blairs-reported-statement-costs-techniques-far-outweighed-benefits",
+        "https://townhall.com/columnists/davidharsanyi/2009/04/24/this-torturous-debate-n1261818"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/united-states-government-united-states-congress-3cc83f52619346a8909566be52a05782"
+      ]
+    }
+  ]
+}

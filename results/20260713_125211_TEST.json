@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: January 28, 2016] I never once asked that (Megyn Kelly) be removed\" as a debate moderator.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T12:52:11.108840",
+  "statements": [
+    {
+      "statement": "[Claim date: January 28, 2016] I never once asked that (Megyn Kelly) be removed\" as a debate moderator.",
+      "source_text": "[Claim date: January 28, 2016] I never once asked that (Megyn Kelly) be removed\" as a debate moderator.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence shows that Donald Trump had been calling for Megyn Kelly's exclusion from the debate for days before the event. He even tweeted about her bias and suggested she should not moderate the debate. Therefore, his claim of never asking for her removal is false.",
+      "key_evidence": [
+        "Trump voiced his disapproval on Twitter on January 23, stating that @MegynKelly should not be allowed to be a moderator of the next debate.",
+        "Trump repeated his position that Kelly 'should recuse herself from the upcoming Fox News debate' according to Boston Globe reporter James Pindell."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2016/jan/29/donald-trump/donald-trump-falsely-claims-he-never-once-asked-me/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/entertainment-donald-trump-campaign-2016-megyn-kelly-television-programs-d73e93cccbda479591d5231c7b910370",
+        "https://apnews.com/article/453feb563105429793b17261999de1e6"
+      ]
+    }
+  ]
+}

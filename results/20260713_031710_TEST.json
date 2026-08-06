@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: May 13, 2010] Tarpon Springs takes its homeless to St. Petersburg.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T03:17:10.262715",
+  "statements": [
+    {
+      "statement": "[Claim date: May 13, 2010] Tarpon Springs takes its homeless to St. Petersburg.",
+      "source_text": "[Claim date: May 13, 2010] Tarpon Springs takes its homeless to St. Petersburg.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The evidence shows that Tarpon Springs police officer Jose Yourgules does not typically take homeless individuals to St. Petersburg. Instead, he places them in shelters within Pinellas County, with the majority of placements being in Clearwater and Pinellas Park. The statement is an overgeneralization and not supported by the facts.",
+      "key_evidence": [
+        "Yourgules confirmed that he takes people to shelters in Pinellas County but not to St. Petersburg",
+        "Four shelters confirmed Yourgules' records, showing that most placements are within Tarpon Springs's jurisdiction"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2010/jul/09/leslie-curran/city-council-chairwoman-leslie-curran-says-tarpon-/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

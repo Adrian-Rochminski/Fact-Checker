@@ -1,0 +1,26 @@
+{
+  "url": "[Claim date: December 6, 2011] Says murder is the chief cause of death for pregnant women.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T17:34:24.043921",
+  "statements": [
+    {
+      "statement": "[Claim date: December 6, 2011] Says murder is the chief cause of death for pregnant women.",
+      "source_text": "[Claim date: December 6, 2011] Says murder is the chief cause of death for pregnant women.",
+      "verdict": "mostly-false",
+      "confidence": 0.8,
+      "explanation": "The claim that murder is the chief cause of death for pregnant women is mostly false because while homicide does account for more deaths than specific individual complications of pregnancy, it still trails medical complications combined and vehicle wrecks as leading causes of death during pregnancy according to available data.",
+      "key_evidence": [
+        "Homicide accounts for more deaths than specific individual complications of pregnancy.",
+        "Murder trailed vehicle accidents and medical complications as a cause of death in the reviewed studies."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/dec/26/kyleen-wright/anti-abortion-activist-says-murder-no-1-killer-pre/",
+        "https://www.buzzfeednews.com/article/danvergano/pregnant-murder-statistics-cause-of-death"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/crime-tacoma-1f845693c9a2b8ce6c230899de551850",
+        "https://apnews.com/16490e5d54a88bf4683e7c8c64961608"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: March 18, 2011] Says Jeff Stone = Scott Walker.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T06:06:41.174723",
+  "statements": [
+    {
+      "statement": "[Claim date: March 18, 2011] Says Jeff Stone = Scott Walker.",
+      "source_text": "[Claim date: March 18, 2011] Says Jeff Stone = Scott Walker.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The statement 'Jeff Stone = Scott Walker' is a metaphorical claim made by Milwaukee County executive candidate Chris Abele in a TV ad. While Jeff Stone and Scott Walker share many ideological similarities, particularly on conservative economic policies and voting records, they have distinct differences, such as their stances on public transit. The comparison highlights the perceived similarity between them rather than an exact identity.",
+      "key_evidence": [
+        "Stone and Walker agreed 96 percent of the time on common votes.",
+        "Both share similar aspirations and approaches to governance."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/mar/30/chris-abele/milwaukee-county-executive-candidate-chris-abele-s/",
+        "https://www.dailykos.com/stories/2011/03/31/961971/-Wisconsin-April-5-Elections-and-More-Good-News-(Updated)"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

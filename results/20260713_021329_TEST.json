@@ -1,0 +1,31 @@
+{
+  "url": "[Claim date: December 20, 2021] Maybe they're just calling the common cold … the omicron variant.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T02:13:29.962563",
+  "statements": [
+    {
+      "statement": "[Claim date: December 20, 2021] Maybe they're just calling the common cold … the omicron variant.",
+      "source_text": "[Claim date: December 20, 2021] Maybe they're just calling the common cold … the omicron variant.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The statement suggests that the omicron variant is being called a common cold, which is not accurate according to public health officials and scientific evidence. The omicron variant of SARS-CoV-2 is distinct from the common cold in terms of genetic makeup and symptoms.",
+      "key_evidence": [
+        "Public health officials are not conflating the omicron variant with the common cold or RSV.",
+        "The omicron variant has over 50 mutations and is genetically distinct from other viruses that cause the common cold."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2021/dec/20/facebook-posts/no-public-health-officials-arent-passing-common-co/",
+        "https://www.usatoday.com/story/news/factcheck/2021/12/30/fact-check-omicron-coronavirus-variant-not-common-cold/9037174002/",
+        "https://www.bbc.com/news/world-us-canada-59498166",
+        "https://apnews.com/article/omicron-majority-us-cases-833001ef99862bd6ac17935f65c896cf",
+        "https://www.bbc.com/news/health-59768366"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/omicron-majority-us-cases-833001ef99862bd6ac17935f65c896cf",
+        "https://apnews.com/article/ap-interview-coronavirus-omicron-rochelle-walensky-83c6607d1809a922ae0f892e22a5377f",
+        "https://apnews.com/article/omicron-variant-anime-convention-new-york-minnesota-a343c1d0bcc6e59f8696491443f704db",
+        "https://apnews.com/article/coronavirus-pandemic-science-lifestyle-health-business-383358fabc484d2422aa4234c2221ba7"
+      ]
+    }
+  ]
+}

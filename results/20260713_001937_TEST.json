@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: September 3, 2008] Obama is the Senate's \"most liberal.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T00:19:37.772939",
+  "statements": [
+    {
+      "statement": "[Claim date: September 3, 2008] Obama is the Senate's \"most liberal.",
+      "source_text": "[Claim date: September 3, 2008] Obama is the Senate's \"most liberal.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is false because it does not accurately reflect Obama's position in the Senate at that time. While Obama was known for his progressive views and often voted with liberal Democrats, he was not consistently ranked as the 'most liberal' senator by various ideological measures during his tenure.",
+      "key_evidence": [
+        "Obama's voting record did not consistently place him as the most liberal senator",
+        "Various ideological rankings from that period do not support this claim"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

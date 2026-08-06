@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: May 4, 2021] California Gov. Gavin Newsom \"just let 76,000 inmates out of jail.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T16:07:32.467567",
+  "statements": [
+    {
+      "statement": "[Claim date: May 4, 2021] California Gov. Gavin Newsom \"just let 76,000 inmates out of jail.",
+      "source_text": "[Claim date: May 4, 2021] California Gov. Gavin Newsom \"just let 76,000 inmates out of jail.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The claim that California Gov. Gavin Newsom 'just let 76,000 inmates out of jail' is false. The expansion of the good behavior program does not result in automatic releases but makes 76,000 prison inmates eligible for somewhat shorter sentences if they demonstrate good behavior and complete rehabilitation programs. It will be months or years before anyone is released as a result of this initiative.",
+      "key_evidence": [
+        "The program doesn't include any automatic releases.",
+        "Inmates must demonstrate good behavior and in some cases complete a rehabilitation program to receive a reduction."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2021/may/05/john-cox/no-gavin-newsom-did-not-just-let-76000-inmates-out/",
+        "https://www.misbar.com/en/factcheck/2021/05/07/76k-inmates-may-be-released-early-for-good-behavior"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/0b559c17fb982e97c820376c506d6fe5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: January 13, 2018] California is 41st in the nation in per pupil K-12 spending, but \"No. 1 in per prisoner\" spending.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T02:01:12.265264",
+  "statements": [
+    {
+      "statement": "[Claim date: January 13, 2018] California is 41st in the nation in per pupil K-12 spending, but \"No. 1 in per prisoner\" spending.",
+      "source_text": "[Claim date: January 13, 2018] California is 41st in the nation in per pupil K-12 spending, but \"No. 1 in per prisoner\" spending.",
+      "verdict": "mostly-true",
+      "confidence": 0.9,
+      "explanation": "The statement is accurate regarding California's ranking in per pupil K-12 spending and per prisoner spending. The PolitiFact article cites a report from the California Budget and Policy Center that ranked California 41st in per student spending after adjusting for cost of living, which aligns with Eastin's claim. Additionally, the statement is correct about California having the highest per-inmate costs, as evidenced by an Associated Press article and PolitiFact's previous fact-checking on this topic.",
+      "key_evidence": [
+        "California ranked 41st among all states in spending per K-12 student after adjusting for differences in the cost of living in each state.",
+        "Since 2015, California’s per-inmate costs have surged nearly $10,000, or about 13%. New York is a distant second in overall costs at about $69,000."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2018/jan/17/delaine-eastin/does-california-rank-41st-student-spending-no-1-pr/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/45f21f3cde554bf981260dc1401db4aa"
+      ]
+    }
+  ]
+}

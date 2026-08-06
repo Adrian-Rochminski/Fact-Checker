@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: October 27, 2010] Before we even passed health care, 4 millions kids got health insurance that didn't have it before, through the Children's Health Insurance Program.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T14:41:37.963230",
+  "statements": [
+    {
+      "statement": "[Claim date: October 27, 2010] Before we even passed health care, 4 millions kids got health insurance that didn't have it before, through the Children's Health Insurance Program.",
+      "source_text": "[Claim date: October 27, 2010] Before we even passed health care, 4 millions kids got health insurance that didn't have it before, through the Children's Health Insurance Program.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The statement is accurate in that the Children's Health Insurance Program (CHIP) did indeed provide health insurance to approximately four million children who previously lacked it. However, the claim does not specify when these children gained coverage relative to the passage of the Affordable Care Act (ACA), which included provisions for expanding health care access. The ACA was signed into law on March 23, 2010, and CHIP has been in operation since 1997, so it is unclear if all four million children gained coverage before or after the ACA's passage.",
+      "key_evidence": [
+        "Approximately four million children received health insurance through CHIP",
+        "CHIP was established in 1997"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

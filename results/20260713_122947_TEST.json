@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: January 11, 2022] As a youth, \"I got arrested\" protesting for civil rights.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T12:29:47.377864",
+  "statements": [
+    {
+      "statement": "[Claim date: January 11, 2022] As a youth, \"I got arrested\" protesting for civil rights.",
+      "source_text": "[Claim date: January 11, 2022] As a youth, \"I got arrested\" protesting for civil rights.",
+      "verdict": "half-true",
+      "confidence": 0.8,
+      "explanation": "The statement is partially accurate. The evidence suggests that Marilyn Luper Hildreth, as a youth, participated in civil rights protests and learned valuable lessons from them. However, the specific claim of being arrested during these protests is not directly supported by the provided information.",
+      "key_evidence": [
+        "Marilyn Luper Hildreth helped usher in the civil rights movement and spent weekends protesting.",
+        "She was among 13 youths who took part in a sit-in at an Oklahoma City drug store starting on Aug. 19, 1958."
+      ],
+      "web_sources": [],
+      "trusted_sources": [
+        "https://apnews.com/article/9d7fd3f04be7461a94f71fc6f97feb44"
+      ]
+    }
+  ]
+}

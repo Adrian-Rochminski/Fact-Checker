@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: November 20, 2019] The Ukrainian government just indicted the Burisma gas company & named Hunter Biden for accepting millions of dollars from a slush fund.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T18:31:48.587132",
+  "statements": [
+    {
+      "statement": "[Claim date: November 20, 2019] The Ukrainian government just indicted the Burisma gas company & named Hunter Biden for accepting millions of dollars from a slush fund.",
+      "source_text": "[Claim date: November 20, 2019] The Ukrainian government just indicted the Burisma gas company & named Hunter Biden for accepting millions of dollars from a slush fund.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The claim is false because PolitiFact rated the statement as False and stated that 'No, Ukraine didn’t indict Burisma on Wednesday.' The evidence from Media Bias/Fact Check also supports this rating.",
+      "key_evidence": [
+        "PolitiFact rating: False",
+        "Claim by Viral image: “The Ukrainian government just indicted the Burisma gas company & named Hunter Biden for accepting millions of dollars from a slush fund.” PolitiFact rating: False"
+      ],
+      "web_sources": [
+        "https://mediabiasfactcheck.com/2019/11/24/the-latest-fact-checks-from-the-international-fact-checking-network-ifcn-11-24-2019/",
+        "https://pjmedia.com/charlie-martin/2019/11/20/the-games-afoot-in-ukraine-burisma-reportedly-indicted-for-money-laundering-n121997"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

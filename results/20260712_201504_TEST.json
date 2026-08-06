@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: March 28, 2021] Video says COVID-19 vaccines are \"weapons of mass destruction\" that \"could wipe out the human race.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T20:15:04.522208",
+  "statements": [
+    {
+      "statement": "[Claim date: March 28, 2021] Video says COVID-19 vaccines are \"weapons of mass destruction\" that \"could wipe out the human race.",
+      "source_text": "[Claim date: March 28, 2021] Video says COVID-19 vaccines are \"weapons of mass destruction\" that \"could wipe out the human race.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The claim that COVID-19 vaccines are 'weapons of mass destruction' and could 'wipe out the human race' is false. This assertion is rooted in widely-debunked conspiracy theories, such as the 'Great Reset' and 'Agenda 21,' which have no scientific basis. Multiple fact-checking organizations, including PolitiFact, have consistently debunked these claims.",
+      "key_evidence": [
+        "No evidence supports the claim that the COVID-19 vaccines are weapons of mass destruction or will cause widespread deaths.",
+        "The video's claim is linked to widely-debunked conspiracy theories about global elites and a secret plot to create a totalitarian world government."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2021/mar/31/facebook-posts/no-covid-19-vaccines-are-not-weapons-mass-destruct/",
+        "https://api.politifact.com/factchecks/2021/mar/31/facebook-posts/no-covid-19-vaccines-are-not-weapons-mass-destruct/",
+        "https://www.rappler.com/newsbreak/fact-check/covid-19-vaccines-weapons-mass-destruction/",
+        "https://apnews.com/article/coronavirus-pandemic-technology-business-misinformation-public-health-d68aa3f6f6bc44e36c77c33cff4a450a"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

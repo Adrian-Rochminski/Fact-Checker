@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: July 31, 2017] Undocumented immigrants commit less crimes than the native born.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T21:22:16.736080",
+  "statements": [
+    {
+      "statement": "[Claim date: July 31, 2017] Undocumented immigrants commit less crimes than the native born.",
+      "source_text": "[Claim date: July 31, 2017] Undocumented immigrants commit less crimes than the native born.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The evidence suggests that studies generally show undocumented immigrants commit fewer crimes than native-born Americans. Key points include a Cato Institute study showing 50% fewer criminal convictions of illegal immigrants in Texas compared to native-born Americans, and research indicating that while immigrant populations have increased, the crime rate has gone down in those communities. However, there are limitations as some sources may present biased views or selective data.",
+      "key_evidence": [
+        "Cato Institute study showing 50% fewer criminal convictions of illegal immigrants in Texas",
+        "Research suggesting a decrease in crime rates despite an increase in immigrant populations"
+      ],
+      "web_sources": [
+        "https://www.mediamatters.org/tucker-carlson/tucker-carlson-says-studies-dont-exist-showing-undocumented-immigrants-commit-less",
+        "https://apnews.com/article/fact-check-trump-immigration-crime-ice-criminal-dangerous-violent-99557d9d68642004193a9f4b7668162e",
+        "https://apnews.com/article/immigration-violent-crime-trump-republican-convention-bd40d14546bc7eb9a1dbbadfcb190950",
+        "https://www.theguardian.com/commentisfree/2024/jan/12/whats-wrong-with-republicans-immigration-claims"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

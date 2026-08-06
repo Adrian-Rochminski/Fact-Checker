@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: June 23, 2021] Says people are moving to Milwaukee \"in record numbers",
+  "title": "TEST",
+  "timestamp": "2026-07-12T22:40:34.651357",
+  "statements": [
+    {
+      "statement": "[Claim date: June 23, 2021] Says people are moving to Milwaukee \"in record numbers",
+      "source_text": "[Claim date: June 23, 2021] Says people are moving to Milwaukee \"in record numbers",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The statement is accurate in the sense that Milwaukee experienced a significant population increase during the pandemic, particularly compared to its recent history of slow growth. However, it may be an exaggeration to claim 'record numbers' without historical context and more detailed data.",
+      "key_evidence": [
+        "Milwaukee experienced a 4.5% increase in net arrivals during 2020 compared to 2019.",
+        "The population has been on a decline since the 1960s."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2021/jul/02/peter-feigin/yes-milwaukee-saw-population-growth-during-pandemi/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

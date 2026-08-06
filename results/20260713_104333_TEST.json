@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: October 17, 2010] Patrick Rose \"voted to explore a state income tax.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T10:43:33.824100",
+  "statements": [
+    {
+      "statement": "[Claim date: October 17, 2010] Patrick Rose \"voted to explore a state income tax.",
+      "source_text": "[Claim date: October 17, 2010] Patrick Rose \"voted to explore a state income tax.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence shows that Patrick Rose voted for a study of circuit breaker property tax programs, which are not the same as an income tax. The statement by Jason Isaac was misleading and exaggerated the nature of Rose's vote.",
+      "key_evidence": [
+        "Rose voted for a measure ordering a study of 'circuit breaker' property tax programs.",
+        "There is no mention of an income tax in the proposal.",
+        "A circuit-breaker program is not an income tax but provides property tax relief based on income."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2010/oct/30/jason-isaac/jason-isaac-says-patrick-rose-voted-explore-state-/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

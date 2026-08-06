@@ -5,11 +5,13 @@ from enum import Enum
 
 
 class VerdictEnum(str, Enum):
-    TRUE = "True"
+    # 6-label mode matching LIAR2 original labels
+    TRUE = "true"
+    MOSTLY_TRUE = "mostly-true"
+    HALF_TRUE = "half-true"
+    MOSTLY_FALSE = "mostly-false"
     FALSE = "false"
-    PARTIALLY_TRUE = "partially_true"
-    #UNVERIFIABLE = "unverifiable"
-    MISLEADING = "misleading"
+    PANTS_FIRE = "pants-fire"
 
 class StatusEnum(str, Enum):
     PENDING = "pending"

@@ -1,0 +1,19 @@
+{
+  "url": "[Claim date: August 24, 2014] The No. 1 cause of death for African-American males 15-34 is murder.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T18:18:54.708657",
+  "statements": [
+    {
+      "statement": "[Claim date: August 24, 2014] The No. 1 cause of death for African-American males 15-34 is murder.",
+      "source_text": "[Claim date: August 24, 2014] The No. 1 cause of death for African-American males 15-34 is murder.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "According to the Centers for Disease Control and Prevention (CDC) data from 2014, the leading cause of death among African-American males aged 15-34 was homicide, which is a broader category that includes murder but also other forms of non-fatal violence. However, it's important to note that the specific claim about 'murder' being the number one cause of death for this demographic group in 2014 is not accurate.",
+      "key_evidence": [
+        "CDC data from 2014"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

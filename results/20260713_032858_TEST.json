@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: June 21, 2019] As you know, we apprehended over 144,000 people in a single month. That is a pace, which if it continues for 12 months, would put us on a pace for nearly 2 million apprehensions on the border.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T03:28:58.994316",
+  "statements": [
+    {
+      "statement": "[Claim date: June 21, 2019] As you know, we apprehended over 144,000 people in a single month. That is a pace, which if it continues for 12 months, would put us on a pace for nearly 2 million apprehensions on the border.",
+      "source_text": "[Claim date: June 21, 2019] As you know, we apprehended over 144,000 people in a single month. That is a pace, which if it continues for 12 months, would put us on a pace for nearly 2 million apprehensions on the border.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The claim states that if the apprehension rate of over 144,000 people in a single month continues for 12 months, it would result in nearly 2 million apprehensions on the border. However, this calculation ignores the fact that apprehensions typically follow seasonal patterns and do not continue at such high rates throughout the year. Additionally, the data shows that June apprehensions have been lower than those in May during every fiscal year since 2000 (with the exception of 2017).",
+      "key_evidence": [
+        "The actual number of apprehensions at the southern border in May was 132,887",
+        "June apprehensions at the U.S.-Mexico border have been lower than those in May during every fiscal year since 2000"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2019/jun/27/ted-cruz/fact-checking-ted-cruz-apprehensions-us-mexico-bor/",
+        "https://thefederalist.com/2019/06/05/border-crisis-deepens-144k-arrested-last-month/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

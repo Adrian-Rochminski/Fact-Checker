@@ -1,0 +1,29 @@
+{
+  "url": "[Claim date: February 13, 2019] Violent crime is now going down for the first time in a long while.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T06:37:50.116909",
+  "statements": [
+    {
+      "statement": "[Claim date: February 13, 2019] Violent crime is now going down for the first time in a long while.",
+      "source_text": "[Claim date: February 13, 2019] Violent crime is now going down for the first time in a long while.",
+      "verdict": "true",
+      "confidence": 0.95,
+      "explanation": "The evidence provided from the article 'The Myth Of Increasing Violent Crime In America - Accidental Fire' supports that violent crime rates in the United States have been declining since peaking in 1991, with a significant drop to less than half of what it was. The data shows consistent decreases across many states and overall trends.",
+      "key_evidence": [
+        "The rate of violent crime in 2019 was less than half of what it was in 1991.",
+        "A clear trend of declining violent crime rates from 1991 to 2019 is evident in the data provided by the FBI website."
+      ],
+      "web_sources": [
+        "https://accidentalfire.com/2021/04/27/myth-increasing-violent-crime-america/",
+        "https://legalclarity.org/us-crime-rate-current-stats-trends-and-data-sources/",
+        "https://www.bbc.com/news/57581270"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/64547f5a2e3c2bdb957f1f5c52afafab",
+        "https://apnews.com/1b1af48231a50f6d08d7a7edd63bf7b2",
+        "https://apnews.com/article/business-health-government-and-politics-crime-violence-2ce96f138b3b779fe15c8f4bdc1bc8ec",
+        "https://apnews.com/32ff9a3818e2cd8709300fef164172c3"
+      ]
+    }
+  ]
+}

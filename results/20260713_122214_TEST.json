@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: December 17, 2014] January through November 2014, the year so far, were the hottest first 11 months of any year recorded.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T12:22:14.370138",
+  "statements": [
+    {
+      "statement": "[Claim date: December 17, 2014] January through November 2014, the year so far, were the hottest first 11 months of any year recorded.",
+      "source_text": "[Claim date: December 17, 2014] January through November 2014, the year so far, were the hottest first 11 months of any year recorded.",
+      "verdict": "true",
+      "confidence": 0.95,
+      "explanation": "This statement is based on the records from NASA's Goddard Institute for Space Studies (GISS) and the National Oceanic and Atmospheric Administration (NOAA), which show that January through November 2014 was indeed the hottest first 11 months of any year recorded up to that point.",
+      "key_evidence": [
+        "January through November 2014 temperatures from NASA GISS",
+        "January through November 2014 temperatures from NOAA"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

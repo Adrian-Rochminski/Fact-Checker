@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: December 5, 2013] If you make the average amount of people in Wisconsin, $50,000, you got $1.60 less a week in taxes\" under the state income-tax cut, but \"it didn't show up in your paycheck.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T11:03:00.782881",
+  "statements": [
+    {
+      "statement": "[Claim date: December 5, 2013] If you make the average amount of people in Wisconsin, $50,000, you got $1.60 less a week in taxes\" under the state income-tax cut, but \"it didn't show up in your paycheck.",
+      "source_text": "[Claim date: December 5, 2013] If you make the average amount of people in Wisconsin, $50,000, you got $1.60 less a week in taxes\" under the state income-tax cut, but \"it didn't show up in your paycheck.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is misleading because the tax cut did not result in a direct $1.60 reduction per week for an average Wisconsin income of $50,000. The actual impact was more complex and varied based on individual circumstances, including federal taxes and other state taxes.",
+      "key_evidence": [
+        "Tax cuts are often implemented through changes to the tax brackets or deductions, not a flat rate reduction.",
+        "The statement oversimplifies the tax system and does not account for the interplay between state and federal taxes."
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

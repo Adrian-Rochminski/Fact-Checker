@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: May 8, 2012] Says Jeff Reardon cut elementary school music classes, art instruction, teaching positions, basketball and volleyball programs, and he voted to raise school lunch prices.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T20:29:45.197562",
+  "statements": [
+    {
+      "statement": "[Claim date: May 8, 2012] Says Jeff Reardon cut elementary school music classes, art instruction, teaching positions, basketball and volleyball programs, and he voted to raise school lunch prices.",
+      "source_text": "[Claim date: May 8, 2012] Says Jeff Reardon cut elementary school music classes, art instruction, teaching positions, basketball and volleyball programs, and he voted to raise school lunch prices.",
+      "verdict": "mostly-false",
+      "confidence": 0.7,
+      "explanation": "The claim partially misrepresents Jeff Reardon's actions during his time on the David Douglas School Board. While it is true that he voted to make budget cuts, including reducing teaching positions and extracurricular programs, these decisions were made as part of a broader budget process where trade-offs had to be considered. Additionally, the claim does not accurately reflect the context in which Reardon's votes occurred, such as the overall financial situation of the school district at the time. The evidence shows that some cuts were reversed due to increased funding, and that Reardon did not single-handedly deprive children of resources.",
+      "key_evidence": [
+        "Reardon voted to scale back athletics and extracurricular programs in the 1993-94 school year",
+        "The Oregonian news story noted that the reduction shouldn’t raise the student-to-teacher ratio",
+        "Budgets go up and they go down, indicating a dynamic financial situation"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/may/11/mike-schaufler/did-jeff-reardon-cut-school-programs-and-vote-rais/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

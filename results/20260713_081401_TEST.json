@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: November 7, 2020] CNN says Dick Cheney will be advising Biden on foreign policy.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T08:14:01.189862",
+  "statements": [
+    {
+      "statement": "[Claim date: November 7, 2020] CNN says Dick Cheney will be advising Biden on foreign policy.",
+      "source_text": "[Claim date: November 7, 2020] CNN says Dick Cheney will be advising Biden on foreign policy.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence from Politifact and The Dispatch clearly states that there is no evidence to support the claim that CNN said Dick Cheney will be advising Biden on foreign policy. Both sources debunked this rumor.",
+      "key_evidence": [
+        "No, CNN didn’t say Dick Cheney will be a foreign policy adviser for Biden",
+        "A tweet claiming that CNN reported former Vice President Dick Cheney will be advising President-elect Joe Biden on foreign policy went viral on Twitter: CNN has reported no such thing."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2020/nov/10/viral-image/no-cnn-didnt-say-dick-cheney-will-be-foreign-polic/",
+        "https://thedispatch.com/article/is-dick-cheney-advising-president/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

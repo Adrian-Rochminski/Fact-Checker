@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: February 27, 2019] We amass about $100 million in debt per hour, which means we've blown through 300, 400, 450 million dollars during this charade.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T00:00:04.121707",
+  "statements": [
+    {
+      "statement": "[Claim date: February 27, 2019] We amass about $100 million in debt per hour, which means we've blown through 300, 400, 450 million dollars during this charade.",
+      "source_text": "[Claim date: February 27, 2019] We amass about $100 million in debt per hour, which means we've blown through 300, 400, 450 million dollars during this charade.",
+      "verdict": "mostly-true",
+      "confidence": 0.85,
+      "explanation": "The statement is accurate in the sense that it correctly uses projections to estimate the national debt growth per hour. The Congressman used a projection of $900 billion for 2019 and divided this by the number of hours in a year, resulting in an estimated $102,739,726.03 per hour. While the statement does not specify a precise time frame or provide actual historical data, it is a reasonable approximation based on projections.",
+      "key_evidence": [
+        "$450 million as the projected debt growth",
+        "Congressman's use of CBO report for projection"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2019/feb/28/chip-roy/2019-united-states-will-rack-about-100-million-deb/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

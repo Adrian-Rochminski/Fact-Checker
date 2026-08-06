@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: October 28, 2015] Bernie Sanders's plan is \"to raise your taxes to 90 percent.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T19:41:00.604524",
+  "statements": [
+    {
+      "statement": "[Claim date: October 28, 2015] Bernie Sanders's plan is \"to raise your taxes to 90 percent.",
+      "source_text": "[Claim date: October 28, 2015] Bernie Sanders's plan is \"to raise your taxes to 90 percent.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence shows that Bernie Sanders has not explicitly proposed a 90 percent tax rate for billionaires or the average Americans. His comments and proposals suggest he aims to raise taxes on the wealthy, but his specific figures have ranged from 'over 50 percent' to more targeted measures like increasing the estate tax and implementing new taxes on trading transactions.",
+      "key_evidence": [
+        "Sanders has never explicitly proposed a 90 percent tax rate for billionaires",
+        "His comments suggest he aims to raise taxes on the wealthy but not to 90 percent"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/oct/20/donald-trump/trump-bernie-sanders-wants-tax-everyone-90-percent/"
+      ],
+      "trusted_sources": [
+        "https://apnews.com/article/8536250067",
+        "https://apnews.com/united-states-presidential-election-e27f0bb2c27447b496d8d0020d224482"
+      ]
+    }
+  ]
+}

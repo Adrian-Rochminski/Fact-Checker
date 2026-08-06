@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: December 8, 2021] Voter ID is supported by an overwhelming majority of NYers, from all across the state, walks of life, & political parties.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T19:53:02.371739",
+  "statements": [
+    {
+      "statement": "[Claim date: December 8, 2021] Voter ID is supported by an overwhelming majority of NYers, from all across the state, walks of life, & political parties.",
+      "source_text": "[Claim date: December 8, 2021] Voter ID is supported by an overwhelming majority of NYers, from all across the state, walks of life, & political parties.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The claim is supported by a private poll of 600 New York voters which showed that 69.8% of respondents expressed some level of support for requiring voter identification, with majorities from all racial groups, geographic regions, and political affiliations (except Democrats). However, the sample size and the fact that it was a private poll conducted by the Conservative Party may introduce bias.",
+      "key_evidence": [
+        "57.3% of respondents strongly support voter identification requirements",
+        "69.8% of respondents expressed some level of support for requiring voter identification"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2021/dec/18/lee-zeldin/poll-shows-support-voter-id-details-unclear/",
+        "https://www.whitehouse.gov/releases/2026/02/voter-id-is-overwhelmingly-popular-with-literally-everyone-except-democrat-politicians/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

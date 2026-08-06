@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: November 13, 2019] The Russians are violating all of the rules, treaties, understandings that they committed to that actually kept the peace in Europe for nearly 70 years.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T13:20:29.872009",
+  "statements": [
+    {
+      "statement": "[Claim date: November 13, 2019] The Russians are violating all of the rules, treaties, understandings that they committed to that actually kept the peace in Europe for nearly 70 years.",
+      "source_text": "[Claim date: November 13, 2019] The Russians are violating all of the rules, treaties, understandings that they committed to that actually kept the peace in Europe for nearly 70 years.",
+      "verdict": "mostly-true",
+      "confidence": 0.9,
+      "explanation": "The statement is accurate in that Russia has indeed violated numerous treaties and agreements that were crucial for maintaining peace in Europe since the end of World War II. However, it may be an exaggeration to say 'all' rules, treaties, and understandings have been violated by Russia.",
+      "key_evidence": [
+        "Russia's violation of the Budapest Memorandum on Security Assurances for Ukraine",
+        "Russia's violation of the Intermediate-Range Nuclear Forces (INF) Treaty"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2019/nov/14/william-taylor/fact-checking-impeachment-witness-william-taylors-/",
+        "https://www.bostonglobe.com/metro/2019/11/13/the-impeachment-hearings-here-what-you-missed/hw0U4KPcvPH7lRzi7YduHN/story.html",
+        "https://www.the-independent.com/news/world/americas/us-politics/trump-impeachment-hearings-summary-ukraine-bill-taylor-george-kent-schiff-nunes-zelensky-a9202186.html"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

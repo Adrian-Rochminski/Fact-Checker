@@ -1,0 +1,20 @@
+{
+  "url": "[Claim date: November 2, 2010] Says Washington's reach extends to \"even telling us what kind of light bulb we can use.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T12:03:58.437374",
+  "statements": [
+    {
+      "statement": "[Claim date: November 2, 2010] Says Washington's reach extends to \"even telling us what kind of light bulb we can use.",
+      "source_text": "[Claim date: November 2, 2010] Says Washington's reach extends to \"even telling us what kind of light bulb we can use.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The statement refers to the Energy Independence and Security Act of 2007, which included provisions mandating higher efficiency standards for light bulbs, effectively limiting the types of incandescent bulbs that could be manufactured and sold in the United States. This was seen as an expansion of federal regulatory power into everyday consumer products.",
+      "key_evidence": [
+        "Energy Independence and Security Act of 2007",
+        "Regulation of light bulb efficiency"
+      ],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

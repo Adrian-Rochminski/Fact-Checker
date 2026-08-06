@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: November 1, 2011] Thirty million Americans, including a lot of people in Florida, are going to be able to get healthcare next year because of that law.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T23:29:37.445855",
+  "statements": [
+    {
+      "statement": "[Claim date: November 1, 2011] Thirty million Americans, including a lot of people in Florida, are going to be able to get healthcare next year because of that law.",
+      "source_text": "[Claim date: November 1, 2011] Thirty million Americans, including a lot of people in Florida, are going to be able to get healthcare next year because of that law.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The statement claims that thirty million Americans, including many in Florida, will be able to get healthcare next year because of the law. However, evidence from PolitiFact shows that the Congressional Budget Office estimated only about one million people would gain health insurance in 2012, with significant increases expected by 2014 and 2016.",
+      "key_evidence": [
+        "CBO estimates only 1 million people will benefit in 2012",
+        "Significant increases coming in 2014 and 2016"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2011/nov/03/barack-obama/obama-says-health-law-will-kick-millions-next-year/",
+        "https://www.theblaze.com/news/2011/11/01/obama-30-million-americans-will-have-healthcare-next-year-because-of-obamacare"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

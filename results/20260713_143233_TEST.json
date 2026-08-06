@@ -1,0 +1,24 @@
+{
+  "url": "[Claim date: October 28, 2021] Virginia man arrested for having Minecraft worlds that were exact replicas of classified U.S. military bases.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T14:32:33.053932",
+  "statements": [
+    {
+      "statement": "[Claim date: October 28, 2021] Virginia man arrested for having Minecraft worlds that were exact replicas of classified U.S. military bases.",
+      "source_text": "[Claim date: October 28, 2021] Virginia man arrested for having Minecraft worlds that were exact replicas of classified U.S. military bases.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The claim is a fabricated story that mimics the look of a newspaper article and includes the byline of a real reporter. Both the Anchorage Daily News and Morgan Krakow, the purported author, have explicitly stated that this article is fake.",
+      "key_evidence": [
+        "Anchorage Daily News debunked the claim",
+        "Morgan Krakow confirmed it was fabricated"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2021/nov/02/facebook-posts/viral-story-about-arrest-minecraft-misinformation/",
+        "https://www.yahoo.com/news/fact-check-headline-man-arrested-234539006.html",
+        "https://www.alfintechcomputer.com/virginia-man-arrested-for-having-minecraft-worlds-that-were-exact-replicas-of-classified-us-military-bases/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

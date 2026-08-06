@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: August 5, 2015] The United States is about 100th in voter turnout among the industrialized nations, and Texas is near the bottom in terms of voter registration and voter turnout.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T10:06:52.969183",
+  "statements": [
+    {
+      "statement": "[Claim date: August 5, 2015] The United States is about 100th in voter turnout among the industrialized nations, and Texas is near the bottom in terms of voter registration and voter turnout.",
+      "source_text": "[Claim date: August 5, 2015] The United States is about 100th in voter turnout among the industrialized nations, and Texas is near the bottom in terms of voter registration and voter turnout.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The statement is partially accurate but also contains some inaccuracies and qualifications. According to the evidence provided by Politifact, the United States was ranked around 100th in voter turnout among more than 175 countries with national elections in 2012, placing it behind many other nations. However, when considering only industrialized nations as defined by the Organisation for Economic Co-operation and Development (OECD), the U.S. turnout of nearly 67% was not at the very bottom but rather in a 'mid-field position.' Texas's voter registration and turnout were indeed near the bottom compared to other states, with around 59% of voting-age citizens registered and about 35% turning out in November 2014.",
+      "key_evidence": [
+        "U.S. ranked 97th in the world among more than 175 countries",
+        "U.S. turnout of nearly 67% was better than several OECD nations",
+        "Texas ranked 45th among states with about 35% voter turnout"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2015/aug/21/bruce-elfant/bruce-elfant-says-us-about-100th-voter-turnout-tex/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

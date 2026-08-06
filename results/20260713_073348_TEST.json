@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: December 2, 2014] President Barack Obama \"said over 20 times he did not have the legal authority\" to act as he did on immigration.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T07:33:48.294539",
+  "statements": [
+    {
+      "statement": "[Claim date: December 2, 2014] President Barack Obama \"said over 20 times he did not have the legal authority\" to act as he did on immigration.",
+      "source_text": "[Claim date: December 2, 2014] President Barack Obama \"said over 20 times he did not have the legal authority\" to act as he did on immigration.",
+      "verdict": "mostly-true",
+      "confidence": 0.85,
+      "explanation": "The statement is accurate in that President Barack Obama did express concerns about his legal authority to act unilaterally on immigration multiple times. However, it oversimplifies the complexity of his statements and actions regarding executive power in this area.",
+      "key_evidence": [
+        "Obama said over 20 times he did not have the legal authority",
+        "McCaul's statement during a committee hearing"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2014/dec/05/michael-mccaul/michael-mccaul-says-obama-said-over-20-times-he-la/",
+        "https://www.politifact.com/factchecks/2015/feb/23/greg-abbott/greg-abbott-says-22-times-barack-obama-said-he-cou/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

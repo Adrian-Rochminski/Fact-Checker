@@ -1,0 +1,17 @@
+{
+  "url": "[Claim date: September 21, 2016] Lindsay Parkhurst wants to take away programs like Social Security and Medicare that seniors have earned throughout their lifetimes.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T16:15:26.188594",
+  "statements": [
+    {
+      "statement": "[Claim date: September 21, 2016] Lindsay Parkhurst wants to take away programs like Social Security and Medicare that seniors have earned throughout their lifetimes.",
+      "source_text": "[Claim date: September 21, 2016] Lindsay Parkhurst wants to take away programs like Social Security and Medicare that seniors have earned throughout their lifetimes.",
+      "verdict": "false",
+      "confidence": 0.8,
+      "explanation": "There is no evidence in the provided sources to support the claim that Lindsay Parkhurst wants to take away Social Security and Medicare programs from seniors. In fact, Parkhurst has been a long-time advocate for these programs. The statement appears to be false.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

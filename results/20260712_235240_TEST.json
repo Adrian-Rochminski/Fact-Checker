@@ -1,0 +1,25 @@
+{
+  "url": "[Claim date: September 20, 2019] Says a photo shows that climate change protesters left trash all over their protest side.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T23:52:40.394363",
+  "statements": [
+    {
+      "statement": "[Claim date: September 20, 2019] Says a photo shows that climate change protesters left trash all over their protest side.",
+      "source_text": "[Claim date: September 20, 2019] Says a photo shows that climate change protesters left trash all over their protest side.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence clearly shows that the photo in question was taken months before the climate strike on September 20, 2019, and it depicts trash left behind by a marijuana event in London's Hyde Park, not climate change protesters during the global climate strike.",
+      "key_evidence": [
+        "The photo was originally posted online in April after an event celebrating 420, a holiday for marijuana enthusiasts, in London’s Hyde Park.",
+        "Using a reverse image search, we found the viral Facebook photo is at least five months old."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2019/sep/24/facebook-posts/photo-doesnt-show-trash-left-climate-strike-protes/",
+        "https://www.papermag.com/fake-photo-climate-strike-australia",
+        "https://checkyourfact.com/2019/10/03/fact-check-climate-change-protest-extinction-rebellion-chicago-marijuana/",
+        "https://www.good.is/climate-strike-litter-fake-photo/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

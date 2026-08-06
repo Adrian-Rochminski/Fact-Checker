@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: January 14, 2010] The State of Texas does not even use the E-Verify system to determine if someone is legally in our country when they apply for a job.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T10:16:37.215645",
+  "statements": [
+    {
+      "statement": "[Claim date: January 14, 2010] The State of Texas does not even use the E-Verify system to determine if someone is legally in our country when they apply for a job.",
+      "source_text": "[Claim date: January 14, 2010] The State of Texas does not even use the E-Verify system to determine if someone is legally in our country when they apply for a job.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is false because the evidence shows that while Texas does not mandate E-Verify for private companies, it does instruct certain state agencies and sexually oriented businesses to use the system. The article also mentions that there have been attempts to expand the use of E-Verify in the past, indicating that the state has shown some interest in using the system.",
+      "key_evidence": [
+        "Texas won’t force private companies to use E-Verify to check workers’ immigration status, despite leaders’ tough talk",
+        "Since 2013, GOP lawmakers in Texas have introduced more than 40 E-Verify bills. Most tried to require the program for government entities and their contractors, but about a dozen attempted to expand the system to private employers in some capacity."
+      ],
+      "web_sources": [
+        "https://www.krgv.com/news/texas-won-t-force-private-companies-to-use-e-verify-to-check-workers-immigration-status-despite-leaders-tough-talk"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

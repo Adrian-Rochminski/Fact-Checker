@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: October 14, 2009] The Baucus health care bill \"would drastically restrict the use of flexible spending accounts (FSAs) in order to help pay for health care reform.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T14:07:05.941336",
+  "statements": [
+    {
+      "statement": "[Claim date: October 14, 2009] The Baucus health care bill \"would drastically restrict the use of flexible spending accounts (FSAs) in order to help pay for health care reform.",
+      "source_text": "[Claim date: October 14, 2009] The Baucus health care bill \"would drastically restrict the use of flexible spending accounts (FSAs) in order to help pay for health care reform.",
+      "verdict": "half-true",
+      "confidence": 0.8,
+      "explanation": "The Baucus health care bill did limit the use of flexible spending accounts (FSAs) to $2,500 a year and did not index them for inflation, which means that the purchasing power would decrease over time. However, according to Save Flexible Spending Plans, this restriction would affect only 'one in five' beneficiaries, meaning 80 percent of people with FSAs would not be significantly impacted. This is not a drastic restriction but does impose limitations.",
+      "key_evidence": [
+        "Baucus' bill limited flexible spending accounts to $2,500 a year",
+        "Save Flexible Spending Plans said the new restriction would affect only 'one in five' beneficiaries"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2009/oct/15/save-flexible-spending-plans/flexible-spending-accounts-under-health-care-refor/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: January 10, 2020] The State Capitol Police \"recommended\" banning guns at the Capitol.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T18:10:30.969329",
+  "statements": [
+    {
+      "statement": "[Claim date: January 10, 2020] The State Capitol Police \"recommended\" banning guns at the Capitol.",
+      "source_text": "[Claim date: January 10, 2020] The State Capitol Police \"recommended\" banning guns at the Capitol.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The statement is misleading as the Capitol Police did not recommend the gun ban. According to Col. Anthony Pike, they simply complied with a Democratic request to figure out how such a plan would be put in effect.",
+      "key_evidence": [
+        "Capitol Police Chief Col. Anthony Pike said the Capitol Police had not recommended the ban.",
+        "Democrats have not disputed Pike’s account."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2020/jan/15/virginia-house-democratic-caucus/va-house-leaders-wrongly-say-state-capitol-police-/",
+        "https://www.ammoland.com/2020/01/virginia-democrats-break-precedent-ban-guns-and-knives-in-state-capitol/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

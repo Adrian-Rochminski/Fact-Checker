@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: July 11, 2023] Video of Hunter Biden at the White House was taken on the \"same day they found cocaine.",
+  "title": "TEST",
+  "timestamp": "2026-07-12T21:54:54.321387",
+  "statements": [
+    {
+      "statement": "[Claim date: July 11, 2023] Video of Hunter Biden at the White House was taken on the \"same day they found cocaine.",
+      "source_text": "[Claim date: July 11, 2023] Video of Hunter Biden at the White House was taken on the \"same day they found cocaine.",
+      "verdict": "false",
+      "confidence": 0.95,
+      "explanation": "The evidence clearly states that the video of Hunter Biden at the White House was taken on July 4th, two days after cocaine was discovered at the White House on July 2nd.",
+      "key_evidence": [
+        "The video was taken on July 4 and shows the family at a Fourth of July celebration.",
+        "White powder found inside the White House turned out to be cocaine, the Washington Post reported, but it was discovered on July 2."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2023/jul/13/instagram-posts/fourth-of-july-video-featuring-hunter-biden-wasnt/",
+        "https://twitter.com/DC_Draino/status/1679570355105546245"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

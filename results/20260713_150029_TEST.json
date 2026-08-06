@@ -1,0 +1,17 @@
+{
+  "url": "[Claim date: August 1, 2008] Barack Obama \"openly supported (opposition leader) Raila Odinga during his visit to Africa in 2006.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T15:00:29.640149",
+  "statements": [
+    {
+      "statement": "[Claim date: August 1, 2008] Barack Obama \"openly supported (opposition leader) Raila Odinga during his visit to Africa in 2006.",
+      "source_text": "[Claim date: August 1, 2008] Barack Obama \"openly supported (opposition leader) Raila Odinga during his visit to Africa in 2006.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "There is no evidence in the provided sources to support Barack Obama openly supporting Raila Odinga during his visit to Africa in 2006. The claim appears to be unfounded and lacks credible backing.",
+      "key_evidence": [],
+      "web_sources": [],
+      "trusted_sources": []
+    }
+  ]
+}

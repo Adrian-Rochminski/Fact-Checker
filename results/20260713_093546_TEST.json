@@ -1,0 +1,22 @@
+{
+  "url": "[Claim date: June 26, 2012] Fireworks have never been safer, and their use continues to increase each year.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T09:35:46.993196",
+  "statements": [
+    {
+      "statement": "[Claim date: June 26, 2012] Fireworks have never been safer, and their use continues to increase each year.",
+      "source_text": "[Claim date: June 26, 2012] Fireworks have never been safer, and their use continues to increase each year.",
+      "verdict": "mostly-true",
+      "confidence": 0.8,
+      "explanation": "The statement is accurate in that the number of fireworks-related injuries has decreased while their use has increased. However, it does not account for the risk associated with improper use and the availability of illegal fireworks.",
+      "key_evidence": [
+        "Between 1994 and 2010, the number of fireworks imports grew by more than 75%, but the number of injuries dropped by over 30%.",
+        "The rate of injuries per 100,000 pounds of imported fireworks has decreased significantly from 38 in 1976 to 4 in 2010."
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2012/jul/04/bill-weimer/fireworks-executive-says-theyve-never-been-safer-a/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}

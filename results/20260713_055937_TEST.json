@@ -1,0 +1,23 @@
+{
+  "url": "[Claim date: January 10, 2017] Wisconsin's middle class is the \"most diminished\" in the United States.",
+  "title": "TEST",
+  "timestamp": "2026-07-13T05:59:37.142065",
+  "statements": [
+    {
+      "statement": "[Claim date: January 10, 2017] Wisconsin's middle class is the \"most diminished\" in the United States.",
+      "source_text": "[Claim date: January 10, 2017] Wisconsin's middle class is the \"most diminished\" in the United States.",
+      "verdict": "false",
+      "confidence": 0.9,
+      "explanation": "The claim that Wisconsin's middle class is the 'most diminished' in the United States was based on data from 2013 which showed a significant decline compared to 2000. However, more recent data up to 2015 shows that while there was a substantial decrease between 2000 and 2013, Wisconsin's middle class did not continue to shrink the most by 2015. In fact, according to PolitiFact, 'by the latest numbers, Barca is not correct.'",
+      "key_evidence": [
+        "Pew Research Center analysis showed the largest decline of any state between 2000 and 2013",
+        "More recent data up to 2015 did not show Wisconsin's middle class shrinking the most"
+      ],
+      "web_sources": [
+        "https://www.politifact.com/factchecks/2017/jan/20/peter-barca/citing-old-data-wisconsin-lawmaker-says-states-mid/",
+        "https://www.politifact.com/factchecks/2017/nov/29/mahlon-mitchell/its-close-wisconsin-doesnt-have-fastest-shrinking-/"
+      ],
+      "trusted_sources": []
+    }
+  ]
+}
